@@ -19,7 +19,7 @@ MANDATORY = [
     "openai/gpt-oss-120b",  # open reasoner, very cheap
     "deepseek/deepseek-r1-0528",  # R1-class open reasoner
     "google/gemini-2.5-flash-lite",  # flash + reasoning + MM-capable
-    "openai/gpt-4o-mini",  # classic cheap chat (no reasoning API)
+    "openai/gpt-4.1-mini",  # classic cheap chat (no reasoning API); fresher cutoff than 4o-mini
 ]
 
 RECOMMENDED = [

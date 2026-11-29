@@ -130,7 +130,7 @@ CI fails on drift and prints what to fix.
 
 To **swap which experiment runs you only change the `--experiment` flag** —
 no code edits, no refactors. To override the model list without editing
-code, set `LLM_MODELS="openai/gpt-oss-120b,openai/gpt-4o-mini"`.
+code, set `LLM_MODELS="openai/gpt-oss-120b,openai/gpt-4.1-mini"`.
 
 ### Models (default)
 
@@ -139,7 +139,7 @@ code, set `LLM_MODELS="openai/gpt-oss-120b,openai/gpt-4o-mini"`.
 | `openai/gpt-oss-120b` | Open reasoner (very cheap) |
 | `deepseek/deepseek-r1-0528` | R1-class open reasoner |
 | `google/gemini-2.5-flash-lite` | Flash + reasoning + MM-capable |
-| `openai/gpt-4o-mini` | Classic cheap chat (no reasoning API) |
+| `openai/gpt-4.1-mini` | Classic cheap chat (no reasoning API; Jun 2024 cutoff) |
 | `meta-llama/llama-4-scout` | Open instruct + MM-capable |
 | `google/gemma-4-31b-it:free` | Free reasoner + MM-capable (rate limits) |
 
