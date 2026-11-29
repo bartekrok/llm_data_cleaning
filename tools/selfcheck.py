@@ -116,7 +116,7 @@ def check_failure_classifier() -> None:
 
 
 def check_experiments() -> None:
-    assert len(EXPERIMENT_NAMES) == 9
+    assert len(EXPERIMENT_NAMES) == 8
     for name in EXPERIMENT_NAMES:
         fn = get_experiment(name)
         assert callable(fn), f"{name} not callable"
