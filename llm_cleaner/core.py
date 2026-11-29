@@ -244,7 +244,8 @@ def run_batch_matrix(
     batches: Sequence[tuple[str, Sequence[TestCaseRow]]],
     temperatures: Sequence[float] = (0.1,),
     repetitions: int = 3,
-    shuffle_orders: int = 1,
+    input_shuffles: int = 0,
+    scope_shuffles: int = 0,
     seed: Optional[int] = None,
     sleep_between_calls: float = 0.0,
     mode_label: str = "batch",
@@ -256,37 +257,58 @@ def run_batch_matrix(
     each batch we send one API call containing all raw values and
     record one row per case.
 
-    `shuffle_orders` > 1 produces additional shuffled orderings of the
-    same batch (with mode_label suffixed _shuffleN) to test position bias.
+    Conditions (always include ordered once):
+      - ``{mode}_ordered``: original input order + original scope order
+      - ``{mode}_input_shuffleK`` (K=1..input_shuffles): shuffled inputs,
+        fixed scope
+      - ``{mode}_scope_shuffleK`` (K=1..scope_shuffles): fixed inputs,
+        shuffled scope list in the system prompt
     """
-    total_batches = len(models) * len(prompts) * len(temperatures) * repetitions * len(batches) * shuffle_orders
+    conditions_per_batch = 1 + max(0, input_shuffles) + max(0, scope_shuffles)
+    total_calls = (
+        len(models)
+        * len(prompts)
+        * len(temperatures)
+        * repetitions
+        * len(batches)
+        * conditions_per_batch
+    )
     ctx.log(
         f"[{ctx.experiment_name}] run_batch_matrix: models={len(models)} batches={len(batches)} "
         f"prompts={len(prompts)} temps={len(temperatures)} reps={repetitions} "
-        f"shuffles={shuffle_orders} => {total_batches} planned API calls"
+        f"input_shuffles={input_shuffles} scope_shuffles={scope_shuffles} "
+        f"=> {total_calls} planned API calls"
     )
 
     rows_inserted = 0
     t_start = time.perf_counter()
     rng = random.Random(seed if seed is not None else 0xC0FFEE)
 
+    # Build the list of (mode, shuffle_inputs?, shuffle_scope?) specs once.
+    condition_specs: list[tuple[str, bool, bool]] = [
+        (f"{mode_label}_ordered", False, False),
+    ]
+    for k in range(1, max(0, input_shuffles) + 1):
+        condition_specs.append((f"{mode_label}_input_shuffle{k}", True, False))
+    for k in range(1, max(0, scope_shuffles) + 1):
+        condition_specs.append((f"{mode_label}_scope_shuffle{k}", False, True))
+
     for model_id in models:
         cleaner = ctx.get_cleaner(model_id)
         for prompt_variant in prompts:
             for temperature in temperatures:
-                for shuffle_idx in range(shuffle_orders):
+                for mode, shuffle_inputs, shuffle_scope in condition_specs:
                     for batch_name, cases in batches:
                         if not cases:
                             continue
-                        scope = cases[0].scope
 
-                        if shuffle_idx == 0:
-                            ordered_cases = list(cases)
-                            mode = f"{mode_label}_ordered"
-                        else:
-                            ordered_cases = list(cases)
+                        ordered_cases = list(cases)
+                        if shuffle_inputs:
                             rng.shuffle(ordered_cases)
-                            mode = f"{mode_label}_shuffle{shuffle_idx}"
+
+                        scope = list(cases[0].scope)
+                        if shuffle_scope:
+                            rng.shuffle(scope)
 
                         values = [c.raw_value for c in ordered_cases]
 

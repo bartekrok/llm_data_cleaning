@@ -9,7 +9,7 @@ Metrics implemented (mapped to the RQs in the plan):
   RQ1: per-model x per-scenario accuracy heatmap, confusion matrix
        per (model, scenario) pair
   RQ2: per-model x per-prompt accuracy matrix
-  RQ3: single vs batch_* accuracy comparison; scope-size scaling curves
+  RQ3: batch ordered vs input/scope shuffle accuracy; scope-size scaling curves
   RQ4: LLMs vs baselines bar chart with cost overlay
   RQ5: variance: std-dev of correctness across reps, JSON-compliance
        rate, failure-mode taxonomy, reliability diagram + ECE for
@@ -479,7 +479,7 @@ def analyze_experiment(
             index="model_name",
             columns="mode",
             values="accuracy",
-            title="Accuracy: model x mode (single vs batch_*)",
+            title="Accuracy: model x mode (batch order conditions)",
             path=out_dir / "accuracy_heatmap_mode.png",
         )
 
