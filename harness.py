@@ -5,7 +5,8 @@ Subcommands:
     run          Execute one experiment by name (writes to the `runs` table).
     analyze      Compute metrics and write CSVs/PNGs for one experiment_id.
     list         List registered experiments and known scenarios.
-    e2e          Zero-cost mock preflight: every experiment writes real DB rows.
+    qa           Per-experiment QA → ``qa_sessions`` / ``qa_runs`` (not ``runs``).
+    e2e          Alias for ``qa --model-mode mock`` (zero-cost preflight).
 
 Examples:
     python harness.py seed
@@ -123,18 +124,42 @@ def cmd_list(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_e2e(args: argparse.Namespace) -> int:
-    """Delegate to tools.e2e_preflight (forces LLM_MOCK=1, $0 API spend)."""
-    from tools.e2e_preflight import main as e2e_main
+def cmd_qa(args: argparse.Namespace) -> int:
+    """Run per-experiment QA; logs go to qa_runs only."""
+    from llm_cleaner.qa import run_qa_session
 
-    forwarded: list[str] = ["--limit", str(args.limit), "--suite", args.suite, "--out", args.out]
-    if args.skip_seed:
-        forwarded.append("--skip-seed")
-    if args.keep_runs:
-        forwarded.append("--keep-runs")
+    experiments = None
     if args.experiments:
-        forwarded.extend(["--experiments", args.experiments])
-    return e2e_main(forwarded)
+        experiments = [n.strip() for n in args.experiments.split(",") if n.strip()]
+    result = run_qa_session(
+        experiments=experiments,
+        limit=args.limit,
+        suite=args.suite,
+        trigger_source=args.trigger,
+        model_mode=args.model_mode,
+        reseed=not args.skip_seed,
+        fail_on_drift=not args.allow_drift,
+    )
+    print(f"qa_session_id={result.session_id} status={'passed' if result.ok else 'failed'}")
+    for w in result.drift_warnings:
+        print(f"DRIFT: {w}")
+    for r in result.results:
+        mark = "OK" if r.ok else "FAIL"
+        n = r.stats.get("n", 0)
+        print(f"  [{mark}] {r.name} rows={n}")
+        for f in r.failures:
+            print(f"       - {f}")
+        if r.error:
+            print(r.error)
+    return 0 if result.ok else 1
+
+
+def cmd_e2e(args: argparse.Namespace) -> int:
+    """Zero-cost mock QA (writes qa_runs, not thesis runs)."""
+    args.model_mode = "mock"
+    args.trigger = "e2e_mock"
+    args.allow_drift = False
+    return cmd_qa(args)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -171,16 +196,42 @@ def build_parser() -> argparse.ArgumentParser:
     p_list = sub.add_parser("list", help="List registered experiments")
     p_list.set_defaults(func=cmd_list)
 
+    p_qa = sub.add_parser(
+        "qa",
+        help="Per-experiment QA into qa_sessions/qa_runs (mock or free model)",
+    )
+    p_qa.add_argument("--limit", type=int, default=2, help="Cases per experiment (default 2)")
+    p_qa.add_argument("--suite", choices=("small", "large", "all"), default="small")
+    p_qa.add_argument("--skip-seed", action="store_true")
+    p_qa.add_argument("--experiments", default=None, help="Comma-separated subset")
+    p_qa.add_argument(
+        "--model-mode",
+        choices=("mock", "free_model"),
+        default="mock",
+        help="mock=$0 CI path; free_model=OpenRouter :free model",
+    )
+    p_qa.add_argument(
+        "--trigger",
+        default="local",
+        help="Stored on qa_sessions.trigger_source (e.g. local, ci_mock)",
+    )
+    p_qa.add_argument(
+        "--allow-drift",
+        action="store_true",
+        help="Do not fail when experiment source drifts from contracts",
+    )
+    p_qa.set_defaults(func=cmd_qa)
+
     p_e2e = sub.add_parser(
         "e2e",
-        help="Zero-cost mock preflight: seed + all experiments + DB asserts + analyze",
+        help="Zero-cost mock QA alias (writes qa_runs, not thesis runs)",
     )
     p_e2e.add_argument("--limit", type=int, default=2, help="Cases per experiment (default 2)")
     p_e2e.add_argument("--suite", choices=("small", "large", "all"), default="small")
     p_e2e.add_argument("--skip-seed", action="store_true")
-    p_e2e.add_argument("--keep-runs", action="store_true")
+    p_e2e.add_argument("--keep-runs", action="store_true", help="Ignored (qa_runs are append-only)")
     p_e2e.add_argument("--experiments", default=None, help="Comma-separated subset")
-    p_e2e.add_argument("--out", default="reports/e2e_preflight")
+    p_e2e.add_argument("--out", default="reports/e2e_preflight", help="Ignored (kept for compat)")
     p_e2e.set_defaults(func=cmd_e2e)
 
     return parser

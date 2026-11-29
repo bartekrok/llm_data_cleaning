@@ -209,7 +209,16 @@ def insert_run(
     failure_mode: Optional[str],
     raw_value_used: Optional[str] = None,
     scope_size: Optional[int] = None,
+    suite: Optional[str] = None,
+    table: str = "runs",
+    qa_session_id: Optional[str] = None,
 ) -> int:
+    """Persist one call result into ``runs`` (thesis) or ``qa_runs`` (CI/QA)."""
+    if table not in ("runs", "qa_runs"):
+        raise ValueError(f"Unknown results table {table!r}")
+    if table == "qa_runs" and not qa_session_id:
+        raise ValueError("qa_session_id is required when table='qa_runs'")
+
     raw_response_json: Any = None
     if result.raw_response is not None:
         try:
@@ -217,58 +226,105 @@ def insert_run(
         except (TypeError, ValueError):
             raw_response_json = Jsonb({"unserializable": str(type(result.raw_response))})
 
+    common_cols = (
+        "experiment_id, experiment_name, model_name, prompt_variant, mode, temperature, "
+        "repetition_idx, test_case_id, test_name, raw_value, scope_size, suite, "
+        "actual_state, actual_value, actual_message, actual_confidence, "
+        "expected_state, expected_value, is_correct, failure_mode, "
+        "latency_ms, tokens_in, tokens_out, cost_usd, "
+        "response_format_used, provider, seed, raw_response"
+    )
+    common_vals = (
+        experiment_id,
+        experiment_name,
+        model_name,
+        prompt_variant,
+        mode,
+        temperature,
+        repetition_idx,
+        test_case.id,
+        test_case.test_name,
+        raw_value_used if raw_value_used is not None else test_case.raw_value,
+        scope_size if scope_size is not None else len(test_case.scope),
+        suite,
+        result.state,
+        result.value,
+        result.message,
+        result.confidence,
+        test_case.expected_state,
+        test_case.expected_value,
+        is_correct,
+        failure_mode,
+        result.latency_ms,
+        result.tokens_in,
+        result.tokens_out,
+        result.cost_usd,
+        result.response_format_used,
+        result.provider,
+        result.seed,
+        raw_response_json,
+    )
+
+    with conn.cursor() as cur:
+        if table == "qa_runs":
+            cur.execute(
+                f"""
+                INSERT INTO qa_runs (qa_session_id, {common_cols})
+                VALUES (%s, {", ".join(["%s"] * len(common_vals))})
+                RETURNING id
+                """,
+                (qa_session_id, *common_vals),
+            )
+        else:
+            cur.execute(
+                f"""
+                INSERT INTO runs ({common_cols})
+                VALUES ({", ".join(["%s"] * len(common_vals))})
+                RETURNING id
+                """,
+                common_vals,
+            )
+        new_id = cur.fetchone()[0]
+    return new_id
+
+
+def start_qa_session(
+    conn: "psycopg.Connection",
+    *,
+    session_id: str,
+    trigger_source: str,
+    model_mode: str,
+    suite: Optional[str] = None,
+    case_limit: Optional[int] = None,
+    git_sha: Optional[str] = None,
+) -> None:
     with conn.cursor() as cur:
         cur.execute(
             """
-            INSERT INTO runs (
-                experiment_id, experiment_name, model_name, prompt_variant, mode, temperature,
-                repetition_idx, test_case_id, test_name, raw_value, scope_size,
-                actual_state, actual_value, actual_message, actual_confidence,
-                expected_state, expected_value, is_correct, failure_mode,
-                latency_ms, tokens_in, tokens_out, cost_usd,
-                response_format_used, provider, seed, raw_response
-            ) VALUES (
-                %s, %s, %s, %s, %s, %s,
-                %s, %s, %s, %s, %s,
-                %s, %s, %s, %s,
-                %s, %s, %s, %s,
-                %s, %s, %s, %s,
-                %s, %s, %s, %s
-            )
-            RETURNING id
+            INSERT INTO qa_sessions (
+                id, trigger_source, git_sha, suite, case_limit, model_mode, status
+            ) VALUES (%s, %s, %s, %s, %s, %s, 'running')
             """,
-            (
-                experiment_id,
-                experiment_name,
-                model_name,
-                prompt_variant,
-                mode,
-                temperature,
-                repetition_idx,
-                test_case.id,
-                test_case.test_name,
-                raw_value_used if raw_value_used is not None else test_case.raw_value,
-                scope_size if scope_size is not None else len(test_case.scope),
-                result.state,
-                result.value,
-                result.message,
-                result.confidence,
-                test_case.expected_state,
-                test_case.expected_value,
-                is_correct,
-                failure_mode,
-                result.latency_ms,
-                result.tokens_in,
-                result.tokens_out,
-                result.cost_usd,
-                result.response_format_used,
-                result.provider,
-                result.seed,
-                raw_response_json,
-            ),
+            (session_id, trigger_source, git_sha, suite, case_limit, model_mode),
         )
-        new_id = cur.fetchone()[0]
-    return new_id
+
+
+def finish_qa_session(
+    conn: "psycopg.Connection",
+    *,
+    session_id: str,
+    status: str,
+    summary: Optional[dict[str, Any]] = None,
+) -> None:
+    with conn.cursor() as cur:
+        cur.execute(
+            """
+            UPDATE qa_sessions
+            SET finished_at = now(), status = %s, summary = %s
+            WHERE id = %s
+            """,
+            (status, Jsonb(summary) if summary is not None else None, session_id),
+        )
 
 
 def ensure_schema(conn: "psycopg.Connection", schema_path: str) -> None:

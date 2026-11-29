@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  offline:
+    name: Offline unit + contracts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Self-check
+        run: python tools/selfcheck.py
+      - name: Contract + unit tests
+        run: pytest tests/test_contracts.py -q
+
+  experiment-qa:
+    name: Per-experiment QA (mock → qa_runs)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: llm_cleaning
+          POSTGRES_USER: llm
+          POSTGRES_PASSWORD: llm
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U llm -d llm_cleaning"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: llm_cleaning
+      POSTGRES_USER: llm
+      POSTGRES_PASSWORD: llm
+      LLM_MOCK: "1"
+      OPENROUTER_API_KEY: mock-ci-no-spend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Apply schema + seed
+        run: |
+          python - <<'PY'
+          from llm_cleaner.qa.runner import prepare_db
+          print("seeded", prepare_db(reseed=True))
+          PY
+      - name: Per-experiment QA
+        run: pytest tests/e2e/test_experiment_qa.py -q
