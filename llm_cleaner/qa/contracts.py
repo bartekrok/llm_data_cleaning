@@ -126,13 +126,6 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
         analyze_only=True,
         notes="Analyze-only over exp01 runs (reliability / ECE); no LLM calls.",
     ),
-    "exp09_smoke": ExperimentContract(
-        name="exp09_smoke",
-        required_modes=("single",),
-        required_prompts=("P0_baseline",),
-        required_models=("openai/gpt-4o-mini",),
-        notes="Tiny paid-path smoke; one cheap model.",
-    ),
 }
 
 

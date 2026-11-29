@@ -11,7 +11,6 @@ Subcommands:
 Examples:
     python harness.py seed
     python harness.py e2e                      # run before spending API budget
-    python harness.py run --experiment exp09_smoke
     python harness.py run --experiment exp01_core_matrix --limit 10
     python harness.py run --experiment exp01_core_matrix --suite small
     python harness.py run --experiment exp07_baselines --suite small --limit 20

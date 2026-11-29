@@ -23,7 +23,7 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 │   ├── etl.py                  Postgres connection + insert + failure-mode classifier
 │   ├── seed.py                 Walks CSV folders into test_cases rows
 │   ├── analyze.py              Metrics + plots
-│   └── experiments/            One file per experiment (exp01..exp09)
+│   └── experiments/            One file per experiment (exp01..exp08)
 ├── not_mixed_tests/            Original test cases (with expected.csv)
 ├── mixed_tests/                Original mixed tests (with expected.csv)
 ├── tests_data/                 Curated extras
@@ -57,8 +57,7 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
    ```powershell
    python harness.py qa --model-mode free_model --limit 1
    ```
-7. **Optional live smoke** (tiny real API spend into ``runs``): `python harness.py run --experiment exp09_smoke`
-8. **Analyze** thesis results:
+7. **Analyze** thesis results:
    `python harness.py analyze --experiment-id <uuid> --out reports/`
 
 ## Running an experiment
@@ -128,7 +127,6 @@ CI fails on drift and prints what to fix.
 | `exp06_scope_scaling` | RQ3b | 3 cheap | P0 | single | 3 | Scope sizes 5/20/50/200 |
 | `exp07_baselines` | RQ4 | rapidfuzz + embed | n/a | single | 1 | Same cases as exp01; free, deterministic |
 | `exp08_calibration` | RQ5 | — | analyze-only | — | — | ECE/reliability over exp01 runs (no LLM) |
-| `exp09_smoke` | sanity | 1 cheap | P0 | single | 1 | End-to-end check |
 
 To **swap which experiment runs you only change the `--experiment` flag** —
 no code edits, no refactors. To override the model list without editing
@@ -217,7 +215,7 @@ assuming ~900 input tokens and ~150 output (chat) / ~700 (reasoners) per call.
 | Plan | Calls (approx) | Blended est. | Worst (all as R1) |
 |------|----------------|--------------|-------------------|
 | Large `exp01`, 6 models × **1 rep** (default) | ~37k | **~$19** | ~$78 |
-| Small suite, all exp01–09 (`--suite small`) | ~6.7k | **~$3–4** | ~$14 |
+| Small suite, all thesis experiments (`--suite small`) | ~6.7k | **~$3–4** | ~$14 |
 | Large `exp01`, 6 models × 3 reps (opt-in `--repetitions 3`) | ~111k | ~$57 | ~$235 |
 
 **Recommended thesis budget under $100:**
@@ -226,7 +224,7 @@ assuming ~900 input tokens and ~150 output (chat) / ~700 (reasoners) per call.
 # Default: large suite, 1 rep on exp01 (~$19)
 python harness.py run --experiment exp01_core_matrix
 python harness.py run --experiment exp02_prompt_ablation
-# ... exp03..exp08, exp09_smoke
+# ... exp03..exp08
 
 # Cheap curated pass when iterating
 python harness.py run --experiment exp01_core_matrix --suite small
