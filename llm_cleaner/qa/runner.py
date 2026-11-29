@@ -34,7 +34,6 @@ SCHEMA = REPO_ROOT / "db" / "init" / "01_schema.sql"
 FREE_MODEL_SKIP = frozenset(
     {
         "exp06_scope_scaling",
-        "exp09_smoke",
     }
 )
 

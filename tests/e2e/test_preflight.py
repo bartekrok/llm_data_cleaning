@@ -32,5 +32,5 @@ def _postgres_ready() -> bool:
 def test_e2e_preflight_writes_qa_not_runs():
     from tools.e2e_preflight import main
 
-    rc = main(["--limit", "2", "--suite", "small", "--experiments", "exp09_smoke"])
+    rc = main(["--limit", "2", "--suite", "small", "--experiments", "exp01_core_matrix"])
     assert rc == 0

@@ -1,11 +1,12 @@
 """Backwards-compatible shim.
 
 The original CLI was `python script.py <test_folder>`. The new harness
-lives in harness.py. Running script.py with no args triggers the smoke
-experiment; passing a folder still works for the legacy one-off run.
+lives in harness.py. Passing a folder still works for the legacy one-off
+run; with no args this prints a pointer to the harness.
 
 For everything else use:
     python harness.py seed
+    python harness.py qa --model-mode mock
     python harness.py run --experiment <name>
     python harness.py analyze --experiment-id <uuid>
 """
@@ -75,9 +76,12 @@ def main() -> int:
     if args.test_folder:
         return legacy_one_off(args.test_folder)
 
-    print("Use `python harness.py --help`. Running smoke experiment by default.")
-    from harness import main as harness_main
-    return harness_main(["run", "--experiment", "exp09_smoke"])
+    print(
+        "Use `python harness.py --help` (seed / qa / run / analyze). "
+        "Per-experiment QA replaced the old smoke experiment.",
+        file=sys.stderr,
+    )
+    return 2
 
 
 if __name__ == "__main__":

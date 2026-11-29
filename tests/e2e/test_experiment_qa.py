@@ -76,7 +76,6 @@ def test_all_experiments_qa_session_passes(qa_session_mock):
         "exp06_scope_scaling",
         "exp07_baselines",
         "exp08_calibration",
-        "exp09_smoke",
     ],
 )
 def test_each_experiment_qa_ok(qa_session_mock, name: str):

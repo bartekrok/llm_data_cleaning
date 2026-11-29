@@ -116,7 +116,7 @@ def check_failure_classifier() -> None:
 
 
 def check_experiments() -> None:
-    assert len(EXPERIMENT_NAMES) == 8
+    assert len(EXPERIMENT_NAMES) == 7
     for name in EXPERIMENT_NAMES:
         fn = get_experiment(name)
         assert callable(fn), f"{name} not callable"
@@ -234,7 +234,7 @@ def main() -> int:
     print("To actually run an experiment you still need:")
     print("  1. docker compose up -d postgres   (or a local Postgres)")
     print("  2. python harness.py seed")
-    print("  3. python harness.py run --experiment exp09_smoke")
+    print("  3. python harness.py qa --model-mode mock")
     return 0
 
 

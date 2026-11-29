@@ -21,7 +21,6 @@ EXPERIMENT_NAMES = (
     "exp06_scope_scaling",
     "exp07_baselines",
     "exp08_calibration",
-    "exp09_smoke",
 )
 
 
