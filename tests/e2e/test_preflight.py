@@ -1,11 +1,4 @@
-"""Pytest wrapper around the zero-cost e2e preflight.
-
-Skipped automatically when Postgres is unreachable so unit CI without
-a DB still passes. Run explicitly:
-
-    LLM_MOCK=1 pytest tests/e2e/test_preflight.py -q
-    python tools/e2e_preflight.py
-"""
+"""Compat: old preflight entrypoint still works and writes qa_runs only."""
 
 from __future__ import annotations
 
@@ -36,38 +29,8 @@ def _postgres_ready() -> bool:
 
 
 @pytest.mark.skipif(not _postgres_ready(), reason="Postgres not available")
-def test_all_experiments_write_runs(tmp_path: Path) -> None:
+def test_e2e_preflight_writes_qa_not_runs():
     from tools.e2e_preflight import main
 
-    rc = main(
-        [
-            "--limit",
-            "2",
-            "--suite",
-            "small",
-            "--out",
-            str(tmp_path / "reports"),
-        ]
-    )
+    rc = main(["--limit", "2", "--suite", "small", "--experiments", "exp09_smoke"])
     assert rc == 0
-
-
-@pytest.mark.skipif(not _postgres_ready(), reason="Postgres not available")
-def test_mock_cleaner_no_network() -> None:
-    from llm_cleaner.clients.mock_llm import MockOpenRouterCleaner
-    from llm_cleaner.prompts import P0_BASELINE, build_single
-
-    cleaner = MockOpenRouterCleaner("test/mock-model")
-    messages, rf = build_single(P0_BASELINE, "Apple", ["Apple", "Banana"])
-    result = cleaner.clean(
-        "Apple",
-        ["Apple", "Banana"],
-        prompt_variant=P0_BASELINE,
-        prompt_messages=messages,
-        response_format=rf,
-    )
-    assert result.state == "acceptance"
-    assert result.value == "Apple"
-    assert result.provider == "mock-openrouter"
-    assert result.cost_usd == 0.0
-    assert result.raw_response and result.raw_response.get("mock") is True

@@ -1,0 +1,53 @@
+name: Free-model e2e QA
+
+# Optional live smoke against OpenRouter's free model. Does not write to `runs`.
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [labeled]
+
+jobs:
+  free-model-qa:
+    name: Free-model QA (gemma :free → qa_runs)
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      contains(github.event.pull_request.labels.*.name, 'free-model-qa')
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: llm_cleaning
+          POSTGRES_USER: llm
+          POSTGRES_PASSWORD: llm
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U llm -d llm_cleaning"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: llm_cleaning
+      POSTGRES_USER: llm
+      POSTGRES_PASSWORD: llm
+      RUN_FREE_MODEL_QA: "1"
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Require API key
+        run: |
+          if [ -z "$OPENROUTER_API_KEY" ]; then
+            echo "OPENROUTER_API_KEY secret missing — add it or run workflow_dispatch after configuring secrets."
+            exit 1
+          fi
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Free-model QA
+        run: pytest tests/e2e/test_free_model_qa.py -q

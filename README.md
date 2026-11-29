@@ -47,15 +47,18 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
    pip install -r requirements.txt
    ```
 4. **Seed the test cases**: `python harness.py seed`
-5. **Zero-cost e2e preflight** (mock LLM, real Postgres — run this before paid jobs):
+5. **Zero-cost QA** (mock LLM → ``qa_runs``, never thesis ``runs``):
    ```powershell
-   python harness.py e2e
-   # or: python tools/e2e_preflight.py
+   python harness.py qa --model-mode mock
+   # alias: python harness.py e2e
    ```
-   Asserts every experiment writes `runs` rows (models/prompts/modes/confidence)
-   and that `analyze` works. Spends **$0** on OpenRouter (`LLM_MOCK=1`).
-6. **Optional live smoke** (tiny real API spend): `python harness.py run --experiment exp09_smoke`
-7. **Analyze**:
+   CI runs the same path on every PR (`tests/e2e/test_experiment_qa.py`).
+6. **Optional free-model QA** (OpenRouter `:free` model → ``qa_runs``):
+   ```powershell
+   python harness.py qa --model-mode free_model --limit 1
+   ```
+7. **Optional live smoke** (tiny real API spend into ``runs``): `python harness.py run --experiment exp09_smoke`
+8. **Analyze** thesis results:
    `python harness.py analyze --experiment-id <uuid> --out reports/`
 
 ## Running an experiment
@@ -99,6 +102,21 @@ Gold labels in `large_tests/` use predicate `expected.jsonl` (referent-based
 `one_of` / `empty` / `same_referent_as_input`). The seeder maps the **primary**
 allowed entry into `expected_state` / `expected_value` for the harness. Rebuild
 the corpus with `python generate_data.py` (fixed seed).
+
+## Database tables (thesis vs QA)
+
+| Table | Purpose |
+|-------|---------|
+| `test_cases` | Seeded gold inputs |
+| `runs` | **Thesis / real experiment results** — query these for matrices |
+| `qa_sessions` / `qa_runs` | CI / mock / free-model smoke logs (kept separate) |
+
+Handy views over thesis `runs`: `runs_summary`, `v_accuracy_model_scenario`,
+`v_accuracy_model_prompt`, `v_accuracy_model_mode`. QA has `qa_runs_summary`.
+
+Per-experiment **contracts** live in `llm_cleaner/qa/contracts.py`. If you change
+an experiment’s scenarios / modes / prompts, update the contract in the same PR;
+CI fails on drift and prints what to fix.
 
 ## Experiment registry
 

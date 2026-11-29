@@ -78,6 +78,9 @@ class RunContext:
     verbose: bool = True
     suite: str = "large"
     repetitions: Optional[int] = None  # CLI override; None → experiment default
+    # Persist thesis results to `runs`, or CI/QA smoke to `qa_runs`.
+    results_table: str = "runs"
+    qa_session_id: Optional[str] = None
     cleaner_cache: dict[str, Cleaner] = field(default_factory=dict)
 
     def get_cleaner(self, model_id: str) -> Cleaner:
@@ -211,6 +214,9 @@ def run_matrix(
                                 result=result,
                                 is_correct=is_correct,
                                 failure_mode=failure_mode,
+                                suite=ctx.suite,
+                                table=ctx.results_table,
+                                qa_session_id=ctx.qa_session_id,
                             )
                             rows_inserted += 1
                             if rows_inserted % 25 == 0:
@@ -379,6 +385,9 @@ def run_batch_matrix(
                                         is_correct=is_correct,
                                         failure_mode=failure_mode,
                                         scope_size=len(scope),
+                                        suite=ctx.suite,
+                                        table=ctx.results_table,
+                                        qa_session_id=ctx.qa_session_id,
                                     )
                                     rows_inserted += 1
                             if rows_inserted % 25 == 0:
@@ -428,11 +437,17 @@ def make_context(
     dry_run: bool = False,
     suite: str = "large",
     repetitions: Optional[int] = None,
+    results_table: str = "runs",
+    qa_session_id: Optional[str] = None,
 ) -> Iterator[RunContext]:
     if suite not in SUITE_PREFIXES:
         raise ValueError(f"Unknown suite {suite!r}; choose from {sorted(SUITE_PREFIXES)}")
     if repetitions is not None and repetitions < 1:
         raise ValueError(f"repetitions must be >= 1, got {repetitions}")
+    if results_table not in ("runs", "qa_runs"):
+        raise ValueError(f"results_table must be 'runs' or 'qa_runs', got {results_table!r}")
+    if results_table == "qa_runs" and not qa_session_id:
+        raise ValueError("qa_session_id is required when results_table='qa_runs'")
     experiment_id = str(uuid.uuid4())
     with connect() as conn:
         ctx = RunContext(
@@ -443,6 +458,8 @@ def make_context(
             dry_run=dry_run,
             suite=suite,
             repetitions=repetitions,
+            results_table=results_table,
+            qa_session_id=qa_session_id,
         )
         ctx.log(f"=== Experiment {experiment_name} ({experiment_id}) suite={suite} ===")
         yield ctx
