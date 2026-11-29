@@ -48,8 +48,8 @@ BASELINE_FUZZY = "baseline/fuzzy"
 BASELINE_EMBED = "baseline/embedding"
 BASELINE_NAMES = (BASELINE_FUZZY, BASELINE_EMBED)
 
-# Path prefixes for --suite. Default "small" keeps expensive experiments off
-# the ~6k-row large_tests/ corpus unless the user opts in.
+# Path prefixes for --suite. Default "large" prefers the ~6k-row corpus for
+# reliable estimates; pass --suite small for cheap curated/dev runs.
 SUITE_PREFIXES: dict[str, Optional[tuple[str, ...]]] = {
     "small": ("not_mixed_tests/", "mixed_tests/", "tests_data/"),
     "large": ("large_tests/",),
@@ -76,7 +76,7 @@ class RunContext:
     limit: Optional[int] = None
     dry_run: bool = False
     verbose: bool = True
-    suite: str = "small"
+    suite: str = "large"
     repetitions: Optional[int] = None  # CLI override; None → experiment default
     cleaner_cache: dict[str, Cleaner] = field(default_factory=dict)
 
@@ -382,12 +382,12 @@ def load_cases(
     """Convenience: read test cases from the DB and apply ctx.limit.
 
     When `name_prefixes` is omitted, filters by `ctx.suite` so default runs
-    stay on the small curated suites and skip `large_tests/` unless
-    `--suite large` or `--suite all` is passed.
+    use `large_tests/`. Pass ``--suite small`` for the curated folders or
+    ``--suite all`` for every seeded path.
     """
     prefixes: Optional[Sequence[str]] = name_prefixes
     if prefixes is None:
-        suite_prefixes = SUITE_PREFIXES.get(ctx.suite, SUITE_PREFIXES["small"])
+        suite_prefixes = SUITE_PREFIXES.get(ctx.suite, SUITE_PREFIXES["large"])
         prefixes = suite_prefixes
     cases = fetch_test_cases(
         ctx.conn,
@@ -404,7 +404,7 @@ def make_context(
     *,
     limit: Optional[int] = None,
     dry_run: bool = False,
-    suite: str = "small",
+    suite: str = "large",
     repetitions: Optional[int] = None,
 ) -> Iterator[RunContext]:
     if suite not in SUITE_PREFIXES:

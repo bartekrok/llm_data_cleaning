@@ -12,8 +12,8 @@ Examples:
     python harness.py e2e                      # run before spending API budget
     python harness.py run --experiment exp09_smoke
     python harness.py run --experiment exp01_core_matrix --limit 10
-    python harness.py run --experiment exp01_core_matrix --suite large
-    python harness.py run --experiment exp07_baselines --suite large --limit 20
+    python harness.py run --experiment exp01_core_matrix --suite small
+    python harness.py run --experiment exp07_baselines --suite small --limit 20
     python harness.py analyze --experiment-id <uuid> --out reports/
     python harness.py list
 """
@@ -150,8 +150,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument(
         "--suite",
         choices=("small", "large", "all"),
-        default="small",
-        help="Which test folders to include: small (default), large_tests/, or all",
+        default="large",
+        help="Which test folders to include: large_tests/ (default), small curated, or all",
     )
     p_run.add_argument("--dry-run", action="store_true", help="Compute but do not insert runs")
     p_run.add_argument(

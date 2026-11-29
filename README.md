@@ -78,21 +78,22 @@ Each invocation prints an `experiment_id` UUID at the end; pass it to
 The `--limit N` flag truncates the test set to N for development runs
 and applies to every experiment.
 
-### Suites: small vs large
+### Suites: large vs small
 
-By default experiments run on the **small** suite only
-(`not_mixed_tests/`, `mixed_tests/`, `tests_data/`). The generated
-`large_tests/` corpus (~6188 inputs across 10 domains + a big mixed set)
-is seeded into Postgres but excluded unless you opt in:
+By default experiments run on the **large** suite
+(`large_tests/` — ~6188 inputs across 10 domains + a big mixed set) so
+headline numbers rest on a high sample count. Use `--suite small` for
+cheap curated/dev runs (`not_mixed_tests/`, `mixed_tests/`, `tests_data/`):
 
 ```powershell
-python harness.py run --experiment exp07_baselines --suite large --limit 50
+python harness.py run --experiment exp01_core_matrix --suite small
+python harness.py run --experiment exp07_baselines --suite small --limit 50
 python harness.py run --experiment exp01_core_matrix --suite all --limit 20
 ```
 
-`--suite` values: `small` (default), `large`, `all`.
-On `large`/`all`, `exp01_core_matrix` defaults to **1 repetition** (use
-`--repetitions 3` only if budget allows).
+`--suite` values: `large` (default), `small`, `all`.
+On `large`/`all`, `exp01_core_matrix` (and `exp03`) default to **1 repetition**
+(use `--repetitions 3` only if budget allows).
 
 Gold labels in `large_tests/` use predicate `expected.jsonl` (referent-based
 `one_of` / `empty` / `same_referent_as_input`). The seeder maps the **primary**
@@ -103,9 +104,9 @@ the corpus with `python generate_data.py` (fixed seed).
 
 | Name | RQ | Models | Prompts | Modes | Reps | Notes |
 |------|----|--------|---------|-------|------|-------|
-| `exp01_core_matrix` | RQ1 | 6 | P0 | single | 3 (1 on large) | Headline accuracy; 1 rep on `--suite large` |
+| `exp01_core_matrix` | RQ1 | 6 | P0 | single | 3 (1 on large) | Headline accuracy; default suite is large (1 rep) |
 | `exp02_prompt_ablation` | RQ2 | 6 | P0..P4 | single | 3 | Is prompt > model? |
-| `exp03_batch_vs_single` | RQ3a | 6 | P0 | single + batch x4 shuffles | 3 | Order bias |
+| `exp03_batch_vs_single` | RQ3a | 6 | P0 | single + batch x4 shuffles | 3 (1 on large) | Order bias; 1 rep on large/all |
 | `exp04_variance` | RQ5 | 3 cheap | P0 | single | 10 | T ∈ {0, 0.1, 0.7, 1.0} |
 | `exp05_adversarial` | RQ1 robust | 6 | P0 | single | 3 | Injection, homoglyphs, emoji |
 | `exp06_scope_scaling` | RQ3b | 3 cheap | P0 | single | 3 | Scope sizes 5/20/50/200 |
@@ -199,26 +200,28 @@ assuming ~900 input tokens and ~150 output (chat) / ~700 (reasoners) per call.
 
 | Plan | Calls (approx) | Blended est. | Worst (all as R1) |
 |------|----------------|--------------|-------------------|
-| Small suite, all exp01–09 (defaults) | ~6.7k | **~$3–4** | ~$14 |
-| Large `exp01`, 6 models × **1 rep** (default on `--suite large`) | ~37k | **~$19** | ~$78 |
+| Large `exp01`, 6 models × **1 rep** (default) | ~37k | **~$19** | ~$78 |
+| Small suite, all exp01–09 (`--suite small`) | ~6.7k | **~$3–4** | ~$14 |
 | Large `exp01`, 6 models × 3 reps (opt-in `--repetitions 3`) | ~111k | ~$57 | ~$235 |
 
 **Recommended thesis budget under $100:**
 
 ```powershell
-# 1) All RQs on curated small suite (~$4)
+# Default: large suite, 1 rep on exp01 (~$19)
 python harness.py run --experiment exp01_core_matrix
 python harness.py run --experiment exp02_prompt_ablation
 # ... exp03..exp08, exp09_smoke
 
-# 2) Large confirmation pass — 1 rep is the default for suite=large
-python harness.py run --experiment exp01_core_matrix --suite large
+# Cheap curated pass when iterating
+python harness.py run --experiment exp01_core_matrix --suite small
 ```
 
-Expected total **~$22–35** (with token/retry headroom still under **$100**).
-Do **not** pass `--repetitions 3` on the full large suite unless you have
-budget left — that is the ~$235 worst-case path. Use `--limit N` for
-dev; `--repetitions N` overrides the suite default.
+Expected total for the large default path depends on which follow-on
+experiments you run; `exp01` alone is **~$19** blended. Stay under
+**$100** by keeping the large-suite 1-rep default. Do **not** pass
+`--repetitions 3` on the full large suite unless you have budget left —
+that is the ~$235 worst-case path. Use `--limit N` for dev;
+`--repetitions N` overrides the suite default.
 
 ## Legacy mode
 

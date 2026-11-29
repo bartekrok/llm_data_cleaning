@@ -5,21 +5,29 @@ For each of the 4 mixed-test sets we run:
 - batch_ordered (all values in one API call, original order)
 - batch_shuffled (3 shuffled orderings) - tests position bias
 
-Models: all 6. Prompt: P0_baseline. Repetitions: 3 per condition.
+Models: all 6. Prompt: P0_baseline. Repetitions: 3 on small, 1 on
+large/all (same budget rule as exp01).
 """
 
 from __future__ import annotations
 
 from collections import defaultdict
 
-from llm_cleaner.core import RunContext, load_cases, run_batch_matrix, run_matrix
+from llm_cleaner.core import (
+    RunContext,
+    load_cases,
+    run_batch_matrix,
+    run_matrix,
+    suite_repetitions,
+)
 from llm_cleaner.experiments._models import models_or_env_override
 from llm_cleaner.prompts import P0_BASELINE
 
 
 def run(ctx: RunContext) -> None:
     cases = load_cases(ctx, scenarios=["mixed"])
-    reps = ctx.repetitions if ctx.repetitions is not None else 3
+    # Large mixed (~1k rows) × batch shuffles blows budget at 3 reps.
+    reps = ctx.repetitions if ctx.repetitions is not None else suite_repetitions(ctx.suite)
 
     # First: single-mode baseline over the mixed cases (so we can compare).
     run_matrix(
