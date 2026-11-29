@@ -30,12 +30,8 @@ from llm_cleaner.seed import iter_test_cases
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SCHEMA = REPO_ROOT / "db" / "init" / "01_schema.sql"
 
-# These experiments hardcode model IDs and ignore LLM_MODELS — skip in free-model QA.
-FREE_MODEL_SKIP = frozenset(
-    {
-        "exp06_scope_scaling",
-    }
-)
+# Experiments that hardcode model IDs and ignore LLM_MODELS — skip in free-model QA.
+FREE_MODEL_SKIP = frozenset()
 
 
 @dataclass

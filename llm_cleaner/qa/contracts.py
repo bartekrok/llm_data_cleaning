@@ -107,7 +107,11 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
         name="exp06_scope_scaling",
         required_modes=("single",),
         required_prompts=("P0_baseline",),
-        notes="Scope-size curve; tests_data/scope_scaling only.",
+        notes="RQ3b: all 6 models; 100 inputs × scopes 100/150/200/250.",
+        source_checks=(
+            ("llm_cleaner.experiments.exp06_scope_scaling.SCOPE_SIZES", (100, 150, 200, 250)),
+            ("llm_cleaner.experiments.exp06_scope_scaling.INPUT_COUNT", 100),
+        ),
     ),
     "exp07_baselines": ExperimentContract(
         name="exp07_baselines",
