@@ -15,7 +15,7 @@ Variants:
     P2_COT             - same + "think step by step"
     P3_STRICT_SCHEMA   - structured outputs via response_format
     P4_MINIMAL         - terse, schema-only
-    P_WITH_CONFIDENCE  - P0 + extra confidence field (for exp08)
+    P_WITH_CONFIDENCE  - P0 + extra confidence field (used by exp01; exp08 analyzes it)
 
 Each builder also has a *_batch counterpart that takes a list of
 values and asks for a JSON array of results.

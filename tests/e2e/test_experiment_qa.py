@@ -84,7 +84,8 @@ def test_each_experiment_qa_ok(qa_session_mock, name: str):
     assert name in by_name, f"{name} missing from QA session"
     result = by_name[name]
     assert result.ok, f"{name} failures: {result.failures}\n{result.error or ''}"
-    assert result.stats.get("n", 0) > 0
+    if not result.stats.get("analyze_only"):
+        assert result.stats.get("n", 0) > 0
 
 
 @pytest.mark.skipif(not _postgres_ready(), reason="Postgres not available")
