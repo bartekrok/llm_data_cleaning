@@ -2,8 +2,8 @@
 
 All 6 models x standard test cases x P0_baseline x single.
 
-Repetitions: 3 on the small suite (variance for heatmaps); 1 on
-``--suite large|all`` so a full 6k-row pass stays inside a ~$100 budget.
+Default suite is ``large`` (~6k rows). Repetitions: 1 on large/all
+(budget); 3 on ``--suite small`` (variance for heatmaps).
 Override with ``harness.py run --repetitions N``.
 """
 

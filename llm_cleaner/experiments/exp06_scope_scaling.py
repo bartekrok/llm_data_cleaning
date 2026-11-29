@@ -16,7 +16,13 @@ from llm_cleaner.prompts import P0_BASELINE
 
 
 def run(ctx: RunContext) -> None:
-    cases = load_cases(ctx, scenarios=["scope_scaling"])
+    # Scope-scaling cases live only under tests_data/; pin the prefix so
+    # --suite large (the default) still finds them.
+    cases = load_cases(
+        ctx,
+        scenarios=["scope_scaling"],
+        name_prefixes=("tests_data/",),
+    )
     reps = ctx.repetitions if ctx.repetitions is not None else 3
     run_matrix(
         ctx,
