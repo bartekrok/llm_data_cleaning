@@ -106,7 +106,7 @@ the corpus with `python generate_data.py` (fixed seed).
 |------|----|--------|---------|-------|------|-------|
 | `exp01_core_matrix` | RQ1 | 6 | P0 | single | 3 (1 on large) | Headline accuracy; default suite is large (1 rep) |
 | `exp02_prompt_ablation` | RQ2 | 6 | P0..P4 | single | 3 (1 on large) | 6 cases × 4 scenarios; is prompt > model? |
-| `exp03_batch_vs_single` | RQ3a | 6 | P0 | single + batch x4 shuffles | 3 (1 on large) | Order bias; 1 rep on large/all |
+| `exp03_batch_vs_single` | RQ3a | 6 | P0 | batch ordered + input shuffle + scope shuffle | 3 (1 on large) | Same cases as exp01; no single (see exp01) |
 | `exp04_variance` | RQ5 | 3 cheap | P0 | single | 10 | T ∈ {0, 0.1, 0.7, 1.0} |
 | `exp05_adversarial` | RQ1 robust | 6 | P0 | single | 3 | Injection, homoglyphs, emoji |
 | `exp06_scope_scaling` | RQ3b | 3 cheap | P0 | single | 3 | Scope sizes 5/20/50/200 |

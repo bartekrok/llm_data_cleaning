@@ -152,9 +152,18 @@ def _expectations(name: str, stats: dict, limit: int) -> list[str]:
         _assert(set(ALL_MODELS) <= models, f"{name}: missing models", failures)
 
     elif name == "exp03_batch_vs_single":
-        _assert("single" in modes, f"{name}: missing single", failures)
-        batch_modes = {m for m in modes if m.startswith("batch")}
-        _assert(len(batch_modes) >= 2, f"{name}: expected batch modes, got {modes}", failures)
+        _assert("single" not in modes, f"{name}: single mode should be removed (covered by exp01)", failures)
+        _assert("batch_ordered" in modes, f"{name}: missing batch_ordered, got {modes}", failures)
+        _assert(
+            any(m.startswith("batch_input_shuffle") for m in modes),
+            f"{name}: missing batch_input_shuffle*, got {modes}",
+            failures,
+        )
+        _assert(
+            any(m.startswith("batch_scope_shuffle") for m in modes),
+            f"{name}: missing batch_scope_shuffle*, got {modes}",
+            failures,
+        )
         _assert(set(ALL_MODELS) <= models, f"{name}: missing models", failures)
 
     elif name == "exp04_variance":
