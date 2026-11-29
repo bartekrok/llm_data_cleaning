@@ -33,7 +33,6 @@ SCHEMA = REPO_ROOT / "db" / "init" / "01_schema.sql"
 # These experiments hardcode model IDs and ignore LLM_MODELS — skip in free-model QA.
 FREE_MODEL_SKIP = frozenset(
     {
-        "exp04_variance",
         "exp06_scope_scaling",
         "exp09_smoke",
     }
