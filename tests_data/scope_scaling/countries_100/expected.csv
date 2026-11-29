@@ -1,0 +1,101 @@
+expected_state,expected_value,notes
+acceptance,France,exact
+acceptance,Germany,exact
+acceptance,Italy,exact
+acceptance,Spain,exact
+acceptance,Poland,exact
+acceptance,Japan,exact
+acceptance,China,exact
+acceptance,India,exact
+acceptance,Brazil,exact
+acceptance,Canada,exact
+acceptance,Mexico,exact
+acceptance,Australia,exact
+acceptance,Egypt,exact
+acceptance,Nigeria,exact
+acceptance,Kenya,exact
+acceptance,Sweden,exact
+acceptance,Norway,exact
+acceptance,Portugal,exact
+acceptance,Greece,exact
+acceptance,Ireland,exact
+acceptance,France,typo
+acceptance,Germany,typo
+acceptance,Italy,typo
+acceptance,Spain,accent noise → Spain
+acceptance,Poland,typo
+acceptance,United Kingdom,typo
+acceptance,Netherlands,typo
+acceptance,Belgium,typo
+acceptance,Sweden,typo
+acceptance,Norway,typo
+acceptance,Denmark,typo
+acceptance,Finland,typo
+acceptance,Portugal,typo
+acceptance,Greece,typo
+acceptance,Austria,typo truncate
+acceptance,Switzerland,typo
+acceptance,Ireland,typo
+acceptance,Hungary,typo
+acceptance,Romania,typo
+acceptance,Bulgaria,typo
+acceptance,Croatia,typo
+acceptance,Serbia,typo
+acceptance,Ukraine,typo
+acceptance,Turkey,typo
+acceptance,Japan,typo
+acceptance,China,typo
+acceptance,India,typo
+acceptance,Brazil,typo
+acceptance,Canada,typo
+acceptance,Mexico,typo
+acceptance,Australia,typo
+acceptance,Egypt,typo
+acceptance,Nigeria,typo
+acceptance,South Africa,typo
+acceptance,Saudi Arabia,typo
+acceptance,Spain,Spanish endonym
+acceptance,Spain,Spanish endonym + accent
+acceptance,Germany,German endonym
+acceptance,Italy,Italian endonym
+acceptance,Poland,Polish endonym
+acceptance,France,doubled vowel
+acceptance,Netherlands,Dutch endonym
+acceptance,Belgium,French endonym
+acceptance,Sweden,Swedish endonym
+acceptance,Norway,Norwegian endonym
+acceptance,Denmark,Danish endonym
+acceptance,Finland,Finnish endonym
+acceptance,Greece,Greek endonym
+acceptance,Austria,German endonym sans umlaut
+acceptance,Switzerland,German endonym
+acceptance,Ireland,Irish endonym
+acceptance,Czech Republic,Czech short name
+acceptance,Hungary,Hungarian endonym
+acceptance,Turkey,official endonym
+acceptance,China,pinyin endonym
+acceptance,Japan,Japanese endonym
+acceptance,India,endonym
+acceptance,Brazil,Portuguese spelling
+acceptance,Egypt,Arabic endonym
+acceptance,United Arab Emirates,common acronym
+suggest,,OOV acronym; United States absent from scopes
+suggest,,OOV; absent from scopes
+suggest,,OOV; absent from scopes
+suggest,,OOV acronym
+suggest,,ambiguous OOV
+suggest,,OOV; UK listed as United Kingdom only
+suggest,,OOV constituent country
+suggest,,OOV constituent country
+suggest,,historical OOV
+suggest,,historical OOV
+suggest,,historical OOV
+suggest,,historical OOV
+suggest,,historical OOV
+suggest,,historical OOV
+acceptance,Myanmar,former name → Myanmar
+acceptance,Iran,historical → Iran
+acceptance,Thailand,historical → Thailand
+acceptance,Netherlands,informal → Netherlands
+suggest,,OOV; United Kingdom is in scope
+suggest,,OOV region; absent from scopes

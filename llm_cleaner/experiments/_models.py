@@ -29,13 +29,6 @@ RECOMMENDED = [
 
 ALL_MODELS = MANDATORY + RECOMMENDED
 
-# Used by exp06_scope_scaling (exp04 now uses all models via models_or_env_override).
-CHEAP_REPRESENTATIVES = [
-    "openai/gpt-4o-mini",
-    "openai/gpt-oss-120b",
-    "google/gemini-2.5-flash-lite",
-]
-
 
 def models_or_env_override() -> list[str]:
     """Allow `LLM_MODELS=a,b,c` env override for quick swaps without code edits."""

@@ -30,7 +30,7 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 │   ├── extra/                    typo_ladder, abbreviations, synonyms, ambiguous,
 │   │                             noise, edge_decline, edge_suggest, long_inputs
 │   ├── adversarial/              prompt_injection, homoglyphs, empty_and_emoji
-│   └── scope_scaling/            countries_5, countries_20, countries_50, countries_200
+│   └── scope_scaling/            countries_100, countries_150, countries_200, countries_250
 ├── large_tests/                ~6k-row generated suite (expected.jsonl gold)
 └── generate_data.py            Reproducible generator for large_tests/ (seed=42)
 ```
@@ -124,7 +124,7 @@ CI fails on drift and prints what to fix.
 | `exp02_prompt_ablation` | RQ2 | 6 | P0..P4 | single | 3 (1 on large) | 6 cases × 4 scenarios; is prompt > model? |
 | `exp03_batch_vs_single` | RQ3a | 6 | P0 | batch ordered + input shuffle + scope shuffle | 3 (1 on large) | Same cases as exp01; no single (see exp01) |
 | `exp04_variance` | RQ5 | 6 | P0 | single | 10 | Balanced 6×4 cases; T ∈ {0, 0.1, 0.7, 1.0} |
-| `exp06_scope_scaling` | RQ3b | 3 cheap | P0 | single | 3 | Scope sizes 5/20/50/200 |
+| `exp06_scope_scaling` | RQ3b | 6 | P0 | single | 3 (1 on large) | 100 inputs × scopes 100/150/200/250 |
 | `exp07_baselines` | RQ4 | rapidfuzz + embed | n/a | single | 1 | Same cases as exp01; free, deterministic |
 | `exp08_calibration` | RQ5 | — | analyze-only | — | — | ECE/reliability over exp01 runs (no LLM) |
 
