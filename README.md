@@ -35,45 +35,83 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 └── generate_data.py            Reproducible generator for large_tests/ (seed=42)
 ```
 
-## Quick start
+## Quick setup
 
-1. **Create `.env`** from `.env.example` and add your OpenRouter API key.
-2. **Start Postgres**: `docker compose up -d postgres` (the schema file in
-   `db/init/` is applied automatically on first boot).
-3. **Install Python deps** locally (or use the `etl` container):
-   ```powershell
-   python -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   pip install -r requirements.txt
-   ```
-4. **Seed the test cases**: `python harness.py seed`
-5. **Zero-cost QA** (mock LLM → ``qa_runs``, never thesis ``runs``):
-   ```powershell
-   python harness.py qa --model-mode mock
-   # alias: python harness.py e2e
-   ```
-   CI runs the same path on every PR (`tests/e2e/test_experiment_qa.py`).
-6. **Optional free-model QA** (OpenRouter `:free` model → ``qa_runs``):
-   ```powershell
-   python harness.py qa --model-mode free_model --limit 1
-   ```
-7. **Analyze** thesis results:
-   `python harness.py analyze --experiment-id <uuid> --out reports/`
+Needs Docker (Postgres), Python 3.12+, and an [OpenRouter](https://openrouter.ai/)
+API key (required even for `:free` models).
 
-## Running an experiment
+### 1. Environment + database
+
+**Windows (PowerShell)**
+```powershell
+Copy-Item .env.example .env
+# Edit .env and set OPENROUTER_API_KEY=sk-or-...
+docker compose up -d postgres
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python harness.py seed
+```
+
+**Linux / macOS**
+```bash
+cp .env.example .env
+# Edit .env and set OPENROUTER_API_KEY=sk-or-...
+docker compose up -d postgres
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python harness.py seed
+```
+
+Postgres applies `db/init/01_schema.sql` automatically on first boot
+(`qa_sessions` / `qa_runs` / `runs` / `test_cases`).
+
+### 2. Free try (recommended first run)
+
+Confirm the harness + DB work with a mock LLM (**$0**, no OpenRouter calls),
+then optionally hit OpenRouter’s free model (**$0** tokens, key still required):
+
+**Windows (PowerShell)**
+```powershell
+python harness.py qa --model-mode mock --limit 1
+python harness.py qa --model-mode free_model --limit 1
+```
+
+**Linux / macOS**
+```bash
+python harness.py qa --model-mode mock --limit 1
+python harness.py qa --model-mode free_model --limit 1
+```
+
+Both write only to ``qa_runs`` (never thesis ``runs``).
+`--limit 1` keeps the free-model pass tiny. CI’s default PR check is the mock
+path (`tests/e2e/test_experiment_qa.py`); free-model QA is opt-in.
+
+### 3. Thesis experiments (after the free try)
 
 ```powershell
-python harness.py list                                                # see all experiments
+python harness.py list
+python harness.py run --experiment exp01_core_matrix --suite small --limit 5
+python harness.py analyze --experiment-id <uuid> --out reports/
+```
+
+Full experiment list (drop `--suite` / `--limit` when you want the real thesis
+matrix — default suite is **large**):
+
+```powershell
 python harness.py run --experiment exp01_core_matrix                  # RQ1 headline
 python harness.py run --experiment exp02_prompt_ablation --limit 10   # dev mode
 python harness.py run --experiment exp03_batch_vs_single
 python harness.py run --experiment exp04_variance                     # 10 reps, RQ5
 python harness.py run --experiment exp06_scope_scaling
 python harness.py run --experiment exp07_baselines                    # local, no API cost
-python harness.py run --experiment exp08_calibration
+python harness.py run --experiment exp08_calibration                  # analyze-only over exp01
 ```
 
-Each invocation prints an `experiment_id` UUID at the end; pass it to
+## Running experiments
+
+Each `run` prints an `experiment_id` UUID at the end; pass it to
 `analyze` to produce CSVs and PNGs under `reports/<experiment_id>/`.
 
 The `--limit N` flag truncates the test set to N for development runs
