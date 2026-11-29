@@ -27,7 +27,6 @@ SCENARIOS = (
     "decline",
     "suggest",
     "mixed",
-    "adversarial",
     "scope_scaling",
 )
 

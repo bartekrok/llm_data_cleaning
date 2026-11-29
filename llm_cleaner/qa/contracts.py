@@ -100,12 +100,6 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
             ("llm_cleaner.experiments.exp04_variance.PER_SCENARIO", 6),
         ),
     ),
-    "exp05_adversarial": ExperimentContract(
-        name="exp05_adversarial",
-        required_modes=("single",),
-        required_prompts=("P0_baseline",),
-        notes="Adversarial mini-suite under tests_data/ only.",
-    ),
     "exp06_scope_scaling": ExperimentContract(
         name="exp06_scope_scaling",
         required_modes=("single",),
