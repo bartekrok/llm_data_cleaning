@@ -73,7 +73,6 @@ def test_all_experiments_qa_session_passes(qa_session_mock):
         "exp02_prompt_ablation",
         "exp03_batch_vs_single",
         "exp04_variance",
-        "exp05_adversarial",
         "exp06_scope_scaling",
         "exp07_baselines",
         "exp08_calibration",

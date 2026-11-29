@@ -69,7 +69,6 @@ python harness.py run --experiment exp01_core_matrix                  # RQ1 head
 python harness.py run --experiment exp02_prompt_ablation --limit 10   # dev mode
 python harness.py run --experiment exp03_batch_vs_single
 python harness.py run --experiment exp04_variance                     # 10 reps, RQ5
-python harness.py run --experiment exp05_adversarial
 python harness.py run --experiment exp06_scope_scaling
 python harness.py run --experiment exp07_baselines                    # local, no API cost
 python harness.py run --experiment exp08_calibration
@@ -126,7 +125,6 @@ CI fails on drift and prints what to fix.
 | `exp02_prompt_ablation` | RQ2 | 6 | P0..P4 | single | 3 (1 on large) | 6 cases × 4 scenarios; is prompt > model? |
 | `exp03_batch_vs_single` | RQ3a | 6 | P0 | batch ordered + input shuffle + scope shuffle | 3 (1 on large) | Same cases as exp01; no single (see exp01) |
 | `exp04_variance` | RQ5 | 6 | P0 | single | 10 | Balanced 6×4 cases; T ∈ {0, 0.1, 0.7, 1.0} |
-| `exp05_adversarial` | RQ1 robust | 6 | P0 | single | 3 | Injection, homoglyphs, emoji |
 | `exp06_scope_scaling` | RQ3b | 3 cheap | P0 | single | 3 | Scope sizes 5/20/50/200 |
 | `exp07_baselines` | RQ4 | rapidfuzz + embed | n/a | single | 1 | Free, deterministic |
 | `exp08_calibration` | RQ5 | 6 | P_with_confidence | single | 3 | Reliability diagram, ECE |

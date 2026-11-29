@@ -18,7 +18,6 @@ EXPERIMENT_NAMES = (
     "exp02_prompt_ablation",
     "exp03_batch_vs_single",
     "exp04_variance",
-    "exp05_adversarial",
     "exp06_scope_scaling",
     "exp07_baselines",
     "exp08_calibration",
