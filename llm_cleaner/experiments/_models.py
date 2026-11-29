@@ -29,7 +29,7 @@ RECOMMENDED = [
 
 ALL_MODELS = MANDATORY + RECOMMENDED
 
-# Used by exp04_variance and exp06_scope_scaling.
+# Used by exp06_scope_scaling (exp04 now uses all models via models_or_env_override).
 CHEAP_REPRESENTATIVES = [
     "openai/gpt-4o-mini",
     "openai/gpt-oss-120b",

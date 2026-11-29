@@ -95,7 +95,10 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
         required_modes=("single",),
         required_prompts=("P0_baseline",),
         required_temperatures=(0.0, 0.1, 0.7, 1.0),
-        notes="RQ5 variance across temperatures × many reps.",
+        notes="RQ5: all 6 models; balanced 6×4 cases; 4 temps × 10 reps.",
+        source_checks=(
+            ("llm_cleaner.experiments.exp04_variance.PER_SCENARIO", 6),
+        ),
     ),
     "exp05_adversarial": ExperimentContract(
         name="exp05_adversarial",
