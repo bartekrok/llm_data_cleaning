@@ -127,7 +127,10 @@ def run_one_experiment(
     limit: int,
     suite: str,
 ) -> ExperimentQaResult:
+    from llm_cleaner.qa.contracts import EXPERIMENT_CONTRACTS
+
     fn = get_experiment(name)
+    contract = EXPERIMENT_CONTRACTS.get(name)
     try:
         with make_context(
             name,
@@ -139,8 +142,32 @@ def run_one_experiment(
             qa_session_id=session_id,
         ) as ctx:
             ctx.verbose = False
+            # Analyze-only experiments need a temp out dir and prior exp01 rows.
+            if contract and contract.analyze_only:
+                import tempfile
+
+                tmp = tempfile.mkdtemp(prefix="qa_exp08_")
+                os.environ["CALIBRATION_OUT"] = tmp
             fn(ctx)
             eid = ctx.experiment_id
+
+        if contract and contract.analyze_only:
+            out = Path(os.environ.get("CALIBRATION_OUT", "reports/exp08_calibration"))
+            bins = list(out.rglob("reliability_bins.csv"))
+            failures: list[str] = []
+            if not bins:
+                failures.append(
+                    f"{name}: expected reliability_bins.csv under {out} "
+                    "(did exp01 write confidence?)"
+                )
+            return ExperimentQaResult(
+                name=name,
+                experiment_id=eid,
+                ok=not failures,
+                failures=failures,
+                stats={"n": 0, "analyze_only": True, "artifacts": [str(p) for p in bins]},
+            )
+
         with connect() as conn:
             stats = _fetch_qa_stats(conn, eid)
         failures = assert_contract(

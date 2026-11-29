@@ -53,7 +53,11 @@ def _safe_savefig(fig, path: Path) -> None:
 def _load_runs(
     experiment_id: Optional[str],
     experiment_name: Optional[str],
+    *,
+    table: str = "runs",
 ) -> pd.DataFrame:
+    if table not in ("runs", "qa_runs"):
+        raise ValueError(f"Unknown results table {table!r}")
     where = []
     params: list[Any] = []
     if experiment_id:
@@ -68,7 +72,7 @@ def _load_runs(
         "actual_state, actual_value, actual_message, actual_confidence, "
         "expected_state, expected_value, is_correct, failure_mode, "
         "latency_ms, tokens_in, tokens_out, cost_usd, response_format_used, provider, seed "
-        "FROM runs"
+        f"FROM {table}"
     )
     if where:
         sql += " WHERE " + " AND ".join(where)
@@ -421,8 +425,9 @@ def analyze_experiment(
     experiment_id: Optional[str],
     experiment_name: Optional[str],
     out_dir: Path,
+    table: str = "runs",
 ) -> None:
-    df = _load_runs(experiment_id, experiment_name)
+    df = _load_runs(experiment_id, experiment_name, table=table)
     if df.empty:
         print("No runs found for the given filters.")
         return

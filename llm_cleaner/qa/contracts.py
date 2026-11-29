@@ -20,7 +20,7 @@ QA_FREE_MODEL = "google/gemma-4-31b-it:free"
 class ExperimentContract:
     name: str
     # Substrings or exact mode names that must appear in written qa_runs.
-    required_modes: tuple[str, ...]
+    required_modes: tuple[str, ...] = ()
     forbidden_modes: tuple[str, ...] = ()
     required_prompts: tuple[str, ...] = ()
     # If set, every written model must be in this set (after env override).
@@ -29,6 +29,8 @@ class ExperimentContract:
     required_models: tuple[str, ...] = ()
     required_temperatures: tuple[float, ...] = ()
     require_confidence: bool = False
+    # Analyze-only experiments (no LLM / no new qa_runs rows).
+    analyze_only: bool = False
     # Documented design notes — shown when drift is detected.
     notes: str = ""
     # Optional import path checks: ("module.attr", expected_value_or_None)
@@ -49,8 +51,9 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
     "exp01_core_matrix": ExperimentContract(
         name="exp01_core_matrix",
         required_modes=("single",),
-        required_prompts=("P0_baseline",),
-        notes="RQ1 headline; same core scenarios; single only.",
+        required_prompts=("P_with_confidence",),
+        require_confidence=True,
+        notes="RQ1 headline + confidence; feeds exp08 analyze-only.",
         source_checks=(
             (
                 "llm_cleaner.experiments.exp01_core_matrix.SCENARIOS",
@@ -120,10 +123,8 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
     ),
     "exp08_calibration": ExperimentContract(
         name="exp08_calibration",
-        required_modes=("single",),
-        required_prompts=("P_with_confidence",),
-        require_confidence=True,
-        notes="Confidence calibration / ECE.",
+        analyze_only=True,
+        notes="Analyze-only over exp01 runs (reliability / ECE); no LLM calls.",
     ),
     "exp09_smoke": ExperimentContract(
         name="exp09_smoke",
