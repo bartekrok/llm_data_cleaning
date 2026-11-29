@@ -105,7 +105,7 @@ the corpus with `python generate_data.py` (fixed seed).
 | Name | RQ | Models | Prompts | Modes | Reps | Notes |
 |------|----|--------|---------|-------|------|-------|
 | `exp01_core_matrix` | RQ1 | 6 | P0 | single | 3 (1 on large) | Headline accuracy; default suite is large (1 rep) |
-| `exp02_prompt_ablation` | RQ2 | 6 | P0..P4 | single | 3 | Is prompt > model? |
+| `exp02_prompt_ablation` | RQ2 | 6 | P0..P4 | single | 3 (1 on large) | 6 cases × 4 scenarios; is prompt > model? |
 | `exp03_batch_vs_single` | RQ3a | 6 | P0 | single + batch x4 shuffles | 3 (1 on large) | Order bias; 1 rep on large/all |
 | `exp04_variance` | RQ5 | 3 cheap | P0 | single | 10 | T ∈ {0, 0.1, 0.7, 1.0} |
 | `exp05_adversarial` | RQ1 robust | 6 | P0 | single | 3 | Injection, homoglyphs, emoji |
