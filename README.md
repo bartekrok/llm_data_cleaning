@@ -126,7 +126,7 @@ CI fails on drift and prints what to fix.
 | `exp03_batch_vs_single` | RQ3a | 6 | P0 | batch ordered + input shuffle + scope shuffle | 3 (1 on large) | Same cases as exp01; no single (see exp01) |
 | `exp04_variance` | RQ5 | 6 | P0 | single | 10 | Balanced 6×4 cases; T ∈ {0, 0.1, 0.7, 1.0} |
 | `exp06_scope_scaling` | RQ3b | 3 cheap | P0 | single | 3 | Scope sizes 5/20/50/200 |
-| `exp07_baselines` | RQ4 | rapidfuzz + embed | n/a | single | 1 | Free, deterministic |
+| `exp07_baselines` | RQ4 | rapidfuzz + embed | n/a | single | 1 | Same cases as exp01; free, deterministic |
 | `exp08_calibration` | RQ5 | 6 | P_with_confidence | single | 3 | Reliability diagram, ECE |
 | `exp09_smoke` | sanity | 1 cheap | P0 | single | 1 | End-to-end check |
 

@@ -110,7 +110,13 @@ EXPERIMENT_CONTRACTS: dict[str, ExperimentContract] = {
         name="exp07_baselines",
         required_modes=("single",),
         required_models=("baseline/fuzzy", "baseline/embedding"),
-        notes="Non-LLM baselines; deterministic.",
+        notes="Non-LLM baselines; same scenarios as exp01; deterministic.",
+        source_checks=(
+            (
+                "llm_cleaner.experiments.exp07_baselines.SCENARIOS",
+                ("accept_rename", "accept_no_rename", "decline", "suggest", "mixed"),
+            ),
+        ),
     ),
     "exp08_calibration": ExperimentContract(
         name="exp08_calibration",
