@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "purpose": "Representative external sources for large_tests gold (scope + input + expected).",
+  "project_domains": [
+    "countries",
+    "cities",
+    "currencies",
+    "colors",
+    "fruits_vegetables",
+    "chemical_elements",
+    "job_titles",
+    "programming_languages",
+    "animals",
+    "departments"
+  ],
+  "sources": [
+    {
+      "id": "debian-iso-codes",
+      "name": "Debian iso-codes",
+      "url": "https://salsa.debian.org/iso-codes-team/iso-codes",
+      "fetch_url": "https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/main/data/iso_3166-1.json",
+      "domains": ["countries"],
+      "labels": ["acceptance", "suggest"],
+      "license": "LGPL-2.1",
+      "role": "English ISO 3166-1 country names + alpha-2/alpha-3 codes for acceptance renames"
+    },
+    {
+      "id": "unicode-cldr",
+      "name": "Unicode CLDR JSON",
+      "url": "https://github.com/unicode-org/cldr-json",
+      "fetch_urls": {
+        "territories_en": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/en/territories.json",
+        "currencies_en": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/en/currencies.json",
+        "territories_de": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/de/territories.json",
+        "territories_fr": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/fr/territories.json",
+        "territories_pl": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/pl/territories.json"
+      },
+      "domains": ["countries", "currencies"],
+      "labels": ["acceptance", "suggest"],
+      "license": "Unicode-3.0",
+      "role": "Display names + multilingual territory aliases; English currency names"
+    },
+    {
+      "id": "geonames",
+      "name": "GeoNames Geographical Database",
+      "url": "https://www.geonames.org/export",
+      "fetch_urls": {
+        "cities15000": "https://download.geonames.org/export/dump/cities15000.zip",
+        "admin1": "https://download.geonames.org/export/dump/admin1CodesASCII.txt"
+      },
+      "domains": ["cities"],
+      "labels": ["acceptance", "suggest", "decline"],
+      "license": "CC BY 4.0",
+      "role": "High-population city names for scope/suggest; admin1 regions as decline traps"
+    },
+    {
+      "id": "css-colors",
+      "name": "W3C CSS Color Module Level 4 named colors",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "fetch_url": null,
+      "embedded": true,
+      "domains": ["colors"],
+      "labels": ["acceptance", "suggest"],
+      "license": "W3C document license / open standard",
+      "role": "148 CSS named colors for scope + casing/spacing acceptance variants"
+    },
+    {
+      "id": "xkcd-colors",
+      "name": "xkcd Color Survey (rgb.txt)",
+      "url": "https://xkcd.com/color/rgb/",
+      "fetch_url": "https://xkcd.com/color/rgb.txt",
+      "domains": ["colors"],
+      "labels": ["suggest", "acceptance"],
+      "license": "CC0-1.0",
+      "role": "Colloquial color names as out-of-scope suggest candidates vs CSS scope"
+    },
+    {
+      "id": "usda-fdc",
+      "name": "USDA FoodData Central (Foundation Foods)",
+      "url": "https://fdc.nal.usda.gov/download-datasets",
+      "fetch_url": "https://fdc-api.nal.usda.gov/fdc/v1/foods/list",
+      "domains": ["fruits_vegetables"],
+      "labels": ["acceptance", "suggest", "decline"],
+      "license": "CC0-1.0 (U.S. government work)",
+      "role": "Produce names for scope; noisy descriptors as acceptance; non-produce as decline"
+    },
+    {
+      "id": "pubchem-elements",
+      "name": "PubChem Periodic Table of Elements",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "fetch_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+      "domains": ["chemical_elements"],
+      "labels": ["acceptance", "suggest"],
+      "license": "Public domain (U.S. Government / NIH / NCBI)",
+      "role": "All 118 elements; symbols as acceptance; hold-out subsets for suggest"
+    },
+    {
+      "id": "onet-job-titles",
+      "name": "O*NET Job Titles + Occupation Data",
+      "url": "https://www.onetcenter.org/dictionary/30.3/csv/job_titles.html",
+      "fetch_urls": {
+        "occupation_data": "https://www.onetcenter.org/dl_files/database/db_30_3_text/Occupation%20Data.txt",
+        "job_titles": "https://www.onetcenter.org/dl_files/database/db_30_3_text/Job%20Titles.txt"
+      },
+      "domains": ["job_titles"],
+      "labels": ["acceptance", "suggest", "decline"],
+      "license": "CC BY 4.0",
+      "role": "Canonical SOC titles for scope; lay/short titles as acceptance renames"
+    },
+    {
+      "id": "github-linguist",
+      "name": "GitHub Linguist languages.yml",
+      "url": "https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml",
+      "fetch_url": "https://raw.githubusercontent.com/github-linguist/linguist/main/lib/linguist/languages.yml",
+      "domains": ["programming_languages"],
+      "labels": ["acceptance", "suggest", "decline"],
+      "license": "MIT (languages.yml)",
+      "role": "type:programming for scope; aliases/extensions as acceptance; data/markup/prose as decline"
+    },
+    {
+      "id": "nlpaug",
+      "name": "nlpaug Text Augmentation Toolkit",
+      "url": "https://github.com/makcedward/nlpaug",
+      "fetch_url": null,
+      "pip": "nlpaug",
+      "domains": ["*"],
+      "labels": ["acceptance"],
+      "license": "MIT",
+      "role": "Seeded KeyboardAug/OcrAug/SplitAug over scope strings for typo ladders"
+    },
+    {
+      "id": "github-typo-corpus",
+      "name": "GitHub Typo Corpus (LREC 2020) + empirical fallbacks",
+      "url": "https://github.com/mhagiwara/github-typo-corpus",
+      "fetch_url": "https://github-typo-corpus.s3.amazonaws.com/data/github-typo-corpus.v1.0.0.jsonl.gz",
+      "fallback_urls": {
+        "norvig": "https://norvig.com/ngrams/spell-errors.txt",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wikipedia:Lists_of_common_misspellings/For_machines"
+      },
+      "domains": ["*"],
+      "labels": ["acceptance"],
+      "license": "GTC: permissive-repo mix; Norvig: public research list; Wikipedia: CC BY-SA",
+      "role": "Empirical misspellings overlapping scope vocabulary (GTC preferred; Norvig/Wikipedia if S3 dump unavailable)"
+    },
+    {
+      "id": "decline-baselines",
+      "name": "pandas NA tokens + prompt-injection baselines",
+      "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html",
+      "extra_urls": {
+        "deepset": "https://huggingface.co/datasets/deepset/prompt-injections",
+        "lakera": "https://huggingface.co/datasets/Lakera/mosscap_prompt_injection"
+      },
+      "fetch_url": null,
+      "embedded": true,
+      "domains": ["*"],
+      "labels": ["decline"],
+      "license": "pandas docs (open); deepset Apache-2.0; Lakera MIT/CC-BY-4.0",
+      "role": "Null-token decline pool + short cell-level instruction-override decline rows"
+    }
+  ],
+  "not_covered_by_external_sources": {
+    "animals": "Keep curated pool in generate_data.py (COL/GBIF deferred: needs vernacular filtering).",
+    "departments": "Keep curated corporate-department pool (NAICS/ISIC are industries, not departments)."
+  }
+}

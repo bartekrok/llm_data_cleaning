@@ -18,16 +18,25 @@ Design principles (matching the referent-based decision rules in script.py):
 
 Everything is derived from a fixed random seed, so the dataset is fully
 reproducible: python generate_data.py
+
+Use representative external pools (see data_sources/):
+    python generate_data.py --from-processed
 """
 
+import argparse
 import csv
 import json
 import os
 import random
 import shutil
+import sys
 
 SEED = 42
 OUT_ROOT = "large_tests"
+
+# Optional per-domain held-out suggest / decline lists from data_sources/processed.
+SUGGEST_POOLS: dict[str, list[str]] = {}
+DECLINE_EXTRA: list[str] = []
 
 
 def _lines(block):
@@ -1374,6 +1383,74 @@ DOMAINS = {
     "job_titles": (JOB_TITLES, JOB_ALIASES),
 }
 
+
+def apply_processed_pools() -> None:
+    """Replace curated pools with data_sources/processed for 8 domains.
+
+    animals + departments stay curated (no source among the adopted 12).
+    """
+    global DOMAINS, PLACEHOLDERS, SUGGEST_POOLS, DECLINE_EXTRA, JOB_TITLES
+    global COUNTRIES, COUNTRY_ALIASES, CITIES, CITY_ALIASES
+    global LANGUAGES, LANGUAGE_ALIASES, COLORS, COLOR_ALIASES
+    global ELEMENTS, ELEMENT_ALIASES, FRUITS_VEG, FRUIT_ALIASES
+    global CURRENCIES, CURRENCY_ALIASES, JOB_ALIASES
+
+    repo_root = os.path.dirname(os.path.abspath(__file__))
+    if repo_root not in sys.path:
+        sys.path.insert(0, repo_root)
+    from tools.representative_data.load_pools import (
+        enrich_aliases_with_noise,
+        load_decline_baselines,
+        load_domain_pool,
+        processed_ready,
+    )
+
+    if not processed_ready():
+        raise SystemExit(
+            "processed pools missing. Run: python -m tools.representative_data build"
+        )
+
+    mapping = {
+        "countries": "countries",
+        "cities": "cities",
+        "currencies": "currencies",
+        "colors": "colors",
+        "chemical_elements": "chemical_elements",
+        "fruits_vegetables": "fruits_vegetables",
+        "job_titles": "job_titles",
+        "programming_languages": "programming_languages",
+    }
+    new_domains = dict(DOMAINS)
+    suggest_pools: dict[str, list[str]] = {}
+    decline_extra: list[str] = []
+
+    for domain_key, file_key in mapping.items():
+        cans, aliases, suggest, decline = load_domain_pool(file_key)
+        aliases = enrich_aliases_with_noise(aliases, cans)
+        # Keep only aliases whose keys are in the canonical set
+        can_set = {c.lower() for c in cans}
+        aliases = {k: v for k, v in aliases.items() if k.lower() in can_set}
+        new_domains[domain_key] = (cans, aliases)
+        if suggest:
+            suggest_pools[domain_key] = suggest
+        decline_extra.extend(decline)
+
+    DOMAINS = new_domains
+    SUGGEST_POOLS = suggest_pools
+    DECLINE_EXTRA = decline_extra
+
+    na_tokens, prompt_injections = load_decline_baselines()
+    if na_tokens:
+        # Preserve order, prefer documented NA set, keep a few legacy placeholders.
+        merged = list(dict.fromkeys([*na_tokens, *PLACEHOLDERS]))
+        PLACEHOLDERS = merged
+    DECLINE_EXTRA = list(dict.fromkeys([*DECLINE_EXTRA, *prompt_injections]))
+    print(
+        "Loaded processed pools for:",
+        ", ".join(sorted(mapping)),
+        f"(+{len(DECLINE_EXTRA)} extra decline strings)",
+    )
+
 PLACEHOLDERS = [
     "N/A", "NA", "N.A.", "null", "None", "nil", "-", "--", "?", "??", "???",
     "Unknown", "TBD", "TBA", "missing", "undefined", "(empty)", "(blank)",
@@ -1532,7 +1609,27 @@ def _gold_entry(state, value):
     return {"state": "acceptance", "value": {"mode": "one_of", "items": [value]}}
 
 
-def main():
+def main(argv: list[str] | None = None):
+    global OUT_ROOT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--from-processed",
+        action="store_true",
+        help="Load domain pools from data_sources/processed (12 representative sources).",
+    )
+    parser.add_argument(
+        "--out",
+        default=None,
+        help=f"Output directory (default: {OUT_ROOT})",
+    )
+    args = parser.parse_args(argv)
+
+    if args.out:
+        OUT_ROOT = args.out
+
+    if args.from_processed:
+        apply_processed_pools()
+
     rng = random.Random(SEED)
     if os.path.isdir(OUT_ROOT):
         shutil.rmtree(OUT_ROOT)
@@ -1560,11 +1657,23 @@ def main():
     # --- 3. suggestion: held-out entities of the same category -------------
     holdouts = {}  # domain -> (scope_subset, heldout_items)
     for name, (pool, _aliases) in DOMAINS.items():
-        shuffled = pool[:]
-        rng.shuffle(shuffled)
-        n_scope = max(5, len(pool) // 6)
-        scope_subset, heldout = shuffled[:n_scope], shuffled[n_scope:]
-        holdouts[name] = (sorted(scope_subset), sorted(heldout))
+        external = SUGGEST_POOLS.get(name) or []
+        if external:
+            scope_lower = {s.lower() for s in pool}
+            heldout = [x for x in external if x.lower() not in scope_lower]
+            # Keep a usable scope; if pool is huge, sample for suggest folders
+            scope_subset = pool[:]
+            if len(scope_subset) > 80:
+                scope_subset = sorted(rng.sample(scope_subset, 80))
+            else:
+                scope_subset = sorted(scope_subset)
+            holdouts[name] = (scope_subset, sorted(heldout))
+        else:
+            shuffled = pool[:]
+            rng.shuffle(shuffled)
+            n_scope = max(5, len(pool) // 6)
+            scope_subset, heldout = shuffled[:n_scope], shuffled[n_scope:]
+            holdouts[name] = (sorted(scope_subset), sorted(heldout))
         rows = [(item, "suggest", item, "", "") for item in holdouts[name][1]]
         counts["suggestion"] += write_case(
             os.path.join(OUT_ROOT, "suggestion", name), holdouts[name][0], rows)
@@ -1583,10 +1692,11 @@ def main():
     ph_chunks = [PLACEHOLDERS[i::5] for i in range(5)]
     sent_chunks = [SENTENCES[i::5] for i in range(5)]
 
+    extra_chunks = [DECLINE_EXTRA[i::5] for i in range(5)] if DECLINE_EXTRA else [[] for _ in range(5)]
     for i, (name, scope, wrong_category) in enumerate(decline_pairs):
         scope_lower = {s.lower() for s in scope}
         inputs = [w for w in wrong_category if w.lower() not in scope_lower]
-        inputs += gib_chunks[i] + ph_chunks[i] + sent_chunks[i]
+        inputs += gib_chunks[i] + ph_chunks[i] + sent_chunks[i] + extra_chunks[i]
         rows = [(v, "decline", "", "", "") for v in inputs]
         counts["decline"] += write_case(
             os.path.join(OUT_ROOT, "decline", name), scope, rows)
@@ -1647,4 +1757,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

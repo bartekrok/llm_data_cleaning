@@ -9,3 +9,5 @@ reports/
 .idea/
 .vscode/
 *.egg-info/
+data_sources/raw/
+large_tests_processed/
