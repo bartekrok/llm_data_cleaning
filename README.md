@@ -32,6 +32,11 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 │   ├── adversarial/              prompt_injection, homoglyphs, empty_and_emoji
 │   └── scope_scaling/            countries_100, countries_150, countries_200, countries_250
 ├── large_tests/                ~6k-row generated suite (expected.jsonl gold)
+├── data_sources/               12 representative external sources → processed pools
+│   ├── manifest.json
+│   ├── processed/              Compact domain JSON committed for reproducibility
+│   └── raw/                    Downloads (gitignored); refill via tools script
+├── tools/representative_data/  fetch / normalize / load helpers
 └── generate_data.py            Reproducible generator for large_tests/ (seed=42)
 ```
 
@@ -138,6 +143,20 @@ Gold labels in `large_tests/` use predicate `expected.jsonl` (referent-based
 `one_of` / `empty` / `same_referent_as_input`). The seeder maps the **primary**
 allowed entry into `expected_state` / `expected_value` for the harness. Rebuild
 the corpus with `python generate_data.py` (fixed seed).
+
+### Representative external pools (optional)
+
+Twelve curated sources under `data_sources/` can replace the hard-coded entity
+pools for 8 domains (animals + departments stay curated):
+
+```bash
+python -m tools.representative_data build          # fetch + normalize
+python generate_data.py --from-processed           # rebuild large_tests/
+# or keep legacy large_tests/ and write a parallel suite:
+python generate_data.py --from-processed --out large_tests_processed
+```
+
+See `data_sources/README.md` and `data_sources/ATTRIBUTION.md`.
 
 ## Database tables (thesis vs QA)
 

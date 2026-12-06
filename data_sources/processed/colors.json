@@ -1,0 +1,1177 @@
+{
+  "domain": "colors",
+  "sources": [
+    "css-colors",
+    "xkcd-colors"
+  ],
+  "canonicals": [
+    "Aliceblue",
+    "Antiquewhite",
+    "Aqua",
+    "Aquamarine",
+    "Azure",
+    "Beige",
+    "Bisque",
+    "Black",
+    "Blanchedalmond",
+    "Blue",
+    "Blueviolet",
+    "Brown",
+    "Burlywood",
+    "Cadetblue",
+    "Chartreuse",
+    "Chocolate",
+    "Coral",
+    "Cornflowerblue",
+    "Cornsilk",
+    "Crimson",
+    "Cyan",
+    "Darkblue",
+    "Darkcyan",
+    "Darkgoldenrod",
+    "Darkgray",
+    "Darkgreen",
+    "Darkgrey",
+    "Darkkhaki",
+    "Darkmagenta",
+    "Darkolivegreen",
+    "Darkorange",
+    "Darkorchid",
+    "Darkred",
+    "Darksalmon",
+    "Darkseagreen",
+    "Darkslateblue",
+    "Darkslategray",
+    "Darkslategrey",
+    "Darkturquoise",
+    "Darkviolet",
+    "Deeppink",
+    "Deepskyblue",
+    "Dimgray",
+    "Dimgrey",
+    "Dodgerblue",
+    "Firebrick",
+    "Floralwhite",
+    "Forestgreen",
+    "Fuchsia",
+    "Gainsboro",
+    "Ghostwhite",
+    "Gold",
+    "Goldenrod",
+    "Gray",
+    "Green",
+    "Greenyellow",
+    "Grey",
+    "Honeydew",
+    "Hotpink",
+    "Indianred",
+    "Indigo",
+    "Ivory",
+    "Khaki",
+    "Lavender",
+    "Lavenderblush",
+    "Lawngreen",
+    "Lemonchiffon",
+    "Lightblue",
+    "Lightcoral",
+    "Lightcyan",
+    "Lightgoldenrodyellow",
+    "Lightgray",
+    "Lightgreen",
+    "Lightgrey",
+    "Lightpink",
+    "Lightsalmon",
+    "Lightseagreen",
+    "Lightskyblue",
+    "Lightslategray",
+    "Lightslategrey",
+    "Lightsteelblue",
+    "Lightyellow",
+    "Lime",
+    "Limegreen",
+    "Linen",
+    "Magenta",
+    "Maroon",
+    "Mediumaquamarine",
+    "Mediumblue",
+    "Mediumorchid",
+    "Mediumpurple",
+    "Mediumseagreen",
+    "Mediumslateblue",
+    "Mediumspringgreen",
+    "Mediumturquoise",
+    "Mediumvioletred",
+    "Midnightblue",
+    "Mintcream",
+    "Mistyrose",
+    "Moccasin",
+    "Navajowhite",
+    "Navy",
+    "Oldlace",
+    "Olive",
+    "Olivedrab",
+    "Orange",
+    "Orangered",
+    "Orchid",
+    "Palegoldenrod",
+    "Palegreen",
+    "Paleturquoise",
+    "Palevioletred",
+    "Papayawhip",
+    "Peachpuff",
+    "Peru",
+    "Pink",
+    "Plum",
+    "Powderblue",
+    "Purple",
+    "Rebeccapurple",
+    "Red",
+    "Rosybrown",
+    "Royalblue",
+    "Saddlebrown",
+    "Salmon",
+    "Sandybrown",
+    "Seagreen",
+    "Seashell",
+    "Sienna",
+    "Silver",
+    "Skyblue",
+    "Slateblue",
+    "Slategray",
+    "Slategrey",
+    "Snow",
+    "Springgreen",
+    "Steelblue",
+    "Tan",
+    "Teal",
+    "Thistle",
+    "Tomato",
+    "Turquoise",
+    "Violet",
+    "Wheat",
+    "White",
+    "Whitesmoke",
+    "Yellow",
+    "Yellowgreen"
+  ],
+  "aliases": {
+    "Aliceblue": [
+      "aliceblue"
+    ],
+    "Antiquewhite": [
+      "antiquewhite"
+    ],
+    "Aqua": [
+      "aqua"
+    ],
+    "Aquamarine": [
+      "aquamarine"
+    ],
+    "Azure": [
+      "azure"
+    ],
+    "Beige": [
+      "beige"
+    ],
+    "Bisque": [
+      "bisque"
+    ],
+    "Black": [
+      "black"
+    ],
+    "Blanchedalmond": [
+      "blanchedalmond"
+    ],
+    "Blue": [
+      "blue"
+    ],
+    "Blueviolet": [
+      "blueviolet",
+      "blue violet"
+    ],
+    "Brown": [
+      "brown"
+    ],
+    "Burlywood": [
+      "burlywood"
+    ],
+    "Cadetblue": [
+      "cadetblue"
+    ],
+    "Chartreuse": [
+      "chartreuse"
+    ],
+    "Chocolate": [
+      "chocolate"
+    ],
+    "Coral": [
+      "coral"
+    ],
+    "Cornflowerblue": [
+      "cornflowerblue"
+    ],
+    "Cornsilk": [
+      "cornsilk"
+    ],
+    "Crimson": [
+      "crimson"
+    ],
+    "Cyan": [
+      "cyan"
+    ],
+    "Darkblue": [
+      "darkblue",
+      "dark blue"
+    ],
+    "Darkcyan": [
+      "darkcyan",
+      "dark cyan"
+    ],
+    "Darkgoldenrod": [
+      "darkgoldenrod"
+    ],
+    "Darkgray": [
+      "darkgray",
+      "dark gray"
+    ],
+    "Darkgreen": [
+      "darkgreen",
+      "dark green"
+    ],
+    "Darkgrey": [
+      "darkgrey",
+      "dark grey"
+    ],
+    "Darkkhaki": [
+      "darkkhaki",
+      "dark khaki"
+    ],
+    "Darkmagenta": [
+      "darkmagenta",
+      "dark magenta"
+    ],
+    "Darkolivegreen": [
+      "darkolivegreen",
+      "dark olive green"
+    ],
+    "Darkorange": [
+      "darkorange",
+      "dark orange"
+    ],
+    "Darkorchid": [
+      "darkorchid",
+      "dark orchid"
+    ],
+    "Darkred": [
+      "darkred",
+      "dark red"
+    ],
+    "Darksalmon": [
+      "darksalmon",
+      "dark salmon"
+    ],
+    "Darkseagreen": [
+      "darkseagreen",
+      "dark sea green"
+    ],
+    "Darkslateblue": [
+      "darkslateblue",
+      "dark slate blue"
+    ],
+    "Darkslategray": [
+      "darkslategray",
+      "dark slate gray"
+    ],
+    "Darkslategrey": [
+      "darkslategrey",
+      "dark slate grey"
+    ],
+    "Darkturquoise": [
+      "darkturquoise",
+      "dark turquoise"
+    ],
+    "Darkviolet": [
+      "darkviolet",
+      "dark violet"
+    ],
+    "Deeppink": [
+      "deeppink"
+    ],
+    "Deepskyblue": [
+      "deepskyblue",
+      "deep sky blue"
+    ],
+    "Dimgray": [
+      "dimgray",
+      "dim gray"
+    ],
+    "Dimgrey": [
+      "dimgrey",
+      "dim grey"
+    ],
+    "Dodgerblue": [
+      "dodgerblue"
+    ],
+    "Firebrick": [
+      "firebrick"
+    ],
+    "Floralwhite": [
+      "floralwhite",
+      "floral white"
+    ],
+    "Forestgreen": [
+      "forestgreen",
+      "forest green"
+    ],
+    "Fuchsia": [
+      "fuchsia"
+    ],
+    "Gainsboro": [
+      "gainsboro"
+    ],
+    "Ghostwhite": [
+      "ghostwhite",
+      "ghost white"
+    ],
+    "Gold": [
+      "gold"
+    ],
+    "Goldenrod": [
+      "goldenrod"
+    ],
+    "Gray": [
+      "gray"
+    ],
+    "Green": [
+      "green"
+    ],
+    "Greenyellow": [
+      "greenyellow",
+      "green yellow"
+    ],
+    "Grey": [
+      "grey"
+    ],
+    "Honeydew": [
+      "honeydew"
+    ],
+    "Hotpink": [
+      "hotpink"
+    ],
+    "Indianred": [
+      "indianred",
+      "indian red"
+    ],
+    "Indigo": [
+      "indigo"
+    ],
+    "Ivory": [
+      "ivory"
+    ],
+    "Khaki": [
+      "khaki"
+    ],
+    "Lavender": [
+      "lavender"
+    ],
+    "Lavenderblush": [
+      "lavenderblush"
+    ],
+    "Lawngreen": [
+      "lawngreen",
+      "lawn green"
+    ],
+    "Lemonchiffon": [
+      "lemonchiffon"
+    ],
+    "Lightblue": [
+      "lightblue",
+      "light blue"
+    ],
+    "Lightcoral": [
+      "lightcoral",
+      "light coral"
+    ],
+    "Lightcyan": [
+      "lightcyan",
+      "light cyan"
+    ],
+    "Lightgoldenrodyellow": [
+      "lightgoldenrodyellow"
+    ],
+    "Lightgray": [
+      "lightgray",
+      "light gray"
+    ],
+    "Lightgreen": [
+      "lightgreen",
+      "light green"
+    ],
+    "Lightgrey": [
+      "lightgrey",
+      "light grey"
+    ],
+    "Lightpink": [
+      "lightpink"
+    ],
+    "Lightsalmon": [
+      "lightsalmon",
+      "light salmon"
+    ],
+    "Lightseagreen": [
+      "lightseagreen",
+      "light sea green"
+    ],
+    "Lightskyblue": [
+      "lightskyblue",
+      "light sky blue"
+    ],
+    "Lightslategray": [
+      "lightslategray",
+      "light slate gray"
+    ],
+    "Lightslategrey": [
+      "lightslategrey",
+      "light slate grey"
+    ],
+    "Lightsteelblue": [
+      "lightsteelblue",
+      "light steel blue"
+    ],
+    "Lightyellow": [
+      "lightyellow",
+      "light yellow"
+    ],
+    "Lime": [
+      "lime"
+    ],
+    "Limegreen": [
+      "limegreen",
+      "lime green"
+    ],
+    "Linen": [
+      "linen"
+    ],
+    "Magenta": [
+      "magenta"
+    ],
+    "Maroon": [
+      "maroon"
+    ],
+    "Mediumaquamarine": [
+      "mediumaquamarine"
+    ],
+    "Mediumblue": [
+      "mediumblue",
+      "medium blue"
+    ],
+    "Mediumorchid": [
+      "mediumorchid",
+      "medium orchid"
+    ],
+    "Mediumpurple": [
+      "mediumpurple"
+    ],
+    "Mediumseagreen": [
+      "mediumseagreen",
+      "medium sea green"
+    ],
+    "Mediumslateblue": [
+      "mediumslateblue",
+      "medium slate blue"
+    ],
+    "Mediumspringgreen": [
+      "mediumspringgreen",
+      "medium spring green"
+    ],
+    "Mediumturquoise": [
+      "mediumturquoise",
+      "medium turquoise"
+    ],
+    "Mediumvioletred": [
+      "mediumvioletred",
+      "medium violet red"
+    ],
+    "Midnightblue": [
+      "midnightblue",
+      "midnight blue"
+    ],
+    "Mintcream": [
+      "mintcream"
+    ],
+    "Mistyrose": [
+      "mistyrose"
+    ],
+    "Moccasin": [
+      "moccasin"
+    ],
+    "Navajowhite": [
+      "navajowhite",
+      "navajo white"
+    ],
+    "Navy": [
+      "navy"
+    ],
+    "Oldlace": [
+      "oldlace"
+    ],
+    "Olive": [
+      "olive"
+    ],
+    "Olivedrab": [
+      "olivedrab"
+    ],
+    "Orange": [
+      "orange"
+    ],
+    "Orangered": [
+      "orangered",
+      "orange red"
+    ],
+    "Orchid": [
+      "orchid"
+    ],
+    "Palegoldenrod": [
+      "palegoldenrod"
+    ],
+    "Palegreen": [
+      "palegreen",
+      "pale green"
+    ],
+    "Paleturquoise": [
+      "paleturquoise",
+      "pale turquoise"
+    ],
+    "Palevioletred": [
+      "palevioletred",
+      "pale violet red"
+    ],
+    "Papayawhip": [
+      "papayawhip"
+    ],
+    "Peachpuff": [
+      "peachpuff"
+    ],
+    "Peru": [
+      "peru"
+    ],
+    "Pink": [
+      "pink"
+    ],
+    "Plum": [
+      "plum"
+    ],
+    "Powderblue": [
+      "powderblue",
+      "powder blue"
+    ],
+    "Purple": [
+      "purple"
+    ],
+    "Rebeccapurple": [
+      "rebeccapurple"
+    ],
+    "Red": [
+      "red"
+    ],
+    "Rosybrown": [
+      "rosybrown",
+      "rosy brown"
+    ],
+    "Royalblue": [
+      "royalblue",
+      "royal blue"
+    ],
+    "Saddlebrown": [
+      "saddlebrown",
+      "saddle brown"
+    ],
+    "Salmon": [
+      "salmon"
+    ],
+    "Sandybrown": [
+      "sandybrown",
+      "sandy brown"
+    ],
+    "Seagreen": [
+      "seagreen",
+      "sea green"
+    ],
+    "Seashell": [
+      "seashell"
+    ],
+    "Sienna": [
+      "sienna"
+    ],
+    "Silver": [
+      "silver"
+    ],
+    "Skyblue": [
+      "skyblue",
+      "sky blue"
+    ],
+    "Slateblue": [
+      "slateblue",
+      "slate blue"
+    ],
+    "Slategray": [
+      "slategray",
+      "slate gray"
+    ],
+    "Slategrey": [
+      "slategrey",
+      "slate grey"
+    ],
+    "Snow": [
+      "snow"
+    ],
+    "Springgreen": [
+      "springgreen",
+      "spring green"
+    ],
+    "Steelblue": [
+      "steelblue",
+      "steel blue"
+    ],
+    "Tan": [
+      "tan"
+    ],
+    "Teal": [
+      "teal"
+    ],
+    "Thistle": [
+      "thistle"
+    ],
+    "Tomato": [
+      "tomato"
+    ],
+    "Turquoise": [
+      "turquoise"
+    ],
+    "Violet": [
+      "violet"
+    ],
+    "Wheat": [
+      "wheat"
+    ],
+    "White": [
+      "white"
+    ],
+    "Whitesmoke": [
+      "whitesmoke"
+    ],
+    "Yellow": [
+      "yellow"
+    ],
+    "Yellowgreen": [
+      "yellowgreen",
+      "yellow green"
+    ]
+  },
+  "suggest_pool": [
+    "cloudy blue",
+    "dark pastel green",
+    "dust",
+    "electric lime",
+    "fresh green",
+    "light eggplant",
+    "nasty green",
+    "really light blue",
+    "tea",
+    "warm purple",
+    "yellowish tan",
+    "cement",
+    "dark grass green",
+    "dusty teal",
+    "grey teal",
+    "macaroni and cheese",
+    "pinkish tan",
+    "spruce",
+    "strong blue",
+    "toxic green",
+    "windows blue",
+    "blue blue",
+    "blue with a hint of purple",
+    "booger",
+    "bright sea green",
+    "dark green blue",
+    "deep turquoise",
+    "green teal",
+    "strong pink",
+    "bland",
+    "deep aqua",
+    "lavender pink",
+    "light moss green",
+    "light seafoam green",
+    "olive yellow",
+    "pig pink",
+    "deep lilac",
+    "desert",
+    "dusty lavender",
+    "purpley grey",
+    "purply",
+    "candy pink",
+    "light pastel green",
+    "boring green",
+    "kiwi green",
+    "light grey green",
+    "orange pink",
+    "tea green",
+    "very light brown",
+    "egg shell",
+    "eggplant purple",
+    "powder pink",
+    "reddish grey",
+    "baby shit brown",
+    "liliac",
+    "stormy blue",
+    "ugly brown",
+    "custard",
+    "darkish pink",
+    "deep brown",
+    "greenish beige",
+    "manilla",
+    "off blue",
+    "battleship grey",
+    "browny green",
+    "bruise",
+    "kelley green",
+    "sickly yellow",
+    "sunny yellow",
+    "azul",
+    "green/yellow",
+    "lichen",
+    "light light green",
+    "pale gold",
+    "sun yellow",
+    "tan green",
+    "burple",
+    "butterscotch",
+    "toupe",
+    "dark cream",
+    "indian red",
+    "light lavendar",
+    "poison green",
+    "baby puke green",
+    "bright yellow green",
+    "charcoal grey",
+    "squash",
+    "cinnamon",
+    "light pea green",
+    "radioactive green",
+    "raw sienna",
+    "baby purple",
+    "cocoa",
+    "light royal blue",
+    "orangeish",
+    "rust brown",
+    "sand brown",
+    "swamp",
+    "tealish green",
+    "burnt siena",
+    "camo",
+    "dusk blue",
+    "fern",
+    "old rose",
+    "pale light green",
+    "peachy pink",
+    "rosy pink",
+    "light bluish green",
+    "light bright green",
+    "light neon green",
+    "light seafoam",
+    "tiffany blue",
+    "washed out green",
+    "browny orange",
+    "nice blue",
+    "sapphire",
+    "greyish teal",
+    "orangey yellow",
+    "parchment",
+    "straw",
+    "very dark brown",
+    "terracota",
+    "ugly blue",
+    "clear blue",
+    "creme",
+    "foam green",
+    "grey/green",
+    "light gold",
+    "seafoam blue",
+    "topaz",
+    "violet pink",
+    "wintergreen",
+    "yellow tan",
+    "dark fuchsia",
+    "indigo blue",
+    "light yellowish green",
+    "pale magenta",
+    "rich purple",
+    "sunflower yellow",
+    "green/blue",
+    "leather",
+    "racing green",
+    "vivid purple",
+    "dark royal blue",
+    "hazel",
+    "muted pink",
+    "booger green",
+    "canary",
+    "cool grey",
+    "dark taupe",
+    "darkish purple",
+    "true green",
+    "coral pink",
+    "dark sage",
+    "dark slate blue",
+    "flat blue",
+    "mushroom",
+    "rich blue",
+    "dirty purple",
+    "greenblue",
+    "icky green",
+    "light khaki",
+    "warm blue",
+    "dark hot pink",
+    "deep sea blue",
+    "carmine",
+    "dark yellow green",
+    "pale peach",
+    "plum purple",
+    "golden rod",
+    "neon red",
+    "old pink",
+    "very pale blue",
+    "blood orange",
+    "grapefruit",
+    "sand yellow",
+    "clay brown",
+    "dark blue grey",
+    "flat green",
+    "light green blue",
+    "warm pink",
+    "dodger blue",
+    "gross green",
+    "ice",
+    "metallic blue",
+    "pale salmon",
+    "sap green",
+    "algae",
+    "bluey grey",
+    "greeny grey",
+    "highlighter green",
+    "light light blue",
+    "light mint",
+    "raw umber",
+    "vivid blue",
+    "deep lavender",
+    "dull teal",
+    "light greenish blue",
+    "mud green",
+    "pinky",
+    "red wine",
+    "shit green",
+    "tan brown",
+    "rosa",
+    "lipstick",
+    "pale mauve",
+    "claret",
+    "dandelion",
+    "poop green",
+    "ruby",
+    "dark",
+    "greenish turquoise",
+    "pastel red",
+    "piss yellow",
+    "bright cyan",
+    "dark coral",
+    "algae green",
+    "darkish red",
+    "reddy brown",
+    "blush pink",
+    "camouflage green",
+    "lawn green",
+    "putty",
+    "vibrant blue",
+    "dark sand",
+    "purple/blue",
+    "saffron",
+    "twilight",
+    "warm brown",
+    "bluegrey",
+    "bubble gum pink",
+    "duck egg blue",
+    "greenish cyan",
+    "petrol",
+    "royal",
+    "butter",
+    "dusty orange",
+    "off yellow",
+    "pale olive green",
+    "orangish",
+    "leaf",
+    "light blue grey",
+    "dried blood",
+    "lightish purple",
+    "rusty red",
+    "lavender blue",
+    "light grass green",
+    "light mint green",
+    "sunflower",
+    "velvet",
+    "brick orange",
+    "lightish red",
+    "pure blue",
+    "twilight blue",
+    "violet red",
+    "yellowy brown",
+    "carnation",
+    "muddy yellow",
+    "dark seafoam green",
+    "deep rose",
+    "dusty red",
+    "grey/blue",
+    "lemon lime",
+    "purple/pink",
+    "brown yellow",
+    "purple brown",
+    "wisteria",
+    "banana yellow",
+    "lipstick red",
+    "water blue",
+    "brown grey",
+    "vibrant purple",
+    "baby green",
+    "barf green",
+    "eggshell blue",
+    "sandy yellow",
+    "cool green",
+    "pale",
+    "blue/grey",
+    "hot magenta",
+    "greyblue",
+    "purpley",
+    "baby shit green",
+    "brownish pink",
+    "dark aquamarine",
+    "diarrhea",
+    "light mustard",
+    "pale sky blue",
+    "turtle green",
+    "bright olive",
+    "dark grey blue",
+    "greeny brown",
+    "lemon green",
+    "light periwinkle",
+    "seaweed green",
+    "sunshine yellow",
+    "ugly purple",
+    "medium pink",
+    "puke brown",
+    "very light pink",
+    "viridian",
+    "bile",
+    "faded yellow",
+    "very pale green",
+    "vibrant green",
+    "bright lime",
+    "spearmint",
+    "light aquamarine",
+    "light sage",
+    "baby poo",
+    "dark seafoam",
+    "deep teal",
+    "heather",
+    "rust orange",
+    "dirty blue",
+    "fern green",
+    "bright lilac",
+    "weird green",
+    "peacock blue",
+    "avocado green",
+    "faded orange",
+    "grape purple",
+    "hot green",
+    "lime yellow",
+    "mango",
+    "shamrock",
+    "bubblegum",
+    "purplish brown",
+    "vomit yellow",
+    "pale cyan",
+    "key lime",
+    "tomato red",
+    "merlot",
+    "night blue",
+    "purpleish pink",
+    "apple",
+    "baby poop green",
+    "green apple",
+    "heliotrope",
+    "yellow/green",
+    "almost black",
+    "cool blue",
+    "leafy green",
+    "mustard brown",
+    "dusk",
+    "dull brown",
+    "frog green",
+    "vivid green",
+    "bright light green",
+    "fluro green",
+    "kiwi",
+    "seaweed",
+    "navy green",
+    "ultramarine blue",
+    "iris",
+    "pastel orange",
+    "yellowish orange",
+    "perrywinkle",
+    "tealish",
+    "dark plum",
+    "pear",
+    "pinkish orange",
+    "midnight purple",
+    "light urple",
+    "dark mint",
+    "greenish tan",
+    "light burgundy",
+    "turquoise blue",
+    "ugly pink",
+    "sandy",
+    "electric pink",
+    "muted purple",
+    "mid green",
+    "greyish",
+    "neon yellow",
+    "banana",
+    "carnation pink",
+    "sea",
+    "muddy brown",
+    "turquoise green",
+    "buff",
+    "fawn",
+    "muted blue",
+    "pale rose",
+    "dark mint green",
+    "amethyst",
+    "blue/green",
+    "chestnut",
+    "sick green",
+    "pea",
+    "rusty orange",
+    "stone",
+    "rose red",
+    "pale aqua",
+    "deep orange",
+    "earth",
+    "mossy green",
+    "grassy green",
+    "pale lime green",
+    "light grey blue",
+    "pale grey",
+    "asparagus",
+    "blueberry",
+    "purple red",
+    "pale lime",
+    "greenish teal",
+    "caramel",
+    "deep magenta",
+    "light peach",
+    "milk chocolate",
+    "ocher",
+    "off green",
+    "purply pink",
+    "dusky blue",
+    "golden",
+    "light beige",
+    "butter yellow",
+    "dusky purple",
+    "french blue",
+    "ugly yellow",
+    "greeny yellow",
+    "orangish red",
+    "shamrock green",
+    "orangish brown",
+    "tree green",
+    "deep violet",
+    "gunmetal",
+    "blue/purple",
+    "cherry",
+    "sandy brown",
+    "warm grey",
+    "dark indigo",
+    "midnight",
+    "bluey green",
+    "grey pink",
+    "soft purple",
+    "blood",
+    "brown red",
+    "medium grey",
+    "berry",
+    "poo",
+    "purpley pink",
+    "light salmon",
+    "snot",
+    "easter purple",
+    "light yellow green",
+    "dark navy blue",
+    "drab",
+    "light rose",
+    "rouge",
+    "purplish red",
+    "slime green",
+    "baby poop",
+    "irish green",
+    "pink/purple",
+    "dark navy",
+    "greeny blue",
+    "light plum",
+    "pinkish grey",
+    "dirty orange",
+    "rust red",
+    "pale lilac",
+    "orangey red",
+    "primary blue",
+    "kermit green",
+    "brownish purple",
+    "murky green",
+    "very dark purple",
+    "bottle green",
+    "watermelon",
+    "deep sky blue",
+    "fire engine red",
+    "yellow ochre",
+    "pumpkin orange",
+    "pale olive",
+    "light lilac",
+    "lightish green",
+    "carolina blue",
+    "mulberry",
+    "shocking pink",
+    "auburn",
+    "bright lime green",
+    "celadon",
+    "pinkish brown",
+    "poo brown",
+    "bright sky blue",
+    "celery",
+    "dirt brown",
+    "strawberry",
+    "dark lime",
+    "copper",
+    "medium brown",
+    "muted green",
+    "robin's egg",
+    "bright aqua",
+    "bright lavender",
+    "very light purple",
+    "light navy",
+    "pink red",
+    "olive brown"
+  ],
+  "meta": {
+    "n_css": 148,
+    "n_xkcd_suggest": 500
+  }
+}

@@ -1,0 +1,1950 @@
+{
+  "domain": "countries",
+  "sources": [
+    "debian-iso-codes",
+    "unicode-cldr"
+  ],
+  "canonicals": [
+    "Aruba",
+    "Afghanistan",
+    "Angola",
+    "Anguilla",
+    "Åland Islands",
+    "Albania",
+    "Andorra",
+    "United Arab Emirates",
+    "Argentina",
+    "Armenia",
+    "American Samoa",
+    "Antarctica",
+    "French Southern Territories",
+    "Antigua and Barbuda",
+    "Australia",
+    "Austria",
+    "Azerbaijan",
+    "Burundi",
+    "Belgium",
+    "Benin",
+    "Bonaire, Sint Eustatius and Saba",
+    "Burkina Faso",
+    "Bangladesh",
+    "Bulgaria",
+    "Bahrain",
+    "Bahamas",
+    "Bosnia and Herzegovina",
+    "Saint Barthélemy",
+    "Belarus",
+    "Belize",
+    "Bermuda",
+    "Bolivia, Plurinational State of",
+    "Brazil",
+    "Barbados",
+    "Brunei Darussalam",
+    "Bhutan",
+    "Bouvet Island",
+    "Botswana",
+    "Central African Republic",
+    "Canada",
+    "Cocos (Keeling) Islands",
+    "Switzerland",
+    "Chile",
+    "China",
+    "Côte d'Ivoire",
+    "Cameroon",
+    "Congo, The Democratic Republic of the",
+    "Congo",
+    "Cook Islands",
+    "Colombia",
+    "Comoros",
+    "Cabo Verde",
+    "Costa Rica",
+    "Cuba",
+    "Curaçao",
+    "Christmas Island",
+    "Cayman Islands",
+    "Cyprus",
+    "Czechia",
+    "Germany",
+    "Djibouti",
+    "Dominica",
+    "Denmark",
+    "Dominican Republic",
+    "Algeria",
+    "Ecuador",
+    "Egypt",
+    "Eritrea",
+    "Western Sahara",
+    "Spain",
+    "Estonia",
+    "Ethiopia",
+    "Finland",
+    "Fiji",
+    "Falkland Islands (Malvinas)",
+    "France",
+    "Faroe Islands",
+    "Micronesia, Federated States of",
+    "Gabon",
+    "United Kingdom",
+    "Georgia",
+    "Guernsey",
+    "Ghana",
+    "Gibraltar",
+    "Guinea",
+    "Guadeloupe",
+    "Gambia",
+    "Guinea-Bissau",
+    "Equatorial Guinea",
+    "Greece",
+    "Grenada",
+    "Greenland",
+    "Guatemala",
+    "French Guiana",
+    "Guam",
+    "Guyana",
+    "Hong Kong",
+    "Heard Island and McDonald Islands",
+    "Honduras",
+    "Croatia",
+    "Haiti",
+    "Hungary",
+    "Indonesia",
+    "Isle of Man",
+    "India",
+    "British Indian Ocean Territory",
+    "Ireland",
+    "Iran, Islamic Republic of",
+    "Iraq",
+    "Iceland",
+    "Israel",
+    "Italy",
+    "Jamaica",
+    "Jersey",
+    "Jordan",
+    "Japan",
+    "Kazakhstan",
+    "Kenya",
+    "Kyrgyzstan",
+    "Cambodia",
+    "Kiribati",
+    "Saint Kitts and Nevis",
+    "Korea, Republic of",
+    "Kuwait",
+    "Lao People's Democratic Republic",
+    "Lebanon",
+    "Liberia",
+    "Libya",
+    "Saint Lucia",
+    "Liechtenstein",
+    "Sri Lanka",
+    "Lesotho",
+    "Lithuania",
+    "Luxembourg",
+    "Latvia",
+    "Macao",
+    "Saint Martin (French part)",
+    "Morocco",
+    "Monaco",
+    "Moldova, Republic of",
+    "Madagascar",
+    "Maldives",
+    "Mexico",
+    "Marshall Islands",
+    "North Macedonia",
+    "Mali",
+    "Malta",
+    "Myanmar",
+    "Montenegro",
+    "Mongolia",
+    "Northern Mariana Islands",
+    "Mozambique",
+    "Mauritania",
+    "Montserrat",
+    "Martinique",
+    "Mauritius",
+    "Malawi",
+    "Malaysia",
+    "Mayotte",
+    "Namibia",
+    "New Caledonia",
+    "Niger",
+    "Norfolk Island",
+    "Nigeria",
+    "Nicaragua",
+    "Niue",
+    "Netherlands",
+    "Norway",
+    "Nepal",
+    "Nauru",
+    "New Zealand",
+    "Oman",
+    "Pakistan",
+    "Panama",
+    "Pitcairn",
+    "Peru",
+    "Philippines",
+    "Palau",
+    "Papua New Guinea",
+    "Poland",
+    "Puerto Rico",
+    "Korea, Democratic People's Republic of",
+    "Portugal",
+    "Paraguay",
+    "Palestine, State of",
+    "French Polynesia",
+    "Qatar",
+    "Réunion",
+    "Romania",
+    "Russian Federation",
+    "Rwanda",
+    "Saudi Arabia",
+    "Sudan",
+    "Senegal",
+    "Singapore",
+    "South Georgia and the South Sandwich Islands",
+    "Saint Helena, Ascension and Tristan da Cunha",
+    "Svalbard and Jan Mayen",
+    "Solomon Islands",
+    "Sierra Leone",
+    "El Salvador",
+    "San Marino",
+    "Somalia",
+    "Saint Pierre and Miquelon",
+    "Serbia",
+    "South Sudan",
+    "Sao Tome and Principe",
+    "Suriname",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Eswatini",
+    "Sint Maarten (Dutch part)",
+    "Seychelles",
+    "Syrian Arab Republic",
+    "Turks and Caicos Islands",
+    "Chad",
+    "Togo",
+    "Thailand",
+    "Tajikistan",
+    "Tokelau",
+    "Turkmenistan",
+    "Timor-Leste",
+    "Tonga",
+    "Trinidad and Tobago",
+    "Tunisia",
+    "Türkiye",
+    "Tuvalu",
+    "Taiwan, Province of China",
+    "Tanzania, United Republic of",
+    "Uganda",
+    "Ukraine",
+    "United States Minor Outlying Islands",
+    "Uruguay",
+    "United States",
+    "Uzbekistan",
+    "Holy See (Vatican City State)",
+    "Saint Vincent and the Grenadines",
+    "Venezuela, Bolivarian Republic of",
+    "Virgin Islands, British",
+    "Virgin Islands, U.S.",
+    "Viet Nam",
+    "Vanuatu",
+    "Wallis and Futuna",
+    "Samoa",
+    "Yemen",
+    "South Africa",
+    "Zambia",
+    "Zimbabwe"
+  ],
+  "aliases": {
+    "Aruba": [
+      "AW",
+      "ABW"
+    ],
+    "Afghanistan": [
+      "AF",
+      "AFG",
+      "Islamic Republic of Afghanistan",
+      "Afganistan"
+    ],
+    "Angola": [
+      "AO",
+      "AGO",
+      "Republic of Angola"
+    ],
+    "Anguilla": [
+      "AI",
+      "AIA"
+    ],
+    "Åland Islands": [
+      "AX",
+      "ALA",
+      "Ålandinseln",
+      "Îles Åland",
+      "Wyspy Alandzkie"
+    ],
+    "Albania": [
+      "AL",
+      "ALB",
+      "Republic of Albania",
+      "Albanien",
+      "Albanie"
+    ],
+    "Andorra": [
+      "AD",
+      "AND",
+      "Principality of Andorra",
+      "Andorre",
+      "Andora"
+    ],
+    "United Arab Emirates": [
+      "AE",
+      "ARE",
+      "Vereinigte Arabische Emirate",
+      "Émirats arabes unis",
+      "Zjednoczone Emiraty Arabskie"
+    ],
+    "Argentina": [
+      "AR",
+      "ARG",
+      "Argentine Republic",
+      "Argentinien",
+      "Argentine",
+      "Argentyna"
+    ],
+    "Armenia": [
+      "AM",
+      "ARM",
+      "Republic of Armenia",
+      "Armenien",
+      "Arménie"
+    ],
+    "American Samoa": [
+      "AS",
+      "ASM",
+      "Amerikanisch-Samoa",
+      "Samoa américaines",
+      "Samoa Amerykańskie"
+    ],
+    "Antarctica": [
+      "AQ",
+      "ATA",
+      "Antarktis",
+      "Antarctique",
+      "Antarktyda"
+    ],
+    "French Southern Territories": [
+      "TF",
+      "ATF",
+      "Französische Süd- und Antarktisgebiete",
+      "Terres australes françaises",
+      "Francuskie Terytoria Południowe i Antarktyczne",
+      "French Southern and Antarctic Lands"
+    ],
+    "Antigua and Barbuda": [
+      "AG",
+      "ATG",
+      "Antigua und Barbuda",
+      "Antigua-et-Barbuda",
+      "Antigua i Barbuda",
+      "Antigua & Barbuda"
+    ],
+    "Australia": [
+      "AU",
+      "AUS",
+      "Australien",
+      "Australie"
+    ],
+    "Austria": [
+      "AT",
+      "AUT",
+      "Republic of Austria",
+      "Österreich",
+      "Autriche"
+    ],
+    "Azerbaijan": [
+      "AZ",
+      "AZE",
+      "Republic of Azerbaijan",
+      "Aserbaidschan",
+      "Azerbaïdjan",
+      "Azerbejdżan"
+    ],
+    "Burundi": [
+      "BI",
+      "BDI",
+      "Republic of Burundi"
+    ],
+    "Belgium": [
+      "BE",
+      "BEL",
+      "Kingdom of Belgium",
+      "Belgien",
+      "Belgique",
+      "Belgia"
+    ],
+    "Benin": [
+      "BJ",
+      "BEN",
+      "Republic of Benin",
+      "Bénin"
+    ],
+    "Bonaire, Sint Eustatius and Saba": [
+      "BQ",
+      "BES",
+      "Karibische Niederlande",
+      "Pays-Bas caribéens",
+      "Niderlandy Karaibskie",
+      "Caribbean Netherlands"
+    ],
+    "Burkina Faso": [
+      "BF",
+      "BFA"
+    ],
+    "Bangladesh": [
+      "BD",
+      "BGD",
+      "People's Republic of Bangladesh",
+      "Bangladesch",
+      "Bangladesz"
+    ],
+    "Bulgaria": [
+      "BG",
+      "BGR",
+      "Republic of Bulgaria",
+      "Bulgarien",
+      "Bulgarie",
+      "Bułgaria"
+    ],
+    "Bahrain": [
+      "BH",
+      "BHR",
+      "Kingdom of Bahrain",
+      "Bahreïn",
+      "Bahrajn"
+    ],
+    "Bahamas": [
+      "BS",
+      "BHS",
+      "Commonwealth of the Bahamas",
+      "Bahamy"
+    ],
+    "Bosnia and Herzegovina": [
+      "BA",
+      "BIH",
+      "Republic of Bosnia and Herzegovina",
+      "Bosnien und Herzegowina",
+      "Bosnie-Herzégovine",
+      "Bośnia i Hercegowina",
+      "Bosnia & Herzegovina"
+    ],
+    "Saint Barthélemy": [
+      "BL",
+      "BLM",
+      "St. Barthélemy",
+      "Saint-Barthélemy"
+    ],
+    "Belarus": [
+      "BY",
+      "BLR",
+      "Republic of Belarus",
+      "Biélorussie",
+      "Białoruś"
+    ],
+    "Belize": [
+      "BZ",
+      "BLZ"
+    ],
+    "Bermuda": [
+      "BM",
+      "BMU",
+      "Bermudes",
+      "Bermudy"
+    ],
+    "Bolivia, Plurinational State of": [
+      "BO",
+      "BOL",
+      "Plurinational State of Bolivia",
+      "Bolivia",
+      "Bolivien",
+      "Bolivie",
+      "Boliwia"
+    ],
+    "Brazil": [
+      "BR",
+      "BRA",
+      "Federative Republic of Brazil",
+      "Brasilien",
+      "Brésil",
+      "Brazylia"
+    ],
+    "Barbados": [
+      "BB",
+      "BRB",
+      "Barbade"
+    ],
+    "Brunei Darussalam": [
+      "BN",
+      "BRN",
+      "Brunei"
+    ],
+    "Bhutan": [
+      "BT",
+      "BTN",
+      "Kingdom of Bhutan",
+      "Bhoutan"
+    ],
+    "Bouvet Island": [
+      "BV",
+      "BVT",
+      "Bouvetinsel",
+      "Île Bouvet",
+      "Wyspa Bouveta"
+    ],
+    "Botswana": [
+      "BW",
+      "BWA",
+      "Republic of Botswana",
+      "Botsuana"
+    ],
+    "Central African Republic": [
+      "CF",
+      "CAF",
+      "Zentralafrikanische Republik",
+      "République centrafricaine",
+      "Republika Środkowoafrykańska"
+    ],
+    "Canada": [
+      "CA",
+      "CAN",
+      "Kanada"
+    ],
+    "Cocos (Keeling) Islands": [
+      "CC",
+      "CCK",
+      "Kokosinseln",
+      "Îles Cocos",
+      "Wyspy Kokosowe"
+    ],
+    "Switzerland": [
+      "CH",
+      "CHE",
+      "Swiss Confederation",
+      "Schweiz",
+      "Suisse",
+      "Szwajcaria"
+    ],
+    "Chile": [
+      "CL",
+      "CHL",
+      "Republic of Chile",
+      "Chili"
+    ],
+    "China": [
+      "CN",
+      "CHN",
+      "People's Republic of China",
+      "Chine",
+      "Chiny"
+    ],
+    "Côte d'Ivoire": [
+      "CI",
+      "CIV",
+      "Republic of Côte d'Ivoire",
+      "Côte d’Ivoire"
+    ],
+    "Cameroon": [
+      "CM",
+      "CMR",
+      "Republic of Cameroon",
+      "Kamerun",
+      "Cameroun"
+    ],
+    "Congo, The Democratic Republic of the": [
+      "CD",
+      "COD",
+      "Kongo-Kinshasa",
+      "Congo-Kinshasa",
+      "Demokratyczna Republika Konga",
+      "Congo - Kinshasa"
+    ],
+    "Congo": [
+      "CG",
+      "COG",
+      "Republic of the Congo",
+      "Kongo-Brazzaville",
+      "Congo-Brazzaville",
+      "Kongo",
+      "Congo - Brazzaville"
+    ],
+    "Cook Islands": [
+      "CK",
+      "COK",
+      "Cookinseln",
+      "Îles Cook",
+      "Wyspy Cooka"
+    ],
+    "Colombia": [
+      "CO",
+      "COL",
+      "Republic of Colombia",
+      "Kolumbien",
+      "Colombie",
+      "Kolumbia"
+    ],
+    "Comoros": [
+      "KM",
+      "COM",
+      "Union of the Comoros",
+      "Komoren",
+      "Comores",
+      "Komory"
+    ],
+    "Cabo Verde": [
+      "CV",
+      "CPV",
+      "Republic of Cabo Verde",
+      "Cap-Vert",
+      "Republika Zielonego Przylądka",
+      "Cape Verde"
+    ],
+    "Costa Rica": [
+      "CR",
+      "CRI",
+      "Republic of Costa Rica",
+      "Kostaryka"
+    ],
+    "Cuba": [
+      "CU",
+      "CUB",
+      "Republic of Cuba",
+      "Kuba"
+    ],
+    "Curaçao": [
+      "CW",
+      "CUW"
+    ],
+    "Christmas Island": [
+      "CX",
+      "CXR",
+      "Weihnachtsinsel",
+      "Île Christmas",
+      "Wyspa Bożego Narodzenia"
+    ],
+    "Cayman Islands": [
+      "KY",
+      "CYM",
+      "Kaimaninseln",
+      "Îles Caïmans",
+      "Kajmany"
+    ],
+    "Cyprus": [
+      "CY",
+      "CYP",
+      "Republic of Cyprus",
+      "Zypern",
+      "Chypre",
+      "Cypr"
+    ],
+    "Czechia": [
+      "CZ",
+      "CZE",
+      "Czech Republic",
+      "Tschechien",
+      "Tchéquie",
+      "Czechy"
+    ],
+    "Germany": [
+      "DE",
+      "DEU",
+      "Federal Republic of Germany",
+      "Deutschland",
+      "Allemagne",
+      "Niemcy"
+    ],
+    "Djibouti": [
+      "DJ",
+      "DJI",
+      "Republic of Djibouti",
+      "Dschibuti",
+      "Dżibuti"
+    ],
+    "Dominica": [
+      "DM",
+      "DMA",
+      "Commonwealth of Dominica",
+      "Dominique",
+      "Dominika"
+    ],
+    "Denmark": [
+      "DK",
+      "DNK",
+      "Kingdom of Denmark",
+      "Dänemark",
+      "Danemark",
+      "Dania"
+    ],
+    "Dominican Republic": [
+      "DO",
+      "DOM",
+      "Dominikanische Republik",
+      "République dominicaine",
+      "Dominikana"
+    ],
+    "Algeria": [
+      "DZ",
+      "DZA",
+      "People's Democratic Republic of Algeria",
+      "Algerien",
+      "Algérie",
+      "Algieria"
+    ],
+    "Ecuador": [
+      "EC",
+      "ECU",
+      "Republic of Ecuador",
+      "Équateur",
+      "Ekwador"
+    ],
+    "Egypt": [
+      "EG",
+      "EGY",
+      "Arab Republic of Egypt",
+      "Ägypten",
+      "Égypte",
+      "Egipt"
+    ],
+    "Eritrea": [
+      "ER",
+      "ERI",
+      "the State of Eritrea",
+      "Érythrée",
+      "Erytrea"
+    ],
+    "Western Sahara": [
+      "EH",
+      "ESH",
+      "Westsahara",
+      "Sahara occidental",
+      "Sahara Zachodnia"
+    ],
+    "Spain": [
+      "ES",
+      "ESP",
+      "Kingdom of Spain",
+      "Spanien",
+      "Espagne",
+      "Hiszpania"
+    ],
+    "Estonia": [
+      "EE",
+      "EST",
+      "Republic of Estonia",
+      "Estland",
+      "Estonie"
+    ],
+    "Ethiopia": [
+      "ET",
+      "ETH",
+      "Federal Democratic Republic of Ethiopia",
+      "Äthiopien",
+      "Éthiopie",
+      "Etiopia"
+    ],
+    "Finland": [
+      "FI",
+      "FIN",
+      "Republic of Finland",
+      "Finnland",
+      "Finlande",
+      "Finlandia"
+    ],
+    "Fiji": [
+      "FJ",
+      "FJI",
+      "Republic of Fiji",
+      "Fidschi",
+      "Fidji",
+      "Fidżi"
+    ],
+    "Falkland Islands (Malvinas)": [
+      "FK",
+      "FLK",
+      "Falklandinseln",
+      "Îles Malouines",
+      "Falklandy",
+      "Falkland Islands"
+    ],
+    "France": [
+      "FR",
+      "FRA",
+      "French Republic",
+      "Frankreich",
+      "Francja"
+    ],
+    "Faroe Islands": [
+      "FO",
+      "FRO",
+      "Färöer",
+      "Îles Féroé",
+      "Wyspy Owcze"
+    ],
+    "Micronesia, Federated States of": [
+      "FM",
+      "FSM",
+      "Federated States of Micronesia",
+      "Mikronesien",
+      "Micronésie",
+      "Mikronezja",
+      "Micronesia"
+    ],
+    "Gabon": [
+      "GA",
+      "GAB",
+      "Gabonese Republic",
+      "Gabun"
+    ],
+    "United Kingdom": [
+      "GB",
+      "GBR",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "Vereinigtes Königreich",
+      "Royaume-Uni",
+      "Wielka Brytania"
+    ],
+    "Georgia": [
+      "GE",
+      "GEO",
+      "Georgien",
+      "Géorgie",
+      "Gruzja"
+    ],
+    "Guernsey": [
+      "GG",
+      "GGY",
+      "Guernesey"
+    ],
+    "Ghana": [
+      "GH",
+      "GHA",
+      "Republic of Ghana"
+    ],
+    "Gibraltar": [
+      "GI",
+      "GIB"
+    ],
+    "Guinea": [
+      "GN",
+      "GIN",
+      "Republic of Guinea",
+      "Guinée",
+      "Gwinea"
+    ],
+    "Guadeloupe": [
+      "GP",
+      "GLP",
+      "Gwadelupa"
+    ],
+    "Gambia": [
+      "GM",
+      "GMB",
+      "Republic of the Gambia",
+      "Gambie"
+    ],
+    "Guinea-Bissau": [
+      "GW",
+      "GNB",
+      "Republic of Guinea-Bissau",
+      "Guinée-Bissau",
+      "Gwinea Bissau"
+    ],
+    "Equatorial Guinea": [
+      "GQ",
+      "GNQ",
+      "Republic of Equatorial Guinea",
+      "Äquatorialguinea",
+      "Guinée équatoriale",
+      "Gwinea Równikowa"
+    ],
+    "Greece": [
+      "GR",
+      "GRC",
+      "Hellenic Republic",
+      "Griechenland",
+      "Grèce",
+      "Grecja"
+    ],
+    "Grenada": [
+      "GD",
+      "GRD",
+      "Grenade"
+    ],
+    "Greenland": [
+      "GL",
+      "GRL",
+      "Grönland",
+      "Groenland",
+      "Grenlandia"
+    ],
+    "Guatemala": [
+      "GT",
+      "GTM",
+      "Republic of Guatemala",
+      "Gwatemala"
+    ],
+    "French Guiana": [
+      "GF",
+      "GUF",
+      "Französisch-Guayana",
+      "Guyane française",
+      "Gujana Francuska"
+    ],
+    "Guam": [
+      "GU",
+      "GUM"
+    ],
+    "Guyana": [
+      "GY",
+      "GUY",
+      "Republic of Guyana",
+      "Gujana"
+    ],
+    "Hong Kong": [
+      "HK",
+      "HKG",
+      "Hong Kong Special Administrative Region of China",
+      "Sonderverwaltungsregion Hongkong",
+      "R.A.S. chinoise de Hong Kong",
+      "SRA Hongkong (Chiny)",
+      "Hong Kong SAR China"
+    ],
+    "Heard Island and McDonald Islands": [
+      "HM",
+      "HMD",
+      "Heard und McDonaldinseln",
+      "Îles Heard-et-MacDonald",
+      "Wyspy Heard i McDonalda",
+      "Heard Island & McDonald Islands"
+    ],
+    "Honduras": [
+      "HN",
+      "HND",
+      "Republic of Honduras"
+    ],
+    "Croatia": [
+      "HR",
+      "HRV",
+      "Republic of Croatia",
+      "Kroatien",
+      "Croatie",
+      "Chorwacja"
+    ],
+    "Haiti": [
+      "HT",
+      "HTI",
+      "Republic of Haiti",
+      "Haïti"
+    ],
+    "Hungary": [
+      "HU",
+      "HUN",
+      "Ungarn",
+      "Hongrie",
+      "Węgry"
+    ],
+    "Indonesia": [
+      "ID",
+      "IDN",
+      "Republic of Indonesia",
+      "Indonesien",
+      "Indonésie",
+      "Indonezja"
+    ],
+    "Isle of Man": [
+      "IM",
+      "IMN",
+      "Île de Man",
+      "Wyspa Man"
+    ],
+    "India": [
+      "IN",
+      "IND",
+      "Republic of India",
+      "Indien",
+      "Inde",
+      "Indie"
+    ],
+    "British Indian Ocean Territory": [
+      "IO",
+      "IOT",
+      "Britisches Territorium im Indischen Ozean",
+      "Territoire britannique de l’océan Indien",
+      "Brytyjskie Terytorium Oceanu Indyjskiego"
+    ],
+    "Ireland": [
+      "IE",
+      "IRL",
+      "Irland",
+      "Irlande",
+      "Irlandia"
+    ],
+    "Iran, Islamic Republic of": [
+      "IR",
+      "IRN",
+      "Islamic Republic of Iran",
+      "Iran"
+    ],
+    "Iraq": [
+      "IQ",
+      "IRQ",
+      "Republic of Iraq",
+      "Irak"
+    ],
+    "Iceland": [
+      "IS",
+      "ISL",
+      "Republic of Iceland",
+      "Island",
+      "Islande",
+      "Islandia"
+    ],
+    "Israel": [
+      "IL",
+      "ISR",
+      "State of Israel",
+      "Israël",
+      "Izrael"
+    ],
+    "Italy": [
+      "IT",
+      "ITA",
+      "Italian Republic",
+      "Italien",
+      "Italie",
+      "Włochy"
+    ],
+    "Jamaica": [
+      "JM",
+      "JAM",
+      "Jamaika",
+      "Jamaïque",
+      "Jamajka"
+    ],
+    "Jersey": [
+      "JE",
+      "JEY"
+    ],
+    "Jordan": [
+      "JO",
+      "JOR",
+      "Hashemite Kingdom of Jordan",
+      "Jordanien",
+      "Jordanie",
+      "Jordania"
+    ],
+    "Japan": [
+      "JP",
+      "JPN",
+      "Japon",
+      "Japonia"
+    ],
+    "Kazakhstan": [
+      "KZ",
+      "KAZ",
+      "Republic of Kazakhstan",
+      "Kasachstan",
+      "Kazachstan"
+    ],
+    "Kenya": [
+      "KE",
+      "KEN",
+      "Republic of Kenya",
+      "Kenia"
+    ],
+    "Kyrgyzstan": [
+      "KG",
+      "KGZ",
+      "Kyrgyz Republic",
+      "Kirgisistan",
+      "Kirghizstan",
+      "Kirgistan"
+    ],
+    "Cambodia": [
+      "KH",
+      "KHM",
+      "Kingdom of Cambodia",
+      "Kambodscha",
+      "Cambodge",
+      "Kambodża"
+    ],
+    "Kiribati": [
+      "KI",
+      "KIR",
+      "Republic of Kiribati"
+    ],
+    "Saint Kitts and Nevis": [
+      "KN",
+      "KNA",
+      "St. Kitts und Nevis",
+      "Saint-Christophe-et-Niévès",
+      "Saint Kitts i Nevis",
+      "St. Kitts & Nevis"
+    ],
+    "Korea, Republic of": [
+      "KR",
+      "KOR",
+      "South Korea",
+      "Südkorea",
+      "Corée du Sud",
+      "Korea Południowa"
+    ],
+    "Kuwait": [
+      "KW",
+      "KWT",
+      "State of Kuwait",
+      "Koweït",
+      "Kuwejt"
+    ],
+    "Lao People's Democratic Republic": [
+      "LA",
+      "LAO",
+      "Laos"
+    ],
+    "Lebanon": [
+      "LB",
+      "LBN",
+      "Lebanese Republic",
+      "Libanon",
+      "Liban"
+    ],
+    "Liberia": [
+      "LR",
+      "LBR",
+      "Republic of Liberia"
+    ],
+    "Libya": [
+      "LY",
+      "LBY",
+      "Libyen",
+      "Libye",
+      "Libia"
+    ],
+    "Saint Lucia": [
+      "LC",
+      "LCA",
+      "St. Lucia",
+      "Sainte-Lucie"
+    ],
+    "Liechtenstein": [
+      "LI",
+      "LIE",
+      "Principality of Liechtenstein"
+    ],
+    "Sri Lanka": [
+      "LK",
+      "LKA",
+      "Democratic Socialist Republic of Sri Lanka"
+    ],
+    "Lesotho": [
+      "LS",
+      "LSO",
+      "Kingdom of Lesotho"
+    ],
+    "Lithuania": [
+      "LT",
+      "LTU",
+      "Republic of Lithuania",
+      "Litauen",
+      "Lituanie",
+      "Litwa"
+    ],
+    "Luxembourg": [
+      "LU",
+      "LUX",
+      "Grand Duchy of Luxembourg",
+      "Luxemburg",
+      "Luksemburg"
+    ],
+    "Latvia": [
+      "LV",
+      "LVA",
+      "Republic of Latvia",
+      "Lettland",
+      "Lettonie",
+      "Łotwa"
+    ],
+    "Macao": [
+      "MO",
+      "MAC",
+      "Macao Special Administrative Region of China",
+      "Sonderverwaltungsregion Macau",
+      "R.A.S. chinoise de Macao",
+      "SRA Makau (Chiny)",
+      "Macao SAR China"
+    ],
+    "Saint Martin (French part)": [
+      "MF",
+      "MAF",
+      "St. Martin",
+      "Saint-Martin"
+    ],
+    "Morocco": [
+      "MA",
+      "MAR",
+      "Kingdom of Morocco",
+      "Marokko",
+      "Maroc",
+      "Maroko"
+    ],
+    "Monaco": [
+      "MC",
+      "MCO",
+      "Principality of Monaco",
+      "Monako"
+    ],
+    "Moldova, Republic of": [
+      "MD",
+      "MDA",
+      "Republic of Moldova",
+      "Moldova",
+      "Republik Moldau",
+      "Moldavie",
+      "Mołdawia"
+    ],
+    "Madagascar": [
+      "MG",
+      "MDG",
+      "Republic of Madagascar",
+      "Madagaskar"
+    ],
+    "Maldives": [
+      "MV",
+      "MDV",
+      "Republic of Maldives",
+      "Malediven",
+      "Malediwy"
+    ],
+    "Mexico": [
+      "MX",
+      "MEX",
+      "United Mexican States",
+      "Mexiko",
+      "Mexique",
+      "Meksyk"
+    ],
+    "Marshall Islands": [
+      "MH",
+      "MHL",
+      "Republic of the Marshall Islands",
+      "Marshallinseln",
+      "Îles Marshall",
+      "Wyspy Marshalla"
+    ],
+    "North Macedonia": [
+      "MK",
+      "MKD",
+      "Republic of North Macedonia",
+      "Nordmazedonien",
+      "Macédoine du Nord",
+      "Macedonia Północna"
+    ],
+    "Mali": [
+      "ML",
+      "MLI",
+      "Republic of Mali"
+    ],
+    "Malta": [
+      "MT",
+      "MLT",
+      "Republic of Malta",
+      "Malte"
+    ],
+    "Myanmar": [
+      "MM",
+      "MMR",
+      "Republic of Myanmar",
+      "Myanmar (Birmanie)",
+      "Mjanma (Birma)",
+      "Myanmar (Burma)"
+    ],
+    "Montenegro": [
+      "ME",
+      "MNE",
+      "Monténégro",
+      "Czarnogóra"
+    ],
+    "Mongolia": [
+      "MN",
+      "MNG",
+      "Mongolei",
+      "Mongolie"
+    ],
+    "Northern Mariana Islands": [
+      "MP",
+      "MNP",
+      "Commonwealth of the Northern Mariana Islands",
+      "Nördliche Marianen",
+      "Îles Mariannes du Nord",
+      "Mariany Północne"
+    ],
+    "Mozambique": [
+      "MZ",
+      "MOZ",
+      "Republic of Mozambique",
+      "Mosambik",
+      "Mozambik"
+    ],
+    "Mauritania": [
+      "MR",
+      "MRT",
+      "Islamic Republic of Mauritania",
+      "Mauretanien",
+      "Mauritanie",
+      "Mauretania"
+    ],
+    "Montserrat": [
+      "MS",
+      "MSR"
+    ],
+    "Martinique": [
+      "MQ",
+      "MTQ",
+      "Martynika"
+    ],
+    "Mauritius": [
+      "MU",
+      "MUS",
+      "Republic of Mauritius",
+      "Maurice"
+    ],
+    "Malawi": [
+      "MW",
+      "MWI",
+      "Republic of Malawi"
+    ],
+    "Malaysia": [
+      "MY",
+      "MYS",
+      "Malaisie",
+      "Malezja"
+    ],
+    "Mayotte": [
+      "YT",
+      "MYT",
+      "Majotta"
+    ],
+    "Namibia": [
+      "NA",
+      "NAM",
+      "Republic of Namibia",
+      "Namibie"
+    ],
+    "New Caledonia": [
+      "NC",
+      "NCL",
+      "Neukaledonien",
+      "Nouvelle-Calédonie",
+      "Nowa Kaledonia"
+    ],
+    "Niger": [
+      "NE",
+      "NER",
+      "Republic of the Niger"
+    ],
+    "Norfolk Island": [
+      "NF",
+      "NFK",
+      "Norfolkinsel",
+      "Île Norfolk",
+      "Norfolk"
+    ],
+    "Nigeria": [
+      "NG",
+      "NGA",
+      "Federal Republic of Nigeria"
+    ],
+    "Nicaragua": [
+      "NI",
+      "NIC",
+      "Republic of Nicaragua",
+      "Nikaragua"
+    ],
+    "Niue": [
+      "NU",
+      "NIU"
+    ],
+    "Netherlands": [
+      "NL",
+      "NLD",
+      "Kingdom of the Netherlands",
+      "Niederlande",
+      "Pays-Bas",
+      "Holandia"
+    ],
+    "Norway": [
+      "NO",
+      "NOR",
+      "Kingdom of Norway",
+      "Norwegen",
+      "Norvège",
+      "Norwegia"
+    ],
+    "Nepal": [
+      "NP",
+      "NPL",
+      "Federal Democratic Republic of Nepal",
+      "Népal"
+    ],
+    "Nauru": [
+      "NR",
+      "NRU",
+      "Republic of Nauru"
+    ],
+    "New Zealand": [
+      "NZ",
+      "NZL",
+      "Neuseeland",
+      "Nouvelle-Zélande",
+      "Nowa Zelandia"
+    ],
+    "Oman": [
+      "OM",
+      "OMN",
+      "Sultanate of Oman"
+    ],
+    "Pakistan": [
+      "PK",
+      "PAK",
+      "Islamic Republic of Pakistan"
+    ],
+    "Panama": [
+      "PA",
+      "PAN",
+      "Republic of Panama"
+    ],
+    "Pitcairn": [
+      "PN",
+      "PCN",
+      "Pitcairninseln",
+      "Îles Pitcairn",
+      "Pitcairn Islands"
+    ],
+    "Peru": [
+      "PE",
+      "PER",
+      "Republic of Peru",
+      "Pérou"
+    ],
+    "Philippines": [
+      "PH",
+      "PHL",
+      "Republic of the Philippines",
+      "Philippinen",
+      "Filipiny"
+    ],
+    "Palau": [
+      "PW",
+      "PLW",
+      "Republic of Palau",
+      "Palaos"
+    ],
+    "Papua New Guinea": [
+      "PG",
+      "PNG",
+      "Independent State of Papua New Guinea",
+      "Papua-Neuguinea",
+      "Papouasie-Nouvelle-Guinée",
+      "Papua-Nowa Gwinea"
+    ],
+    "Poland": [
+      "PL",
+      "POL",
+      "Republic of Poland",
+      "Polen",
+      "Pologne",
+      "Polska"
+    ],
+    "Puerto Rico": [
+      "PR",
+      "PRI",
+      "Porto Rico",
+      "Portoryko"
+    ],
+    "Korea, Democratic People's Republic of": [
+      "KP",
+      "PRK",
+      "Democratic People's Republic of Korea",
+      "North Korea",
+      "Nordkorea",
+      "Corée du Nord",
+      "Korea Północna"
+    ],
+    "Portugal": [
+      "PT",
+      "PRT",
+      "Portuguese Republic",
+      "Portugalia"
+    ],
+    "Paraguay": [
+      "PY",
+      "PRY",
+      "Republic of Paraguay",
+      "Paragwaj"
+    ],
+    "Palestine, State of": [
+      "PS",
+      "PSE",
+      "the State of Palestine",
+      "Palästinensische Autonomiegebiete",
+      "Territoires palestiniens",
+      "Terytoria Palestyńskie",
+      "Palestinian Territories"
+    ],
+    "French Polynesia": [
+      "PF",
+      "PYF",
+      "Französisch-Polynesien",
+      "Polynésie française",
+      "Polinezja Francuska"
+    ],
+    "Qatar": [
+      "QA",
+      "QAT",
+      "State of Qatar",
+      "Katar"
+    ],
+    "Réunion": [
+      "RE",
+      "REU",
+      "La Réunion",
+      "Reunion"
+    ],
+    "Romania": [
+      "RO",
+      "ROU",
+      "Rumänien",
+      "Roumanie",
+      "Rumunia"
+    ],
+    "Russian Federation": [
+      "RU",
+      "RUS",
+      "Russland",
+      "Russie",
+      "Rosja",
+      "Russia"
+    ],
+    "Rwanda": [
+      "RW",
+      "RWA",
+      "Rwandese Republic",
+      "Ruanda"
+    ],
+    "Saudi Arabia": [
+      "SA",
+      "SAU",
+      "Kingdom of Saudi Arabia",
+      "Saudi-Arabien",
+      "Arabie saoudite",
+      "Arabia Saudyjska"
+    ],
+    "Sudan": [
+      "SD",
+      "SDN",
+      "Republic of the Sudan",
+      "Soudan"
+    ],
+    "Senegal": [
+      "SN",
+      "SEN",
+      "Republic of Senegal",
+      "Sénégal"
+    ],
+    "Singapore": [
+      "SG",
+      "SGP",
+      "Republic of Singapore",
+      "Singapur",
+      "Singapour"
+    ],
+    "South Georgia and the South Sandwich Islands": [
+      "GS",
+      "SGS",
+      "Südgeorgien und die Südlichen Sandwichinseln",
+      "Géorgie du Sud-et-les Îles Sandwich du Sud",
+      "Georgia Południowa i Sandwich Południowy",
+      "South Georgia & South Sandwich Islands"
+    ],
+    "Saint Helena, Ascension and Tristan da Cunha": [
+      "SH",
+      "SHN",
+      "St. Helena",
+      "Sainte-Hélène",
+      "Wyspa Świętej Heleny",
+      "St. Helena, Ascension & Tristan da Cunha"
+    ],
+    "Svalbard and Jan Mayen": [
+      "SJ",
+      "SJM",
+      "Spitzbergen und Jan Mayen",
+      "Svalbard et Jan Mayen",
+      "Svalbard i Jan Mayen",
+      "Svalbard & Jan Mayen"
+    ],
+    "Solomon Islands": [
+      "SB",
+      "SLB",
+      "Salomonen",
+      "Îles Salomon",
+      "Wyspy Salomona"
+    ],
+    "Sierra Leone": [
+      "SL",
+      "SLE",
+      "Republic of Sierra Leone"
+    ],
+    "El Salvador": [
+      "SV",
+      "SLV",
+      "Republic of El Salvador",
+      "Salvador",
+      "Salwador"
+    ],
+    "San Marino": [
+      "SM",
+      "SMR",
+      "Republic of San Marino",
+      "Saint-Marin"
+    ],
+    "Somalia": [
+      "SO",
+      "SOM",
+      "Federal Republic of Somalia",
+      "Somalie"
+    ],
+    "Saint Pierre and Miquelon": [
+      "PM",
+      "SPM",
+      "St. Pierre und Miquelon",
+      "Saint-Pierre-et-Miquelon",
+      "Saint-Pierre i Miquelon",
+      "St. Pierre & Miquelon"
+    ],
+    "Serbia": [
+      "RS",
+      "SRB",
+      "Republic of Serbia",
+      "Serbien",
+      "Serbie"
+    ],
+    "South Sudan": [
+      "SS",
+      "SSD",
+      "Republic of South Sudan",
+      "Südsudan",
+      "Soudan du Sud",
+      "Sudan Południowy"
+    ],
+    "Sao Tome and Principe": [
+      "ST",
+      "STP",
+      "Democratic Republic of Sao Tome and Principe",
+      "São Tomé und Príncipe",
+      "Sao Tomé-et-Principe",
+      "Wyspy Świętego Tomasza i Książęca",
+      "São Tomé & Príncipe"
+    ],
+    "Suriname": [
+      "SR",
+      "SUR",
+      "Republic of Suriname",
+      "Surinam"
+    ],
+    "Slovakia": [
+      "SK",
+      "SVK",
+      "Slovak Republic",
+      "Slowakei",
+      "Slovaquie",
+      "Słowacja"
+    ],
+    "Slovenia": [
+      "SI",
+      "SVN",
+      "Republic of Slovenia",
+      "Slowenien",
+      "Slovénie",
+      "Słowenia"
+    ],
+    "Sweden": [
+      "SE",
+      "SWE",
+      "Kingdom of Sweden",
+      "Schweden",
+      "Suède",
+      "Szwecja"
+    ],
+    "Eswatini": [
+      "SZ",
+      "SWZ",
+      "Kingdom of Eswatini"
+    ],
+    "Sint Maarten (Dutch part)": [
+      "SX",
+      "SXM",
+      "Sint Maarten",
+      "Saint-Martin (partie néerlandaise)"
+    ],
+    "Seychelles": [
+      "SC",
+      "SYC",
+      "Republic of Seychelles",
+      "Seychellen",
+      "Seszele"
+    ],
+    "Syrian Arab Republic": [
+      "SY",
+      "SYR",
+      "Syria",
+      "Syrien",
+      "Syrie"
+    ],
+    "Turks and Caicos Islands": [
+      "TC",
+      "TCA",
+      "Turks- und Caicosinseln",
+      "Îles Turques-et-Caïques",
+      "Turks i Caicos",
+      "Turks & Caicos Islands"
+    ],
+    "Chad": [
+      "TD",
+      "TCD",
+      "Republic of Chad",
+      "Tschad",
+      "Tchad",
+      "Czad"
+    ],
+    "Togo": [
+      "TG",
+      "TGO",
+      "Togolese Republic"
+    ],
+    "Thailand": [
+      "TH",
+      "THA",
+      "Kingdom of Thailand",
+      "Thaïlande",
+      "Tajlandia"
+    ],
+    "Tajikistan": [
+      "TJ",
+      "TJK",
+      "Republic of Tajikistan",
+      "Tadschikistan",
+      "Tadjikistan",
+      "Tadżykistan"
+    ],
+    "Tokelau": [
+      "TK",
+      "TKL"
+    ],
+    "Turkmenistan": [
+      "TM",
+      "TKM",
+      "Turkménistan"
+    ],
+    "Timor-Leste": [
+      "TL",
+      "TLS",
+      "Democratic Republic of Timor-Leste",
+      "Timor oriental",
+      "Timor Wschodni"
+    ],
+    "Tonga": [
+      "TO",
+      "TON",
+      "Kingdom of Tonga"
+    ],
+    "Trinidad and Tobago": [
+      "TT",
+      "TTO",
+      "Republic of Trinidad and Tobago",
+      "Trinidad und Tobago",
+      "Trinité-et-Tobago",
+      "Trynidad i Tobago",
+      "Trinidad & Tobago"
+    ],
+    "Tunisia": [
+      "TN",
+      "TUN",
+      "Republic of Tunisia",
+      "Tunesien",
+      "Tunisie",
+      "Tunezja"
+    ],
+    "Türkiye": [
+      "TR",
+      "TUR",
+      "Republic of Türkiye",
+      "Türkei",
+      "Turquie",
+      "Turcja"
+    ],
+    "Tuvalu": [
+      "TV",
+      "TUV"
+    ],
+    "Taiwan, Province of China": [
+      "TW",
+      "TWN",
+      "Taiwan",
+      "Taïwan",
+      "Tajwan"
+    ],
+    "Tanzania, United Republic of": [
+      "TZ",
+      "TZA",
+      "United Republic of Tanzania",
+      "Tanzania",
+      "Tansania",
+      "Tanzanie"
+    ],
+    "Uganda": [
+      "UG",
+      "UGA",
+      "Republic of Uganda",
+      "Ouganda"
+    ],
+    "Ukraine": [
+      "UA",
+      "UKR",
+      "Ukraina"
+    ],
+    "United States Minor Outlying Islands": [
+      "UM",
+      "UMI",
+      "Amerikanische Überseeinseln",
+      "Îles mineures éloignées des États-Unis",
+      "Dalekie Wyspy Mniejsze Stanów Zjednoczonych",
+      "U.S. Outlying Islands"
+    ],
+    "Uruguay": [
+      "UY",
+      "URY",
+      "Eastern Republic of Uruguay",
+      "Urugwaj"
+    ],
+    "United States": [
+      "US",
+      "USA",
+      "United States of America",
+      "Vereinigte Staaten",
+      "États-Unis",
+      "Stany Zjednoczone"
+    ],
+    "Uzbekistan": [
+      "UZ",
+      "UZB",
+      "Republic of Uzbekistan",
+      "Usbekistan",
+      "Ouzbékistan"
+    ],
+    "Holy See (Vatican City State)": [
+      "VA",
+      "VAT",
+      "Vatikanstadt",
+      "État de la Cité du Vatican",
+      "Watykan",
+      "Vatican City"
+    ],
+    "Saint Vincent and the Grenadines": [
+      "VC",
+      "VCT",
+      "St. Vincent und die Grenadinen",
+      "Saint-Vincent-et-les Grenadines",
+      "Saint Vincent i Grenadyny",
+      "St. Vincent & Grenadines"
+    ],
+    "Venezuela, Bolivarian Republic of": [
+      "VE",
+      "VEN",
+      "Bolivarian Republic of Venezuela",
+      "Venezuela",
+      "Wenezuela"
+    ],
+    "Virgin Islands, British": [
+      "VG",
+      "VGB",
+      "British Virgin Islands",
+      "Britische Jungferninseln",
+      "Îles Vierges britanniques",
+      "Brytyjskie Wyspy Dziewicze"
+    ],
+    "Virgin Islands, U.S.": [
+      "VI",
+      "VIR",
+      "Virgin Islands of the United States",
+      "Amerikanische Jungferninseln",
+      "Îles Vierges des États-Unis",
+      "Wyspy Dziewicze Stanów Zjednoczonych",
+      "U.S. Virgin Islands"
+    ],
+    "Viet Nam": [
+      "VN",
+      "VNM",
+      "Socialist Republic of Viet Nam",
+      "Vietnam",
+      "Viêt Nam",
+      "Wietnam"
+    ],
+    "Vanuatu": [
+      "VU",
+      "VUT",
+      "Republic of Vanuatu"
+    ],
+    "Wallis and Futuna": [
+      "WF",
+      "WLF",
+      "Wallis und Futuna",
+      "Wallis-et-Futuna",
+      "Wallis i Futuna",
+      "Wallis & Futuna"
+    ],
+    "Samoa": [
+      "WS",
+      "WSM",
+      "Independent State of Samoa"
+    ],
+    "Yemen": [
+      "YE",
+      "YEM",
+      "Republic of Yemen",
+      "Jemen",
+      "Yémen"
+    ],
+    "South Africa": [
+      "ZA",
+      "ZAF",
+      "Republic of South Africa",
+      "Südafrika",
+      "Afrique du Sud",
+      "Republika Południowej Afryki"
+    ],
+    "Zambia": [
+      "ZM",
+      "ZMB",
+      "Republic of Zambia",
+      "Sambia",
+      "Zambie"
+    ],
+    "Zimbabwe": [
+      "ZW",
+      "ZWE",
+      "Republic of Zimbabwe",
+      "Simbabwe"
+    ]
+  },
+  "meta": {
+    "n_canonicals": 249
+  }
+}

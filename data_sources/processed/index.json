@@ -1,0 +1,71 @@
+{
+  "domains": {
+    "countries": {
+      "path": "countries.json",
+      "n_canonicals": 249,
+      "sources": [
+        "debian-iso-codes",
+        "unicode-cldr"
+      ]
+    },
+    "currencies": {
+      "path": "currencies.json",
+      "n_canonicals": 306,
+      "sources": [
+        "unicode-cldr"
+      ]
+    },
+    "cities": {
+      "path": "cities.json",
+      "n_canonicals": 400,
+      "sources": [
+        "geonames"
+      ]
+    },
+    "colors": {
+      "path": "colors.json",
+      "n_canonicals": 148,
+      "sources": [
+        "css-colors",
+        "xkcd-colors"
+      ]
+    },
+    "chemical_elements": {
+      "path": "chemical_elements.json",
+      "n_canonicals": 118,
+      "sources": [
+        "pubchem-elements"
+      ]
+    },
+    "programming_languages": {
+      "path": "programming_languages.json",
+      "n_canonicals": 589,
+      "sources": [
+        "github-linguist"
+      ]
+    },
+    "job_titles": {
+      "path": "job_titles.json",
+      "n_canonicals": 1016,
+      "sources": [
+        "onet-job-titles"
+      ]
+    },
+    "fruits_vegetables": {
+      "path": "fruits_vegetables.json",
+      "n_canonicals": 130,
+      "sources": [
+        "usda-fdc"
+      ]
+    }
+  },
+  "noise": [
+    "noise/decline_baselines.json",
+    "noise/empirical_typos.json",
+    "noise/nlpaug_typo_ladders.json"
+  ],
+  "curated_fallback_domains": [
+    "animals",
+    "departments"
+  ]
+}

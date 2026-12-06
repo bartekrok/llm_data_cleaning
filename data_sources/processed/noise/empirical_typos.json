@@ -1,0 +1,960 @@
+{
+  "domain": "*",
+  "sources": [
+    "norvig-spell-errors",
+    "wikipedia-common-misspellings"
+  ],
+  "typos_by_target": {
+    "Australia": [
+      "austrailia"
+    ],
+    "Botswana": [
+      "botuania"
+    ],
+    "Canada": [
+      "Canda"
+    ],
+    "Caracas": [
+      "carcas"
+    ],
+    "Doctor": [
+      "Docter"
+    ],
+    "France": [
+      "Fance"
+    ],
+    "Guadeloupe": [
+      "Guaduloupe",
+      "Guadulupe"
+    ],
+    "Guatemala": [
+      "Guatamala"
+    ],
+    "Ireland": [
+      "Irland"
+    ],
+    "Italy": [
+      "Itlay"
+    ],
+    "Lead": [
+      "Led"
+    ],
+    "Libya": [
+      "Lybia"
+    ],
+    "London": [
+      "Londen",
+      "Londod"
+    ],
+    "Montserrat": [
+      "Monserrat"
+    ],
+    "Philippines": [
+      "Phillipines",
+      "Philipines",
+      "Phillippines"
+    ],
+    "Switzerland": [
+      "Swizaland"
+    ],
+    "administrator": [
+      "adminstrator"
+    ],
+    "agent": [
+      "agant"
+    ],
+    "agriculturist": [
+      "agriculturalist"
+    ],
+    "announcer": [
+      "announser"
+    ],
+    "anthropologist": [
+      "anthropolgist"
+    ],
+    "apple": [
+      "alipple",
+      "apoll",
+      "alpper",
+      "appy",
+      "alpple",
+      "ait",
+      "appel",
+      "appre",
+      "abuol",
+      "apelle",
+      "appple",
+      "alploo",
+      "alppe",
+      "apl",
+      "apll",
+      "apply",
+      "alppel",
+      "aplep",
+      "apoler",
+      "appe"
+    ],
+    "apples": [
+      "appls",
+      "apple*5"
+    ],
+    "archaeologist": [
+      "archeaologist"
+    ],
+    "archeologist": [
+      "archeaologist"
+    ],
+    "architect": [
+      "archetect",
+      "archictect",
+      "architecht"
+    ],
+    "artist": [
+      "artest"
+    ],
+    "assembly": [
+      "assambly",
+      "assembley",
+      "assembaly",
+      "esembly",
+      "asemnly",
+      "asembly",
+      "asemble",
+      "assemble",
+      "assemly",
+      "assemberly"
+    ],
+    "assistant": [
+      "assitant",
+      "assisstant"
+    ],
+    "asymptote": [
+      "asentote"
+    ],
+    "athlete": [
+      "athlette"
+    ],
+    "attendant": [
+      "attendent"
+    ],
+    "attorney": [
+      "arteny",
+      "erternly",
+      "erterey",
+      "entereny",
+      "entany",
+      "atury",
+      "ertany",
+      "arterny",
+      "aterna",
+      "ertiney",
+      "aterny",
+      "eneretel",
+      "aterney",
+      "erterny",
+      "entely",
+      "aterning",
+      "aturney",
+      "atterney",
+      "atorney",
+      "erterney"
+    ],
+    "author": [
+      "autor",
+      "auther"
+    ],
+    "banana": [
+      "bannana",
+      "banna",
+      "bananna"
+    ],
+    "bananas": [
+      "banannas"
+    ],
+    "basic": [
+      "basects",
+      "bisic"
+    ],
+    "bean": [
+      "ben",
+      "been"
+    ],
+    "beans": [
+      "bean"
+    ],
+    "beautician": [
+      "beutician"
+    ],
+    "beef": [
+      "bf",
+      "beaf"
+    ],
+    "beet": [
+      "beat"
+    ],
+    "belgium": [
+      "beligum"
+    ],
+    "bend": [
+      "band"
+    ],
+    "bishop": [
+      "bishope"
+    ],
+    "black": [
+      "blak"
+    ],
+    "blue": [
+      "bleu",
+      "blow",
+      "blew",
+      "lao",
+      "bleue",
+      "bluw",
+      "dleu",
+      "bwe",
+      "bule"
+    ],
+    "boarder": [
+      "border"
+    ],
+    "broccoli": [
+      "brocolli"
+    ],
+    "brother": [
+      "borther",
+      "brouther"
+    ],
+    "brown": [
+      "bron",
+      "broun"
+    ],
+    "butcher": [
+      "bucher"
+    ],
+    "cabbage": [
+      "cabbge"
+    ],
+    "cake": [
+      "cakes",
+      "calke",
+      "kack",
+      "ckea",
+      "cakend",
+      "clak",
+      "cak",
+      "perple",
+      "kacke",
+      "caka",
+      "cack",
+      "ckan"
+    ],
+    "caller": [
+      "cauler"
+    ],
+    "cantaloupe": [
+      "cantaloube"
+    ],
+    "captain": [
+      "captian*2",
+      "catptman",
+      "capitan",
+      "cpn",
+      "captman"
+    ],
+    "caretaker": [
+      "cartaker"
+    ],
+    "carrot": [
+      "carret"
+    ],
+    "cartographer": [
+      "carthographer"
+    ],
+    "cashier": [
+      "casher"
+    ],
+    "cedar": [
+      "ceder"
+    ],
+    "censor": [
+      "censur"
+    ],
+    "chapel": [
+      "chaple",
+      "chapal",
+      "chapple"
+    ],
+    "charity": [
+      "charaty"
+    ],
+    "chaser": [
+      "chasr"
+    ],
+    "chauffeur": [
+      "chauffuer",
+      "chauffer"
+    ],
+    "cherries": [
+      "cherrys",
+      "cheres",
+      "cherry's"
+    ],
+    "cherry": [
+      "cheery",
+      "chery"
+    ],
+    "chief": [
+      "cheif*2",
+      "cheif"
+    ],
+    "chocolate": [
+      "chocalate",
+      "choclate",
+      "chocolat"
+    ],
+    "clean": [
+      "glean",
+      "clen",
+      "clearn"
+    ],
+    "clerk": [
+      "cleark",
+      "clerck",
+      "clark"
+    ],
+    "clown": [
+      "cloun"
+    ],
+    "coach": [
+      "coache",
+      "choach",
+      "couch",
+      "coch"
+    ],
+    "coffee": [
+      "cofee",
+      "coffer",
+      "coffe"
+    ],
+    "command": [
+      "comand"
+    ],
+    "conductor": [
+      "conducter"
+    ],
+    "cook": [
+      "kook"
+    ],
+    "cool": [
+      "coll",
+      "col"
+    ],
+    "copper": [
+      "coper"
+    ],
+    "coral": [
+      "corral"
+    ],
+    "corn": [
+      "cron",
+      "con"
+    ],
+    "counselor": [
+      "councellor"
+    ],
+    "couturier": [
+      "coururier"
+    ],
+    "craftsman": [
+      "craftman"
+    ],
+    "cress": [
+      "crest"
+    ],
+    "crystal": [
+      "cristal",
+      "crystle"
+    ],
+    "cucumber": [
+      "cucomber"
+    ],
+    "cyan": [
+      "cxan"
+    ],
+    "dart": [
+      "tat",
+      "art",
+      "darrt",
+      "doatg",
+      "darte",
+      "derter",
+      "brt",
+      "dered",
+      "daud",
+      "yaht",
+      "dorte",
+      "dute",
+      "drate",
+      "dete",
+      "durt",
+      "daring",
+      "darolt",
+      "byt",
+      "drte",
+      "snad"
+    ],
+    "dealer": [
+      "dealor"
+    ],
+    "dentist": [
+      "dentest"
+    ],
+    "dishwashers": [
+      "diswh"
+    ],
+    "doctor": [
+      "dcort",
+      "docter"
+    ],
+    "double": [
+      "duble",
+      "doudle",
+      "doulbe"
+    ],
+    "eclipse": [
+      "ecipse",
+      "eclispe"
+    ],
+    "engineer": [
+      "engeneer",
+      "engieneer",
+      "enginer"
+    ],
+    "factor": [
+      "facter"
+    ],
+    "fancy": [
+      "fance"
+    ],
+    "feature": [
+      "feture"
+    ],
+    "fish": [
+      "fsh",
+      "fich"
+    ],
+    "fluorine": [
+      "flourine"
+    ],
+    "flux": [
+      "flukse",
+      "fluk"
+    ],
+    "forth": [
+      "fourth"
+    ],
+    "futhark": [
+      "futhroc"
+    ],
+    "gardener": [
+      "gardner"
+    ],
+    "geometer": [
+      "geometrician"
+    ],
+    "goose": [
+      "goos",
+      "gose"
+    ],
+    "grapes": [
+      "graps"
+    ],
+    "gray": [
+      "grae"
+    ],
+    "green": [
+      "gren"
+    ],
+    "grip": [
+      "gripe"
+    ],
+    "guinea": [
+      "guinie",
+      "qunnia",
+      "genia",
+      "guenea"
+    ],
+    "harbour": [
+      "harber"
+    ],
+    "hare": [
+      "hace"
+    ],
+    "headmaster": [
+      "head_master",
+      "heardmaster",
+      "hed_master",
+      "head-master",
+      "head_marster",
+      "hedmaster"
+    ],
+    "historians": [
+      "historicians",
+      "hsitorians"
+    ],
+    "hydrogen": [
+      "hydogen"
+    ],
+    "infantryman": [
+      "infrantryman"
+    ],
+    "inventor": [
+      "inventer"
+    ],
+    "iron": [
+      "iorn",
+      "irn",
+      "ione"
+    ],
+    "island": [
+      "iland"
+    ],
+    "ivory": [
+      "ivery"
+    ],
+    "just": [
+      "jstu",
+      "gust*5",
+      "jsut"
+    ],
+    "khaki": [
+      "kahki"
+    ],
+    "lead": [
+      "leed",
+      "led*2",
+      "leeding"
+    ],
+    "lean": [
+      "len",
+      "leanr"
+    ],
+    "lemon": [
+      "leamon",
+      "lemen"
+    ],
+    "lime": [
+      "line"
+    ],
+    "linen": [
+      "linin",
+      "linnen"
+    ],
+    "make": [
+      "amke",
+      "made",
+      "mkea",
+      "mkae",
+      "mak",
+      "mank",
+      "mack*3"
+    ],
+    "maple": [
+      "mapel"
+    ],
+    "mathematicians": [
+      "mathmaticians",
+      "matheticians"
+    ],
+    "metal": [
+      "metel",
+      "metle"
+    ],
+    "midwives": [
+      "midwifes"
+    ],
+    "mill": [
+      "mil",
+      "nill"
+    ],
+    "monkey": [
+      "monkay",
+      "minkay",
+      "monky"
+    ],
+    "moon": [
+      "mon",
+      "n"
+    ],
+    "morocco": [
+      "morrocco",
+      "morroco"
+    ],
+    "move": [
+      "omve"
+    ],
+    "navy": [
+      "navey"
+    ],
+    "nickel": [
+      "nickle*2",
+      "nickle"
+    ],
+    "officer": [
+      "oficer"
+    ],
+    "onion": [
+      "onin"
+    ],
+    "operator": [
+      "opratte",
+      "oparater",
+      "operater",
+      "opeale",
+      "operter",
+      "aponent",
+      "poerator",
+      "opetret",
+      "abarater",
+      "opertor",
+      "opater",
+      "opretor",
+      "onbperater",
+      "oprator",
+      "opratr",
+      "oppater",
+      "operrater",
+      "hoperate",
+      "operatar",
+      "oberatur"
+    ],
+    "ophthalmologist": [
+      "opthamologist",
+      "opthalmologist"
+    ],
+    "orange": [
+      "ornge",
+      "orang"
+    ],
+    "owner": [
+      "oner",
+      "onwer"
+    ],
+    "oxygen": [
+      "oxigen",
+      "oxi",
+      "ovygex"
+    ],
+    "peach": [
+      "pech"
+    ],
+    "peaches": [
+      "peches"
+    ],
+    "pear": [
+      "pair",
+      "pare"
+    ],
+    "peas": [
+      "pes"
+    ],
+    "pepper": [
+      "peper"
+    ],
+    "philippines": [
+      "phillipines"
+    ],
+    "physician": [
+      "phicician",
+      "physison",
+      "phician",
+      "phiscyn",
+      "phisont",
+      "phycian",
+      "phsician",
+      "pysition",
+      "phisitian",
+      "phycician",
+      "physision",
+      "physicion",
+      "physion",
+      "phzestion",
+      "phpisian",
+      "phyciaion",
+      "phinision",
+      "physican",
+      "pachisions",
+      "phsyision"
+    ],
+    "pineapple": [
+      "pinnaple",
+      "pinapple"
+    ],
+    "plum": [
+      "plom",
+      "plam"
+    ],
+    "pomegranate": [
+      "pomegranite"
+    ],
+    "pony": [
+      "poney",
+      "pone"
+    ],
+    "potato": [
+      "potatoe",
+      "poatato"
+    ],
+    "potatoes": [
+      "potattoes",
+      "pottage",
+      "paotoes",
+      "potous",
+      "brtatons",
+      "potatos",
+      "poatayous",
+      "prodoro",
+      "potateos",
+      "portatos",
+      "pontots",
+      "pattos",
+      "ptoeta",
+      "potatous",
+      "pastos",
+      "potaltos",
+      "poptioes",
+      "poteots",
+      "pattoes",
+      "ptoss"
+    ],
+    "processing": [
+      "proccessing",
+      "prcessing",
+      "procesing"
+    ],
+    "progress": [
+      "progess",
+      "proggress"
+    ],
+    "pumpkin": [
+      "pumkin*2",
+      "pumkin"
+    ],
+    "purple": [
+      "purle",
+      "purpal",
+      "purpel",
+      "pulper",
+      "red",
+      "puple",
+      "pupple",
+      "puir",
+      "pepler",
+      "pepa",
+      "parple",
+      "purpul",
+      "rher",
+      "papal",
+      "pupile",
+      "pirple",
+      "popoll",
+      "perple",
+      "paule",
+      "poupel"
+    ],
+    "radish": [
+      "raddish"
+    ],
+    "rake": [
+      "rack"
+    ],
+    "reader": [
+      "reder"
+    ],
+    "reason": [
+      "reson"
+    ],
+    "resource": [
+      "rescae",
+      "resorce",
+      "resouse",
+      "resoure",
+      "recouse",
+      "resause",
+      "resace",
+      "resouce",
+      "resarce",
+      "recuorse",
+      "resaise",
+      "recorce",
+      "recose",
+      "resors",
+      "recorse",
+      "recoce",
+      "rersorse",
+      "resoce",
+      "recource",
+      "resorses"
+    ],
+    "restaurant": [
+      "resterent",
+      "restrunt",
+      "restrurant",
+      "restranant",
+      "reasturant",
+      "resturrant",
+      "restruant",
+      "restrarent",
+      "restawrent",
+      "restrarant",
+      "restarount",
+      "ruasturant",
+      "reserant",
+      "reustrant",
+      "resteant",
+      "resturent",
+      "restrount",
+      "resterunt",
+      "restuaurunt",
+      "resteruunt"
+    ],
+    "reunion": [
+      "renunion"
+    ],
+    "rhubarb": [
+      "ruhbarb"
+    ],
+    "ring": [
+      "rings"
+    ],
+    "sail": [
+      "sall",
+      "sale"
+    ],
+    "salesman": [
+      "sailsman"
+    ],
+    "salt": [
+      "slat",
+      "solt"
+    ],
+    "scheme": [
+      "sceam",
+      "scheem",
+      "sceme"
+    ],
+    "scientist": [
+      "scienc",
+      "scientis"
+    ],
+    "self": [
+      "selfe",
+      "slef",
+      "silf"
+    ],
+    "shell": [
+      "shel",
+      "shall"
+    ],
+    "silver": [
+      "siver",
+      "sliver"
+    ],
+    "skip": [
+      "scip",
+      "skep"
+    ],
+    "slice": [
+      "slise"
+    ],
+    "snow": [
+      "sno",
+      "snowe",
+      "sow"
+    ],
+    "spin": [
+      "spen"
+    ],
+    "squeak": [
+      "squek",
+      "squick"
+    ],
+    "squirrel": [
+      "squrrel"
+    ],
+    "star": [
+      "stare",
+      "stau",
+      "str"
+    ],
+    "story": [
+      "stare",
+      "stopry",
+      "shio*2",
+      "sotyr",
+      "stors",
+      "stroy",
+      "sotry",
+      "sory*2",
+      "storey",
+      "stort",
+      "sorty",
+      "storh",
+      "stoyr",
+      "sorry",
+      "stary",
+      "store",
+      "hio"
+    ],
+    "strawberries": [
+      "strawberrys"
+    ],
+    "strawberry": [
+      "strawbery"
+    ],
+    "tact": [
+      "tacked"
+    ],
+    "tape": [
+      "tipped"
+    ],
+    "tomato": [
+      "tomto",
+      "tmato"
+    ],
+    "turnip": [
+      "turnup"
+    ],
+    "uranium": [
+      "uranisium"
+    ],
+    "verse": [
+      "verce"
+    ],
+    "violet": [
+      "voilet",
+      "vilet"
+    ],
+    "wheat": [
+      "weat"
+    ],
+    "white": [
+      "withe",
+      "wite"
+    ],
+    "wish": [
+      "wich",
+      "wis",
+      "whish"
+    ],
+    "yellow": [
+      "yello"
+    ]
+  },
+  "canonicals": [],
+  "meta": {
+    "n_targets": 205,
+    "note": "Upstream GitHub Typo Corpus S3 dump returned 404 at build time; Norvig/Wikipedia used as empirical fallback overlapping scope vocab."
+  }
+}
