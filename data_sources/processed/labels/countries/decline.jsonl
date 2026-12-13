@@ -1,0 +1,36 @@
+{"raw_value": "(empty-string)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#N/A N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#NA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "(blank)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "(empty)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "--", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-1.#IND", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-1.#QNAN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-NaN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-n/a", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-nan", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "...", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "1.#IND", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "1.#QNAN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "<NA>", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "?", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "??", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "???", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "N.A.", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NULL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NaN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "None", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "TBA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "TBD", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "missing", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "n/a", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "nan", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "nil", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "no data", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "not applicable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "null", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "undefined", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "xxx", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}

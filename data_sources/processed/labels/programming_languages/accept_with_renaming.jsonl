@@ -1,0 +1,310 @@
+{"raw_value": "bsl", "expected_state": "acceptance", "expected_value": "1C Enterprise", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "os", "expected_state": "acceptance", "expected_value": "1C Enterprise", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "1C #nterpris3", "expected_state": "acceptance", "expected_value": "1C Enterprise", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "7C Enterprise", "expected_state": "acceptance", "expected_value": "1C Enterprise", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "1C E nterprise", "expected_state": "acceptance", "expected_value": "1C Enterprise", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "4dm", "expected_state": "acceptance", "expected_value": "4D", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asddls", "expected_state": "acceptance", "expected_value": "ABAP CDS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ANAo CDS", "expected_state": "acceptance", "expected_value": "ABAP CDS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AEAP CDS", "expected_state": "acceptance", "expected_value": "ABAP CDS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A BAP CDS", "expected_state": "acceptance", "expected_value": "ABAP CDS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ags", "expected_state": "acceptance", "expected_value": "AGS Script", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asc", "expected_state": "acceptance", "expected_value": "AGS Script", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ash", "expected_state": "acceptance", "expected_value": "AGS Script", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AGS ZcripR", "expected_state": "acceptance", "expected_value": "AGS Script", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AGS 8ckipt", "expected_state": "acceptance", "expected_value": "AGS Script", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AGS Scr ipt", "expected_state": "acceptance", "expected_value": "AGS Script", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "alg", "expected_state": "acceptance", "expected_value": "ALGOL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "mod", "expected_state": "acceptance", "expected_value": "AMPL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "g4", "expected_state": "acceptance", "expected_value": "ANTLR", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AmTIR", "expected_state": "acceptance", "expected_value": "ANTLR", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ANT LR", "expected_state": "acceptance", "expected_value": "ANTLR", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dyalog", "expected_state": "acceptance", "expected_value": "APL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "aplx", "expected_state": "acceptance", "expected_value": "APL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "armasm", "expected_state": "acceptance", "expected_value": "ARM Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "s", "expected_state": "acceptance", "expected_value": "ARM Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ARM AsCejbly", "expected_state": "acceptance", "expected_value": "ARM Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ARM Asse mbly", "expected_state": "acceptance", "expected_value": "ARM Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dsl", "expected_state": "acceptance", "expected_value": "ASL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "aspx", "expected_state": "acceptance", "expected_value": "ASP.NET", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "aspx-vb", "expected_state": "acceptance", "expected_value": "ASP.NET", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asax", "expected_state": "acceptance", "expected_value": "ASP.NET", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ascx", "expected_state": "acceptance", "expected_value": "ASP.NET", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ashx", "expected_state": "acceptance", "expected_value": "ASP.NET", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asmx", "expected_state": "acceptance", "expected_value": "ASP.NET", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ats2", "expected_state": "acceptance", "expected_value": "ATS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dats", "expected_state": "acceptance", "expected_value": "ATS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "hats", "expected_state": "acceptance", "expected_value": "ATS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sats", "expected_state": "acceptance", "expected_value": "ATS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "actionscript 3", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "actionscript3", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "as3", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "as", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AxtionScGipt", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Acti0nSckipt", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ac tionScript", "expected_state": "acceptance", "expected_value": "ActionScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ada95", "expected_state": "acceptance", "expected_value": "Ada", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ada2005", "expected_state": "acceptance", "expected_value": "Ada", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "adb", "expected_state": "acceptance", "expected_value": "Ada", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ads", "expected_state": "acceptance", "expected_value": "Ada", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ak", "expected_state": "acceptance", "expected_value": "Aiken", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "als", "expected_state": "acceptance", "expected_value": "Alloy", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A;poy", "expected_state": "acceptance", "expected_value": "Alloy", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A1l0y", "expected_state": "acceptance", "expected_value": "Alloy", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Al loy", "expected_state": "acceptance", "expected_value": "Alloy", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "abuild", "expected_state": "acceptance", "expected_value": "Alpine Abuild", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "apkbuild", "expected_state": "acceptance", "expected_value": "Alpine Abuild", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "xngelScripY", "expected_state": "acceptance", "expected_value": "AngelScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Angel8ckipt", "expected_state": "acceptance", "expected_value": "AngelScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AngelScr ipt", "expected_state": "acceptance", "expected_value": "AngelScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "lp", "expected_state": "acceptance", "expected_value": "Answer Set Programming", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clingo", "expected_state": "acceptance", "expected_value": "Answer Set Programming", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Answer Set Lronramming", "expected_state": "acceptance", "expected_value": "Answer Set Programming", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Answer Set Pr09ramming", "expected_state": "acceptance", "expected_value": "Answer Set Programming", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Answer Set P rogramming", "expected_state": "acceptance", "expected_value": "Answer Set Programming", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cls", "expected_state": "acceptance", "expected_value": "Apex", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "trigger", "expected_state": "acceptance", "expected_value": "Apex", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "agc", "expected_state": "acceptance", "expected_value": "Apollo Guidance Computer", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "apples", "expected_state": "acceptance", "expected_value": "AppleScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "osascript", "expected_state": "acceptance", "expected_value": "AppleScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "scpt", "expected_state": "acceptance", "expected_value": "AppleScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ets", "expected_state": "acceptance", "expected_value": "ArkTS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "WrkgS", "expected_state": "acceptance", "expected_value": "ArkTS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ArrT8", "expected_state": "acceptance", "expected_value": "ArkTS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A rkTS", "expected_state": "acceptance", "expected_value": "ArkTS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "aj", "expected_state": "acceptance", "expected_value": "AspectJ", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "SspecgJ", "expected_state": "acceptance", "expected_value": "AspectJ", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A8pectJ", "expected_state": "acceptance", "expected_value": "AspectJ", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A spectJ", "expected_state": "acceptance", "expected_value": "AspectJ", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asm", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "nasm", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "a51", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "i", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "inc", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "nas", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "assambly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "assembley", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "assembaly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "esembly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asemnly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asembly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asemble", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "assemble", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "assemly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "assemberly", "expected_state": "acceptance", "expected_value": "Assembly", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asy", "expected_state": "acceptance", "expected_value": "Asymptote", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asentote", "expected_state": "acceptance", "expected_value": "Asymptote", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "aug", "expected_state": "acceptance", "expected_value": "Augeas", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Aug4aZ", "expected_state": "acceptance", "expected_value": "Augeas", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Au9ea8", "expected_state": "acceptance", "expected_value": "Augeas", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Auge as", "expected_state": "acceptance", "expected_value": "Augeas", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ahk", "expected_state": "acceptance", "expected_value": "AutoHotkey", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ah1", "expected_state": "acceptance", "expected_value": "AutoHotkey", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ah2", "expected_state": "acceptance", "expected_value": "AutoHotkey", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ahkl", "expected_state": "acceptance", "expected_value": "AutoHotkey", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "au3", "expected_state": "acceptance", "expected_value": "AutoIt", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AutoIt3", "expected_state": "acceptance", "expected_value": "AutoIt", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AutoItScript", "expected_state": "acceptance", "expected_value": "AutoIt", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "avisynth+", "expected_state": "acceptance", "expected_value": "AviSynth", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "avisynthplus", "expected_state": "acceptance", "expected_value": "AviSynth", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "avs", "expected_state": "acceptance", "expected_value": "AviSynth", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "avsplus", "expected_state": "acceptance", "expected_value": "AviSynth", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "avsi", "expected_state": "acceptance", "expected_value": "AviSynth", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "auk", "expected_state": "acceptance", "expected_value": "Awk", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "gawk", "expected_state": "acceptance", "expected_value": "Awk", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "mawk", "expected_state": "acceptance", "expected_value": "Awk", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "nawk", "expected_state": "acceptance", "expected_value": "Awk", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "mch", "expected_state": "acceptance", "expected_value": "B (Formal Method)", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "basic for android", "expected_state": "acceptance", "expected_value": "B4X", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bas", "expected_state": "acceptance", "expected_value": "B4X", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "basects", "expected_state": "acceptance", "expected_value": "BASIC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bisic", "expected_state": "acceptance", "expected_value": "BASIC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bbcbasic", "expected_state": "acceptance", "expected_value": "BBC BASIC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BBC BQSLC", "expected_state": "acceptance", "expected_value": "BBC BASIC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BBG BASIC", "expected_state": "acceptance", "expected_value": "BBC BASIC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BBC BA SIC", "expected_state": "acceptance", "expected_value": "BBC BASIC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bal", "expected_state": "acceptance", "expected_value": "Ballerina", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BalIerinZ", "expected_state": "acceptance", "expected_value": "Ballerina", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eallekina", "expected_state": "acceptance", "expected_value": "Ballerina", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Baller ina", "expected_state": "acceptance", "expected_value": "Ballerina", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bat", "expected_state": "acceptance", "expected_value": "Batchfile", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "batch", "expected_state": "acceptance", "expected_value": "Batchfile", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dosbatch", "expected_state": "acceptance", "expected_value": "Batchfile", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "winbatch", "expected_state": "acceptance", "expected_value": "Batchfile", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cmd", "expected_state": "acceptance", "expected_value": "Batchfile", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bf", "expected_state": "acceptance", "expected_value": "Beef", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "beaf", "expected_state": "acceptance", "expected_value": "Beef", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BWec", "expected_state": "acceptance", "expected_value": "Beef", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eeef", "expected_state": "acceptance", "expected_value": "Beef", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Be ef", "expected_state": "acceptance", "expected_value": "Beef", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "vefungs", "expected_state": "acceptance", "expected_value": "Befunge", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Befon9e", "expected_state": "acceptance", "expected_value": "Befunge", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B efunge", "expected_state": "acceptance", "expected_value": "Befunge", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bend2", "expected_state": "acceptance", "expected_value": "Bend", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "band", "expected_state": "acceptance", "expected_value": "Bend", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "be", "expected_state": "acceptance", "expected_value": "Berry", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BS#ry", "expected_state": "acceptance", "expected_value": "Berry", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bekky", "expected_state": "acceptance", "expected_value": "Berry", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Be rry", "expected_state": "acceptance", "expected_value": "Berry", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bst", "expected_state": "acceptance", "expected_value": "BibTeX Style", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BibTeX StyI3", "expected_state": "acceptance", "expected_value": "BibTeX Style", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ei6TeX Style", "expected_state": "acceptance", "expected_value": "BibTeX Style", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BibTeX Sty le", "expected_state": "acceptance", "expected_value": "BibTeX Style", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bicepparam", "expected_state": "acceptance", "expected_value": "Bicep", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bb", "expected_state": "acceptance", "expected_value": "BitBake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bbappend", "expected_state": "acceptance", "expected_value": "BitBake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bbclass", "expected_state": "acceptance", "expected_value": "BitBake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Biffake", "expected_state": "acceptance", "expected_value": "BitBake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BitEare", "expected_state": "acceptance", "expected_value": "BitBake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B itBake", "expected_state": "acceptance", "expected_value": "BitBake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "b3d", "expected_state": "acceptance", "expected_value": "BlitzBasic", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "blitz3d", "expected_state": "acceptance", "expected_value": "BlitzBasic", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "blitzplus", "expected_state": "acceptance", "expected_value": "BlitzBasic", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bplus", "expected_state": "acceptance", "expected_value": "BlitzBasic", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "decls", "expected_state": "acceptance", "expected_value": "BlitzBasic", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bmax", "expected_state": "acceptance", "expected_value": "BlitzMax", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bmx", "expected_state": "acceptance", "expected_value": "BlitzMax", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bluespec bsv", "expected_state": "acceptance", "expected_value": "Bluespec", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bsv", "expected_state": "acceptance", "expected_value": "Bluespec", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bh", "expected_state": "acceptance", "expected_value": "Bluespec BH", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bluespec classic", "expected_state": "acceptance", "expected_value": "Bluespec BH", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bs", "expected_state": "acceptance", "expected_value": "Bluespec BH", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BlIespFc BH", "expected_state": "acceptance", "expected_value": "Bluespec BH", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eloespec BH", "expected_state": "acceptance", "expected_value": "Bluespec BH", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Blues pec BH", "expected_state": "acceptance", "expected_value": "Bluespec BH", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bpl", "expected_state": "acceptance", "expected_value": "Boogie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "noogKe", "expected_state": "acceptance", "expected_value": "Boogie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eougie", "expected_state": "acceptance", "expected_value": "Boogie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bo ogie", "expected_state": "acceptance", "expected_value": "Boogie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BrainfKVk", "expected_state": "acceptance", "expected_value": "Brainfuck", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bkainfock", "expected_state": "acceptance", "expected_value": "Brainfuck", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B rainfuck", "expected_state": "acceptance", "expected_value": "Brainfuck", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BrigjtSrScript", "expected_state": "acceptance", "expected_value": "BrighterScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BkightekScript", "expected_state": "acceptance", "expected_value": "BrighterScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bright erScript", "expected_state": "acceptance", "expected_value": "BrighterScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "brs", "expected_state": "acceptance", "expected_value": "Brightscript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BrigYtscripY", "expected_state": "acceptance", "expected_value": "Brightscript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ekightscript", "expected_state": "acceptance", "expected_value": "Brightscript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B rightscript", "expected_state": "acceptance", "expected_value": "Brightscript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cats", "expected_state": "acceptance", "expected_value": "C", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "h", "expected_state": "acceptance", "expected_value": "C", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "h.in", "expected_state": "acceptance", "expected_value": "C", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "idc", "expected_state": "acceptance", "expected_value": "C", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "tcc", "expected_state": "acceptance", "expected_value": "C", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "csharp", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cake", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cakescript", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cs", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cs.pp", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "csx", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "linq", "expected_state": "acceptance", "expected_value": "C#", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cpp", "expected_state": "acceptance", "expected_value": "C++", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cc", "expected_state": "acceptance", "expected_value": "C++", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cp", "expected_state": "acceptance", "expected_value": "C++", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cppm", "expected_state": "acceptance", "expected_value": "C++", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "c2hs", "expected_state": "acceptance", "expected_value": "C2hs Haskell", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chs", "expected_state": "acceptance", "expected_value": "C2hs Haskell", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cds", "expected_state": "acceptance", "expected_value": "CAP CDS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clp", "expected_state": "acceptance", "expected_value": "CLIPS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "control language", "expected_state": "acceptance", "expected_value": "CLLE", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ile cl", "expected_state": "acceptance", "expected_value": "CLLE", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cmake.in", "expected_state": "acceptance", "expected_value": "CMake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CJakD", "expected_state": "acceptance", "expected_value": "CMake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "GMare", "expected_state": "acceptance", "expected_value": "CMake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CMa ke", "expected_state": "acceptance", "expected_value": "CMake", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cob", "expected_state": "acceptance", "expected_value": "COBOL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cbl", "expected_state": "acceptance", "expected_value": "COBOL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ccp", "expected_state": "acceptance", "expected_value": "COBOL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cpy", "expected_state": "acceptance", "expected_value": "COBOL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cdc", "expected_state": "acceptance", "expected_value": "Cadence", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CXdsnce", "expected_state": "acceptance", "expected_value": "Cadence", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gadence", "expected_state": "acceptance", "expected_value": "Cadence", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cade nce", "expected_state": "acceptance", "expected_value": "Cadence", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "mligo", "expected_state": "acceptance", "expected_value": "CameLIGO", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cj", "expected_state": "acceptance", "expected_value": "Cangjie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "xangj8e", "expected_state": "acceptance", "expected_value": "Cangjie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gan9jie", "expected_state": "acceptance", "expected_value": "Cangjie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ca ngjie", "expected_state": "acceptance", "expected_value": "Cangjie", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "capnp", "expected_state": "acceptance", "expected_value": "Cap'n Proto", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cap ' n P#*to", "expected_state": "acceptance", "expected_value": "Cap'n Proto", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gap ' n Proto", "expected_state": "acceptance", "expected_value": "Cap'n Proto", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cap ' n Pro to", "expected_state": "acceptance", "expected_value": "Cap'n Proto", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Carto", "expected_state": "acceptance", "expected_value": "CartoCSS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "mss", "expected_state": "acceptance", "expected_value": "CartoCSS", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chpl", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chaple", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chapal", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chapple", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Chapw<", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ghape1", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ch apel", "expected_state": "acceptance", "expected_value": "Chapel", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ch", "expected_state": "acceptance", "expected_value": "Charity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "charaty", "expected_state": "acceptance", "expected_value": "Charity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Chxrihy", "expected_state": "acceptance", "expected_value": "Charity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ghakity", "expected_state": "acceptance", "expected_value": "Charity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C harity", "expected_state": "acceptance", "expected_value": "Charity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ck", "expected_state": "acceptance", "expected_value": "ChucK", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ChuS.", "expected_state": "acceptance", "expected_value": "ChucK", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "GhocK", "expected_state": "acceptance", "expected_value": "ChucK", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C hucK", "expected_state": "acceptance", "expected_value": "ChucK", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clw", "expected_state": "acceptance", "expected_value": "Clarion", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clar", "expected_state": "acceptance", "expected_value": "Clarity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "xlaritH", "expected_state": "acceptance", "expected_value": "Clarity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Glakity", "expected_state": "acceptance", "expected_value": "Clarity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C larity", "expected_state": "acceptance", "expected_value": "Clarity", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asp", "expected_state": "acceptance", "expected_value": "Classic ASP", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "icl", "expected_state": "acceptance", "expected_value": "Clean", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dcl", "expected_state": "acceptance", "expected_value": "Clean", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "glean", "expected_state": "acceptance", "expected_value": "Clean", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clen", "expected_state": "acceptance", "expected_value": "Clean", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clearn", "expected_state": "acceptance", "expected_value": "Clean", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "clj", "expected_state": "acceptance", "expected_value": "Clojure", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "boot", "expected_state": "acceptance", "expected_value": "Clojure", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cl2", "expected_state": "acceptance", "expected_value": "Clojure", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cljc", "expected_state": "acceptance", "expected_value": "Clojure", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ql", "expected_state": "acceptance", "expected_value": "CodeQL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "qll", "expected_state": "acceptance", "expected_value": "CodeQL", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "coffee", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "coffee-script", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "_coffee", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cjsx", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "coffee.erb", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CoefeeScrKpt", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Coffee8ckipt", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Co ffeeScript", "expected_state": "acceptance", "expected_value": "CoffeeScript", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cfm", "expected_state": "acceptance", "expected_value": "ColdFusion", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cfml", "expected_state": "acceptance", "expected_value": "ColdFusion", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "coldfusion html", "expected_state": "acceptance", "expected_value": "ColdFusion", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cfc", "expected_state": "acceptance", "expected_value": "ColdFusion CFC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "doldFucion CFC", "expected_state": "acceptance", "expected_value": "ColdFusion CFC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ColdFosiun CFC", "expected_state": "acceptance", "expected_value": "ColdFusion CFC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cold Fusion CFC", "expected_state": "acceptance", "expected_value": "ColdFusion CFC", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "lisp", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "asd", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cl", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "l", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "lsp", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sbcl", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ccl", "expected_state": "acceptance", "expected_value": "Common Lisp", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Qgva", "expected_state": "acceptance", "expected_value": "Agda", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A9da", "expected_state": "acceptance", "expected_value": "Agda", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ag da", "expected_state": "acceptance", "expected_value": "Agda", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Wlso", "expected_state": "acceptance", "expected_value": "Aleo", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A1e0", "expected_state": "acceptance", "expected_value": "Aleo", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A leo", "expected_state": "acceptance", "expected_value": "Aleo", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "hQML", "expected_state": "acceptance", "expected_value": "BAML", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "EAML", "expected_state": "acceptance", "expected_value": "BAML", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B AML", "expected_state": "acceptance", "expected_value": "BAML", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B9s)n", "expected_state": "acceptance", "expected_value": "Bison", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bi80n", "expected_state": "acceptance", "expected_value": "Bison", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bi son", "expected_state": "acceptance", "expected_value": "Bison", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Xafbon", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gakbon", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Carb on", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ceder", "expected_state": "acceptance", "expected_value": "Cedar", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "feyloB", "expected_state": "acceptance", "expected_value": "Ceylon", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gey1on", "expected_state": "acceptance", "expected_value": "Ceylon", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C eylon", "expected_state": "acceptance", "expected_value": "Ceylon", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CiGeu", "expected_state": "acceptance", "expected_value": "Cirru", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cikku", "expected_state": "acceptance", "expected_value": "Cirru", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cir ru", "expected_state": "acceptance", "expected_value": "Cirru", "label": "accept_with_renaming", "source": "github-linguist", "rule": "surface_variant_or_alias_of_scope_item"}

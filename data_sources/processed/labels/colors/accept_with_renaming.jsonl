@@ -1,0 +1,251 @@
+{"raw_value": "AllXeblue", "expected_state": "acceptance", "expected_value": "Aliceblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Aliceb1oe", "expected_state": "acceptance", "expected_value": "Aliceblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Aliceb lue", "expected_state": "acceptance", "expected_value": "Aliceblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Xquq", "expected_state": "acceptance", "expected_value": "Aqua", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A9oa", "expected_state": "acceptance", "expected_value": "Aqua", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A qua", "expected_state": "acceptance", "expected_value": "Aqua", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "blak", "expected_state": "acceptance", "expected_value": "Black", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bleu", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "blow", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "blew", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "lao", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bleue", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bluw", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dleu", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bwe", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bule", "expected_state": "acceptance", "expected_value": "Blue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "blue violet", "expected_state": "acceptance", "expected_value": "Blueviolet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "bron", "expected_state": "acceptance", "expected_value": "Brown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "broun", "expected_state": "acceptance", "expected_value": "Brown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BurlyAooc", "expected_state": "acceptance", "expected_value": "Burlywood", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Borlywuod", "expected_state": "acceptance", "expected_value": "Burlywood", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Burlywo od", "expected_state": "acceptance", "expected_value": "Burlywood", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ChartE2use", "expected_state": "acceptance", "expected_value": "Chartreuse", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ghaktreuse", "expected_state": "acceptance", "expected_value": "Chartreuse", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Char treuse", "expected_state": "acceptance", "expected_value": "Chartreuse", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chocalate", "expected_state": "acceptance", "expected_value": "Chocolate", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "choclate", "expected_state": "acceptance", "expected_value": "Chocolate", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "chocolat", "expected_state": "acceptance", "expected_value": "Chocolate", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "corral", "expected_state": "acceptance", "expected_value": "Coral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C(raP", "expected_state": "acceptance", "expected_value": "Coral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gora1", "expected_state": "acceptance", "expected_value": "Coral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Co ral", "expected_state": "acceptance", "expected_value": "Coral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "cxan", "expected_state": "acceptance", "expected_value": "Cyan", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "syXn", "expected_state": "acceptance", "expected_value": "Cyan", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gyan", "expected_state": "acceptance", "expected_value": "Cyan", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C yan", "expected_state": "acceptance", "expected_value": "Cyan", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark blue", "expected_state": "acceptance", "expected_value": "Darkblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark cyan", "expected_state": "acceptance", "expected_value": "Darkcyan", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dwrkgolden4od", "expected_state": "acceptance", "expected_value": "Darkgoldenrod", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "0akkgoldenrod", "expected_state": "acceptance", "expected_value": "Darkgoldenrod", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darkgolden rod", "expected_state": "acceptance", "expected_value": "Darkgoldenrod", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark gray", "expected_state": "acceptance", "expected_value": "Darkgray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark green", "expected_state": "acceptance", "expected_value": "Darkgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark grey", "expected_state": "acceptance", "expected_value": "Darkgrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark khaki", "expected_state": "acceptance", "expected_value": "Darkkhaki", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark magenta", "expected_state": "acceptance", "expected_value": "Darkmagenta", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "SarkmageBta", "expected_state": "acceptance", "expected_value": "Darkmagenta", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darrma9enta", "expected_state": "acceptance", "expected_value": "Darkmagenta", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Da rkmagenta", "expected_state": "acceptance", "expected_value": "Darkmagenta", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark olive green", "expected_state": "acceptance", "expected_value": "Darkolivegreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark orange", "expected_state": "acceptance", "expected_value": "Darkorange", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark orchid", "expected_state": "acceptance", "expected_value": "Darkorchid", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark red", "expected_state": "acceptance", "expected_value": "Darkred", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark salmon", "expected_state": "acceptance", "expected_value": "Darksalmon", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Xarksa;mon", "expected_state": "acceptance", "expected_value": "Darksalmon", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dakksalm0n", "expected_state": "acceptance", "expected_value": "Darksalmon", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "D arksalmon", "expected_state": "acceptance", "expected_value": "Darksalmon", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark sea green", "expected_state": "acceptance", "expected_value": "Darkseagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "DarkxeagrSen", "expected_state": "acceptance", "expected_value": "Darkseagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dakkseagkeen", "expected_state": "acceptance", "expected_value": "Darkseagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darkse agreen", "expected_state": "acceptance", "expected_value": "Darkseagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark slate blue", "expected_state": "acceptance", "expected_value": "Darkslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "DarkZlatsblue", "expected_state": "acceptance", "expected_value": "Darkslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dakkslate6lue", "expected_state": "acceptance", "expected_value": "Darkslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darkslate blue", "expected_state": "acceptance", "expected_value": "Darkslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark slate gray", "expected_state": "acceptance", "expected_value": "Darkslategray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark slate grey", "expected_state": "acceptance", "expected_value": "Darkslategrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "DarkqlAtegrey", "expected_state": "acceptance", "expected_value": "Darkslategrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darrslategkey", "expected_state": "acceptance", "expected_value": "Darkslategrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darksl ategrey", "expected_state": "acceptance", "expected_value": "Darkslategrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark turquoise", "expected_state": "acceptance", "expected_value": "Darkturquoise", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dark violet", "expected_state": "acceptance", "expected_value": "Darkviolet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "DarkviLley", "expected_state": "acceptance", "expected_value": "Darkviolet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Oarrviolet", "expected_state": "acceptance", "expected_value": "Darkviolet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Da rkviolet", "expected_state": "acceptance", "expected_value": "Darkviolet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ffeppink", "expected_state": "acceptance", "expected_value": "Deeppink", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "0eeppinr", "expected_state": "acceptance", "expected_value": "Deeppink", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Deeppi nk", "expected_state": "acceptance", "expected_value": "Deeppink", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "deep sky blue", "expected_state": "acceptance", "expected_value": "Deepskyblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dim gray", "expected_state": "acceptance", "expected_value": "Dimgray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "dim grey", "expected_state": "acceptance", "expected_value": "Dimgrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Di,g$ey", "expected_state": "acceptance", "expected_value": "Dimgrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dim9key", "expected_state": "acceptance", "expected_value": "Dimgrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dimgr ey", "expected_state": "acceptance", "expected_value": "Dimgrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "floral white", "expected_state": "acceptance", "expected_value": "Floralwhite", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "forest green", "expected_state": "acceptance", "expected_value": "Forestgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ghost white", "expected_state": "acceptance", "expected_value": "Ghostwhite", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "grae", "expected_state": "acceptance", "expected_value": "Gray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "gren", "expected_state": "acceptance", "expected_value": "Green", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "green yellow", "expected_state": "acceptance", "expected_value": "Greenyellow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gre@nyelloe", "expected_state": "acceptance", "expected_value": "Greenyellow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Greenye11ow", "expected_state": "acceptance", "expected_value": "Greenyellow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "G reenyellow", "expected_state": "acceptance", "expected_value": "Greenyellow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gr3u", "expected_state": "acceptance", "expected_value": "Grey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ckey", "expected_state": "acceptance", "expected_value": "Grey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gr ey", "expected_state": "acceptance", "expected_value": "Grey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "moneydeD", "expected_state": "acceptance", "expected_value": "Honeydew", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "H0neydew", "expected_state": "acceptance", "expected_value": "Honeydew", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ho neydew", "expected_state": "acceptance", "expected_value": "Honeydew", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Hotp8nu", "expected_state": "acceptance", "expected_value": "Hotpink", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "H0tpinr", "expected_state": "acceptance", "expected_value": "Hotpink", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Hotpi nk", "expected_state": "acceptance", "expected_value": "Hotpink", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "indian red", "expected_state": "acceptance", "expected_value": "Indianred", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ivery", "expected_state": "acceptance", "expected_value": "Ivory", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "kahki", "expected_state": "acceptance", "expected_value": "Khaki", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lavwmderblush", "expected_state": "acceptance", "expected_value": "Lavenderblush", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lavenderblo8h", "expected_state": "acceptance", "expected_value": "Lavenderblush", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lavend erblush", "expected_state": "acceptance", "expected_value": "Lavenderblush", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "lawn green", "expected_state": "acceptance", "expected_value": "Lawngreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light blue", "expected_state": "acceptance", "expected_value": "Lightblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light coral", "expected_state": "acceptance", "expected_value": "Lightcoral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "LigBtco#al", "expected_state": "acceptance", "expected_value": "Lightcoral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Li9htcokal", "expected_state": "acceptance", "expected_value": "Lightcoral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Li ghtcoral", "expected_state": "acceptance", "expected_value": "Lightcoral", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light cyan", "expected_state": "acceptance", "expected_value": "Lightcyan", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light gray", "expected_state": "acceptance", "expected_value": "Lightgray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light green", "expected_state": "acceptance", "expected_value": "Lightgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light grey", "expected_state": "acceptance", "expected_value": "Lightgrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light salmon", "expected_state": "acceptance", "expected_value": "Lightsalmon", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light sea green", "expected_state": "acceptance", "expected_value": "Lightseagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light sky blue", "expected_state": "acceptance", "expected_value": "Lightskyblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light slate gray", "expected_state": "acceptance", "expected_value": "Lightslategray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light slate grey", "expected_state": "acceptance", "expected_value": "Lightslategrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light steel blue", "expected_state": "acceptance", "expected_value": "Lightsteelblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "light yellow", "expected_state": "acceptance", "expected_value": "Lightyellow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "line", "expected_state": "acceptance", "expected_value": "Lime", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": ">ine", "expected_state": "acceptance", "expected_value": "Lime", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "L ime", "expected_state": "acceptance", "expected_value": "Lime", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "lime green", "expected_state": "acceptance", "expected_value": "Limegreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "linin", "expected_state": "acceptance", "expected_value": "Linen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "linnen", "expected_state": "acceptance", "expected_value": "Linen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Medi8maquamariHe", "expected_state": "acceptance", "expected_value": "Mediumaquamarine", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mediuma9oamarine", "expected_state": "acceptance", "expected_value": "Mediumaquamarine", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mediumaqu amarine", "expected_state": "acceptance", "expected_value": "Mediumaquamarine", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium blue", "expected_state": "acceptance", "expected_value": "Mediumblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium orchid", "expected_state": "acceptance", "expected_value": "Mediumorchid", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium sea green", "expected_state": "acceptance", "expected_value": "Mediumseagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium slate blue", "expected_state": "acceptance", "expected_value": "Mediumslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mediumslatebljd", "expected_state": "acceptance", "expected_value": "Mediumslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mediumslate6loe", "expected_state": "acceptance", "expected_value": "Mediumslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Medi umslateblue", "expected_state": "acceptance", "expected_value": "Mediumslateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium spring green", "expected_state": "acceptance", "expected_value": "Mediumspringgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium turquoise", "expected_state": "acceptance", "expected_value": "Mediumturquoise", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "medium violet red", "expected_state": "acceptance", "expected_value": "Mediumvioletred", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "midnight blue", "expected_state": "acceptance", "expected_value": "Midnightblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mienibhtblue", "expected_state": "acceptance", "expected_value": "Midnightblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Midni9htbloe", "expected_state": "acceptance", "expected_value": "Midnightblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Midnig htblue", "expected_state": "acceptance", "expected_value": "Midnightblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mintceean", "expected_state": "acceptance", "expected_value": "Mintcream", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mintckeam", "expected_state": "acceptance", "expected_value": "Mintcream", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mintcre am", "expected_state": "acceptance", "expected_value": "Mintcream", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mishyr8se", "expected_state": "acceptance", "expected_value": "Mistyrose", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mi8tyr0se", "expected_state": "acceptance", "expected_value": "Mistyrose", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Misty rose", "expected_state": "acceptance", "expected_value": "Mistyrose", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "navajo white", "expected_state": "acceptance", "expected_value": "Navajowhite", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "navey", "expected_state": "acceptance", "expected_value": "Navy", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "OOdKace", "expected_state": "acceptance", "expected_value": "Oldlace", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dld1ace", "expected_state": "acceptance", "expected_value": "Oldlace", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Old lace", "expected_state": "acceptance", "expected_value": "Oldlace", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ornge", "expected_state": "acceptance", "expected_value": "Orange", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "orang", "expected_state": "acceptance", "expected_value": "Orange", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "orange red", "expected_state": "acceptance", "expected_value": "Orangered", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Pal$Roldenrod", "expected_state": "acceptance", "expected_value": "Palegoldenrod", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Pa1egoldenrud", "expected_state": "acceptance", "expected_value": "Palegoldenrod", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Palegolde nrod", "expected_state": "acceptance", "expected_value": "Palegoldenrod", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pale green", "expected_state": "acceptance", "expected_value": "Palegreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "PaleNreeJ", "expected_state": "acceptance", "expected_value": "Palegreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Pa1egkeen", "expected_state": "acceptance", "expected_value": "Palegreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "P alegreen", "expected_state": "acceptance", "expected_value": "Palegreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pale turquoise", "expected_state": "acceptance", "expected_value": "Paleturquoise", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pale violet red", "expected_state": "acceptance", "expected_value": "Palevioletred", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Peach9ufV", "expected_state": "acceptance", "expected_value": "Peachpuff", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Peachpoff", "expected_state": "acceptance", "expected_value": "Peachpuff", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Pea chpuff", "expected_state": "acceptance", "expected_value": "Peachpuff", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "plom", "expected_state": "acceptance", "expected_value": "Plum", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "plam", "expected_state": "acceptance", "expected_value": "Plum", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "powder blue", "expected_state": "acceptance", "expected_value": "Powderblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "purle", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "purpal", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "purpel", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pulper", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "puple", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pupple", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "puir", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pepler", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pepa", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "parple", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "purpul", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "rher", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "papal", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pupile", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "pirple", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "popoll", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "perple", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "paule", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "poupel", "expected_state": "acceptance", "expected_value": "Purple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "RebeScapurpld", "expected_state": "acceptance", "expected_value": "Rebeccapurple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Re6eccapurp1e", "expected_state": "acceptance", "expected_value": "Rebeccapurple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Rebeccap urple", "expected_state": "acceptance", "expected_value": "Rebeccapurple", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "rosy brown", "expected_state": "acceptance", "expected_value": "Rosybrown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "royal blue", "expected_state": "acceptance", "expected_value": "Royalblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "saddle brown", "expected_state": "acceptance", "expected_value": "Saddlebrown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sandy brown", "expected_state": "acceptance", "expected_value": "Sandybrown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "SanEybr8wn", "expected_state": "acceptance", "expected_value": "Sandybrown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Sandybkuwn", "expected_state": "acceptance", "expected_value": "Sandybrown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "San dybrown", "expected_state": "acceptance", "expected_value": "Sandybrown", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sea green", "expected_state": "acceptance", "expected_value": "Seagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "EeaYreen", "expected_state": "acceptance", "expected_value": "Seagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "8ea9reen", "expected_state": "acceptance", "expected_value": "Seagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Se agreen", "expected_state": "acceptance", "expected_value": "Seagreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Seashrlk", "expected_state": "acceptance", "expected_value": "Seashell", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "8eashe1l", "expected_state": "acceptance", "expected_value": "Seashell", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Sea shell", "expected_state": "acceptance", "expected_value": "Seashell", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "siver", "expected_state": "acceptance", "expected_value": "Silver", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sliver", "expected_state": "acceptance", "expected_value": "Silver", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "SLlvWr", "expected_state": "acceptance", "expected_value": "Silver", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Si1vek", "expected_state": "acceptance", "expected_value": "Silver", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Si lver", "expected_state": "acceptance", "expected_value": "Silver", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sky blue", "expected_state": "acceptance", "expected_value": "Skyblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "slate blue", "expected_state": "acceptance", "expected_value": "Slateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Slatebohe", "expected_state": "acceptance", "expected_value": "Slateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "S1atebloe", "expected_state": "acceptance", "expected_value": "Slateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Sl ateblue", "expected_state": "acceptance", "expected_value": "Slateblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "slate gray", "expected_state": "acceptance", "expected_value": "Slategray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "elaterray", "expected_state": "acceptance", "expected_value": "Slategray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "8lategkay", "expected_state": "acceptance", "expected_value": "Slategray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Slateg ray", "expected_state": "acceptance", "expected_value": "Slategray", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "slate grey", "expected_state": "acceptance", "expected_value": "Slategrey", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sno", "expected_state": "acceptance", "expected_value": "Snow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "snowe", "expected_state": "acceptance", "expected_value": "Snow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "sow", "expected_state": "acceptance", "expected_value": "Snow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "spring green", "expected_state": "acceptance", "expected_value": "Springgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "steel blue", "expected_state": "acceptance", "expected_value": "Steelblue", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "tomto", "expected_state": "acceptance", "expected_value": "Tomato", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "tmato", "expected_state": "acceptance", "expected_value": "Tomato", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "T6rquIise", "expected_state": "acceptance", "expected_value": "Turquoise", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Torqooise", "expected_state": "acceptance", "expected_value": "Turquoise", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Tu rquoise", "expected_state": "acceptance", "expected_value": "Turquoise", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "voilet", "expected_state": "acceptance", "expected_value": "Violet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "vilet", "expected_state": "acceptance", "expected_value": "Violet", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "weat", "expected_state": "acceptance", "expected_value": "Wheat", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "withe", "expected_state": "acceptance", "expected_value": "White", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "wite", "expected_state": "acceptance", "expected_value": "White", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Whitrsmlke", "expected_state": "acceptance", "expected_value": "Whitesmoke", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "White8more", "expected_state": "acceptance", "expected_value": "Whitesmoke", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Whites moke", "expected_state": "acceptance", "expected_value": "Whitesmoke", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "yello", "expected_state": "acceptance", "expected_value": "Yellow", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "yellow green", "expected_state": "acceptance", "expected_value": "Yellowgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Yellowvre#n", "expected_state": "acceptance", "expected_value": "Yellowgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Yel1ow9reen", "expected_state": "acceptance", "expected_value": "Yellowgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Yellowgre en", "expected_state": "acceptance", "expected_value": "Yellowgreen", "label": "accept_with_renaming", "source": "css-colors", "rule": "surface_variant_or_alias_of_scope_item"}

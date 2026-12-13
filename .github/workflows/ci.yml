@@ -20,7 +20,7 @@ jobs:
       - name: Self-check
         run: python tools/selfcheck.py
       - name: Contract + unit tests
-        run: pytest tests/test_contracts.py -q
+        run: pytest tests/test_contracts.py tests/test_representative_data.py -q
 
   experiment-qa:
     name: Per-experiment QA (mock → qa_runs)

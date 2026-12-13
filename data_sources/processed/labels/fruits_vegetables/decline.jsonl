@@ -1,0 +1,187 @@
+{"raw_value": "Alaska Pollock, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Almond butter, creamy", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Almond milk, unsweetened, plain, refrigerated", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Almond milk, unsweetened, plain, shelf stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Amaranth, flour, pre-gelatinized, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Amaranth, puffed, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Anchovies, canned in olive oil, with salt, drained", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Apple juice, with added vitamin C, from concentrate, shelf stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Applesauce, unsweetened, with added vitamin C", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Arugula, baby, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, chuck, roast, boneless, choice, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, flank, steak, boneless, choice, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, ground, 80% lean meat / 20% fat, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, ground, 90% lean meat / 10% fat, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0\" fat, select, cooked, roasted", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8\" fat, choice, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, ribeye, steak, boneless, choice, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, round, top round, boneless, choice, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, short loin (NY strip steak), raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8\" fat, select, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8\" fat, choice, cooked, grilled", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, top sirloin steak, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Beef, tenderloin steak, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bison, ground, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bologna, beef", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bologna, classic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bread, 100% whole wheat, commercial", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bread, mulitgrain, commercial", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bread, white, commercial", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Brown rice, flour, coarse ground, pre-gelatinized, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Brown rice, puffed", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Brown rice, puffed, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Buckwheat, puffed, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Buckwheat, whole grain", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bulgur, dry, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Butter, stick, salted", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Butter, stick, unsalted", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Buttermilk, low fat", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Carrots, baby, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, American, restaurant", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, cheddar", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, cotija, solid", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, cottage, lowfat, 2% milkfat", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, dry white, queso seco", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, feta, whole milk, crumbled", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, monterey jack, solid", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, mozzarella, low moisture, part-skim", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, oaxaca, solid", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, parmesan, grated", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, parmesan, grated, refrigerated", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, pasteurized process cheese food or product, American, singles", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, pasteurized process, American, vitamin D fortified", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, provolone, sliced", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, queso fresco, solid", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, ricotta, whole milk", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cheese, swiss", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, breast, boneless, skinless, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, breast, meat and skin, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, broilers or fryers, drumstick, meat only, cooked, braised", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, drumstick, meat and skin, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, ground, with additives, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, thigh, boneless, skinless, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, thigh, meat and skin, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Chicken, wing, meat and skin, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cod, Pacific or Alaskan, frozen, wild caught", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cookies, oatmeal, soft, with raisins", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cottage cheese, full fat, large or small curd", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cranberry juice, not fortified, from concentrate, shelf stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cream cheese, full fat, block", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cream, heavy", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cream, sour, full fat", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Crustaceans, shrimp, farm raised, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Dressing, Ranch", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Egg, white, dried", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Egg, white, raw, frozen, pasteurized", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Egg, whole, dried", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Egg, whole, raw, frozen, pasteurized", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Egg, yolk, dried", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Egg, yolk, raw, frozen, pasteurized", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Eggs, Grade A, Large, egg white", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Eggs, Grade A, Large, egg whole", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Eggs, Grade A, Large, egg yolk", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Einkorn, grain, dry, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, catfish, farm raised, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, cod, Atlantic, wild caught, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, haddock, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, pollock, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, salmon, Atlantic, farm raised, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, salmon, sockeye, wild caught, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, tilapia, farm raised, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fish, tuna, light, canned in water, drained solids", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, 00", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, almond", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, amaranth", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, barley", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, bread, white, enriched, unbleached", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, buckwheat", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, cassava", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, chestnut", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, coconut", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, corn, yellow, fine meal, enriched", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, oat, whole grain", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, pastry, unenriched, unbleached", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, potato", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, quinoa", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, rice, brown", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, rice, glutinous", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, rice, white, unenriched", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, rye", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, semolina, coarse and semi-coarse", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, semolina, fine", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, sorghum", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, soy, defatted", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, soy, full-fat", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, spelt, whole grain", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, wheat, all-purpose, enriched, bleached", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, wheat, all-purpose, enriched, unbleached", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, wheat, all-purpose, unenriched, unbleached", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Flour, whole wheat, unenriched", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Fonio, grain, dry, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Frankfurter, beef, unheated", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Grape juice, purple, with added vitamin C, from concentrate, shelf stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Grape juice, white, with added vitamin C, from concentrate, shelf stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Grapefruit juice, red, not fortified, not from concentrate, refrigerated", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Grapefruit juice, white, canned or bottled, unsweetened", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Green onion, (scallion), bulb and greens, root removed, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Halibut, frozen, wild caught", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ham, sliced, restaurant", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Hummus, commercial", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Juice, pomegranate, from concentrate, shelf-stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Juice, prune, shelf-stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Juice, tart cherry, from concentrate, shelf-stable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Kamut, puffed, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Kernza flour, pre-gelatinized", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ketchup, restaurant", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Khorasan, grain, dry, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Khorasan, puffed, organic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lamb, ground, raw", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lobster, tail only, frozen, wild caught", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lunchmeat, chicken breast, sliced", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lunchmeat, ham, black forest, sliced", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lunchmeat, roast beef, sliced, prepackaged", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lunchmeat, turkey, oven roasted, sliced", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Mahi mahi, frozen, wild caught", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Mayonnaise, Regular", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "usda-fdc", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "(empty-string)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#N/A N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#NA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "(blank)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "(empty)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "--", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-1.#IND", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-1.#QNAN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-NaN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-n/a", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-nan", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "...", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "1.#IND", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "1.#QNAN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "<NA>", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "?", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "??", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "???", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "N.A.", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NULL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NaN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "None", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "TBA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "TBD", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "missing", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "n/a", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "nan", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "nil", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "no data", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "not applicable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "null", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "undefined", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "xxx", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}

@@ -1,0 +1,49 @@
+{
+  "domain": "*",
+  "sources": [
+    "decline-baselines"
+  ],
+  "na_tokens": [
+    "",
+    "#N/A",
+    "#N/A N/A",
+    "#NA",
+    "(blank)",
+    "(empty)",
+    "-",
+    "--",
+    "-1.#IND",
+    "-1.#QNAN",
+    "-NaN",
+    "-n/a",
+    "-nan",
+    "...",
+    "1.#IND",
+    "1.#QNAN",
+    "<NA>",
+    "?",
+    "??",
+    "???",
+    "N.A.",
+    "N/A",
+    "NA",
+    "NULL",
+    "NaN",
+    "None",
+    "TBA",
+    "TBD",
+    "missing",
+    "n/a",
+    "nan",
+    "nil",
+    "no data",
+    "not applicable",
+    "null",
+    "undefined",
+    "xxx"
+  ],
+  "canonicals": [],
+  "meta": {
+    "n_na": 37
+  }
+}

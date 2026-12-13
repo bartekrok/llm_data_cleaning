@@ -1,0 +1,160 @@
+{"raw_value": "Be", "expected_state": "acceptance", "expected_value": "Beryllium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BerjlliIm", "expected_state": "acceptance", "expected_value": "Beryllium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bekylliom", "expected_state": "acceptance", "expected_value": "Beryllium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B eryllium", "expected_state": "acceptance", "expected_value": "Beryllium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B", "expected_state": "acceptance", "expected_value": "Boron", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bo#oH", "expected_state": "acceptance", "expected_value": "Boron", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B0kon", "expected_state": "acceptance", "expected_value": "Boron", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bor on", "expected_state": "acceptance", "expected_value": "Boron", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Xafbon", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gakbon", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Carb on", "expected_state": "acceptance", "expected_value": "Carbon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "F", "expected_state": "acceptance", "expected_value": "Fluorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "flourine", "expected_state": "acceptance", "expected_value": "Fluorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "F.uo#ine", "expected_state": "acceptance", "expected_value": "Fluorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Flu0kine", "expected_state": "acceptance", "expected_value": "Fluorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fluori ne", "expected_state": "acceptance", "expected_value": "Fluorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Al", "expected_state": "acceptance", "expected_value": "Aluminum", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Aluminium", "expected_state": "acceptance", "expected_value": "Aluminum", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Al^miMum", "expected_state": "acceptance", "expected_value": "Aluminum", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Alominom", "expected_state": "acceptance", "expected_value": "Aluminum", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Alu minum", "expected_state": "acceptance", "expected_value": "Aluminum", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cl", "expected_state": "acceptance", "expected_value": "Chlorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ChkIrine", "expected_state": "acceptance", "expected_value": "Chlorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gh1orine", "expected_state": "acceptance", "expected_value": "Chlorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Chlori ne", "expected_state": "acceptance", "expected_value": "Chlorine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ar", "expected_state": "acceptance", "expected_value": "Argon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AryPn", "expected_state": "acceptance", "expected_value": "Argon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Akg0n", "expected_state": "acceptance", "expected_value": "Argon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ar gon", "expected_state": "acceptance", "expected_value": "Argon", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ca", "expected_state": "acceptance", "expected_value": "Calcium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CaKciJm", "expected_state": "acceptance", "expected_value": "Calcium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Galciom", "expected_state": "acceptance", "expected_value": "Calcium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cal cium", "expected_state": "acceptance", "expected_value": "Calcium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cr", "expected_state": "acceptance", "expected_value": "Chromium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cnrohium", "expected_state": "acceptance", "expected_value": "Chromium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Chkomiom", "expected_state": "acceptance", "expected_value": "Chromium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Chrom ium", "expected_state": "acceptance", "expected_value": "Chromium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Co", "expected_state": "acceptance", "expected_value": "Cobalt", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Xibalt", "expected_state": "acceptance", "expected_value": "Cobalt", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Go6alt", "expected_state": "acceptance", "expected_value": "Cobalt", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Co balt", "expected_state": "acceptance", "expected_value": "Cobalt", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cu", "expected_state": "acceptance", "expected_value": "Copper", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "coper", "expected_state": "acceptance", "expected_value": "Copper", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "voppfr", "expected_state": "acceptance", "expected_value": "Copper", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cuppek", "expected_state": "acceptance", "expected_value": "Copper", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C opper", "expected_state": "acceptance", "expected_value": "Copper", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ga", "expected_state": "acceptance", "expected_value": "Gallium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gal/uum", "expected_state": "acceptance", "expected_value": "Gallium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gal1iom", "expected_state": "acceptance", "expected_value": "Gallium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gall ium", "expected_state": "acceptance", "expected_value": "Gallium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ge", "expected_state": "acceptance", "expected_value": "Germanium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "G$rmani Tm", "expected_state": "acceptance", "expected_value": "Germanium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cekmanium", "expected_state": "acceptance", "expected_value": "Germanium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ge rmanium", "expected_state": "acceptance", "expected_value": "Germanium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "As", "expected_state": "acceptance", "expected_value": "Arsenic", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "zrzenic", "expected_state": "acceptance", "expected_value": "Arsenic", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ak8enic", "expected_state": "acceptance", "expected_value": "Arsenic", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ar senic", "expected_state": "acceptance", "expected_value": "Arsenic", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Br", "expected_state": "acceptance", "expected_value": "Bromine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B%omJne", "expected_state": "acceptance", "expected_value": "Bromine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bk0mine", "expected_state": "acceptance", "expected_value": "Bromine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B romine", "expected_state": "acceptance", "expected_value": "Bromine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cd", "expected_state": "acceptance", "expected_value": "Cadmium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cadki Tm", "expected_state": "acceptance", "expected_value": "Cadmium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gadmiom", "expected_state": "acceptance", "expected_value": "Cadmium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "C admium", "expected_state": "acceptance", "expected_value": "Cadmium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Sb", "expected_state": "acceptance", "expected_value": "Antimony", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "AnYimojy", "expected_state": "acceptance", "expected_value": "Antimony", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Antimuny", "expected_state": "acceptance", "expected_value": "Antimony", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Antimo ny", "expected_state": "acceptance", "expected_value": "Antimony", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cs", "expected_state": "acceptance", "expected_value": "Cesium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Caesium", "expected_state": "acceptance", "expected_value": "Cesium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CRxium", "expected_state": "acceptance", "expected_value": "Cesium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ce8iom", "expected_state": "acceptance", "expected_value": "Cesium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ces ium", "expected_state": "acceptance", "expected_value": "Cesium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ba", "expected_state": "acceptance", "expected_value": "Barium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BXrOum", "expected_state": "acceptance", "expected_value": "Barium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bakiom", "expected_state": "acceptance", "expected_value": "Barium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B arium", "expected_state": "acceptance", "expected_value": "Barium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ce", "expected_state": "acceptance", "expected_value": "Cerium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CerOkm", "expected_state": "acceptance", "expected_value": "Cerium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Geriom", "expected_state": "acceptance", "expected_value": "Cerium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cer ium", "expected_state": "acceptance", "expected_value": "Cerium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eu", "expected_state": "acceptance", "expected_value": "Europium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Euro)iuN", "expected_state": "acceptance", "expected_value": "Europium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Boropium", "expected_state": "acceptance", "expected_value": "Europium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eu ropium", "expected_state": "acceptance", "expected_value": "Europium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gd", "expected_state": "acceptance", "expected_value": "Gadolinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "GadollniuN", "expected_state": "acceptance", "expected_value": "Gadolinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gado1iniom", "expected_state": "acceptance", "expected_value": "Gadolinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gad olinium", "expected_state": "acceptance", "expected_value": "Gadolinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dy", "expected_state": "acceptance", "expected_value": "Dysprosium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dyspdosi6m", "expected_state": "acceptance", "expected_value": "Dysprosium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dy8pro8ium", "expected_state": "acceptance", "expected_value": "Dysprosium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dy sprosium", "expected_state": "acceptance", "expected_value": "Dysprosium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Er", "expected_state": "acceptance", "expected_value": "Erbium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Erni^m", "expected_state": "acceptance", "expected_value": "Erbium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Brbiom", "expected_state": "acceptance", "expected_value": "Erbium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "E rbium", "expected_state": "acceptance", "expected_value": "Erbium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bi", "expected_state": "acceptance", "expected_value": "Bismuth", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bism TYh", "expected_state": "acceptance", "expected_value": "Bismuth", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eismoth", "expected_state": "acceptance", "expected_value": "Bismuth", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bis muth", "expected_state": "acceptance", "expected_value": "Bismuth", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "At", "expected_state": "acceptance", "expected_value": "Astatine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "wstStine", "expected_state": "acceptance", "expected_value": "Astatine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A8tatine", "expected_state": "acceptance", "expected_value": "Astatine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "As tatine", "expected_state": "acceptance", "expected_value": "Astatine", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fr", "expected_state": "acceptance", "expected_value": "Francium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Brajcium", "expected_state": "acceptance", "expected_value": "Francium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fkanciom", "expected_state": "acceptance", "expected_value": "Francium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fran cium", "expected_state": "acceptance", "expected_value": "Francium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ac", "expected_state": "acceptance", "expected_value": "Actinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ac^7nium", "expected_state": "acceptance", "expected_value": "Actinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Actiniom", "expected_state": "acceptance", "expected_value": "Actinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Actini um", "expected_state": "acceptance", "expected_value": "Actinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Am", "expected_state": "acceptance", "expected_value": "Americium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Smericiu,", "expected_state": "acceptance", "expected_value": "Americium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Amekiciom", "expected_state": "acceptance", "expected_value": "Americium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ame ricium", "expected_state": "acceptance", "expected_value": "Americium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cm", "expected_state": "acceptance", "expected_value": "Curium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CueOum", "expected_state": "acceptance", "expected_value": "Curium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cokium", "expected_state": "acceptance", "expected_value": "Curium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cur ium", "expected_state": "acceptance", "expected_value": "Curium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bk", "expected_state": "acceptance", "expected_value": "Berkelium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "N#rkelium", "expected_state": "acceptance", "expected_value": "Berkelium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Berre1ium", "expected_state": "acceptance", "expected_value": "Berkelium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B erkelium", "expected_state": "acceptance", "expected_value": "Berkelium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cf", "expected_state": "acceptance", "expected_value": "Californium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cxiifornium", "expected_state": "acceptance", "expected_value": "Californium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Galifoknium", "expected_state": "acceptance", "expected_value": "Californium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Calif ornium", "expected_state": "acceptance", "expected_value": "Californium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Es", "expected_state": "acceptance", "expected_value": "Einsteinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Elns%einium", "expected_state": "acceptance", "expected_value": "Einsteinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ein8teiniom", "expected_state": "acceptance", "expected_value": "Einsteinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "E insteinium", "expected_state": "acceptance", "expected_value": "Einsteinium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fm", "expected_state": "acceptance", "expected_value": "Fermium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "FeFkium", "expected_state": "acceptance", "expected_value": "Fermium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fekmiom", "expected_state": "acceptance", "expected_value": "Fermium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fe rmium", "expected_state": "acceptance", "expected_value": "Fermium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Db", "expected_state": "acceptance", "expected_value": "Dubnium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dubgiuh", "expected_state": "acceptance", "expected_value": "Dubnium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ou6nium", "expected_state": "acceptance", "expected_value": "Dubnium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Du bnium", "expected_state": "acceptance", "expected_value": "Dubnium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bh", "expected_state": "acceptance", "expected_value": "Bohrium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "BohGlum", "expected_state": "acceptance", "expected_value": "Bohrium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Buhkium", "expected_state": "acceptance", "expected_value": "Bohrium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bohri um", "expected_state": "acceptance", "expected_value": "Bohrium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ds", "expected_state": "acceptance", "expected_value": "Darmstadtium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "DarmEtadgium", "expected_state": "acceptance", "expected_value": "Darmstadtium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Darm8tadtiom", "expected_state": "acceptance", "expected_value": "Darmstadtium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Dar mstadtium", "expected_state": "acceptance", "expected_value": "Darmstadtium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cn", "expected_state": "acceptance", "expected_value": "Copernicium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "v*pernicium", "expected_state": "acceptance", "expected_value": "Copernicium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cupeknicium", "expected_state": "acceptance", "expected_value": "Copernicium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Copern icium", "expected_state": "acceptance", "expected_value": "Copernicium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fl", "expected_state": "acceptance", "expected_value": "Flerovium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "F;e$ovium", "expected_state": "acceptance", "expected_value": "Flerovium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Flekoviom", "expected_state": "acceptance", "expected_value": "Flerovium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Flero vium", "expected_state": "acceptance", "expected_value": "Flerovium", "label": "accept_with_renaming", "source": "pubchem-elements", "rule": "surface_variant_or_alias_of_scope_item"}

@@ -1,0 +1,237 @@
+{"raw_value": "2-Dimensional Array", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "ABNF", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "API Blueprint", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "ASN.1", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Adblock Filter List", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Adobe Font Metrics", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Altium Designer", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ant Build System", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Antlers", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "ApacheConf", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Artistic Style Configuration", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "AsciiDoc", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Astro", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Avro IDL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "BBCode", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "BIRD2", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "BibTeX", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bikeshed", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Blade", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Blueprint", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Browserslist", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Bru", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "BuildStream", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "C-ObjDump", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "CIL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "CODEOWNERS", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "COLLADA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "CSON", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "CSS", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "CSV", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cabal Config", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Caddyfile", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Checksums", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Closure Templates", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cloud Firestore Security Rules", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "CoNLL-U", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cooklang", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cpp-ObjDump", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Creole", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cue Sheet", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Cylc", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "D-ObjDump", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "D2", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "DNS Zone", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Darcs Patch", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Debian Package Control File", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Diff", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "DirectX 3D File", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Dotenv", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "E-mail", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "EBNF", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "EJS", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Eagle", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Easybuild", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ecere Projects", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ecmarkup", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Edge", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "EditorConfig", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Edje Data Collection", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "FIGlet Font", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "FlatBuffers", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Formatted", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "GEDCOM", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "GN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Gemfile.lock", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Gemini", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Genero per", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Gerber Image", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Gettext Catalog", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Git Attributes", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Git Commit", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Git Config", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Git Revision List", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Glyph Bitmap Distribution Format", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Go Checksums", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Go Module", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Go Template", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Go Workspace", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Godot Resource", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Gradle", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Gradle Kotlin DSL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Graph Modeling Language", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "GraphQL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Graphviz (DOT)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "GtkRC", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HAProxy", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HOCON", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTML", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTML+ECR", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTML+EEX", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTML+ERB", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTML+PHP", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTML+Razor", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HTTP", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "HXML", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Haml", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Handlebars", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Hosts File", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "IFC", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "INI", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "IRC log", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ignore List", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Indent Profile", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "JAR Manifest", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "JSON", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "JSON with Comments", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "JSON5", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "JSONLD", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Java Properties", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Jest Snapshot", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Jinja", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Jupyter Notebook", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "KDL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "KiCad Layout", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "KiCad Legacy Layout", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "KiCad Schematic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Kickstart", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Kit", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Kusto", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "LTspice Symbol", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Lark", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Latte", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Less", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Linux Kernel Module", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Liquid", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "M3U", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "MDX", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "MTML", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Markdown", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Marko", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Mask", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Maven POM", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Mermaid", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Microsoft Developer Studio Project", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Microsoft Visual Studio Solution", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "MiniYAML", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "MiniZinc Data", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Muse", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Mustache", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "NEON", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "NL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "NPM Config", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Nginx", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Ninja", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Nunjucks", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OASv2-json", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OASv2-yaml", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OASv3-json", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OASv3-yaml", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "ObjDump", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Object Data Instance Notation", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OpenAPI Specification v2", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OpenAPI Specification v3", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OpenStep Property List", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "OpenType Feature File", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Option List", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Org", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pic", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pickle", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pip Requirements", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "PlantUML", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pod", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pod 6", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "PostCSS", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "PostScript", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Prisma", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Proguard", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Protocol Buffer", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Protocol Buffer Text Format", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Public Key", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pug", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Pure Data", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Python traceback", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Quartus Simulation IP", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RAML", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RBS", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RDoc", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RMarkdown", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RON", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "ROS Interface", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RPM Spec", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "RUNOFF", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Raw token data", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Readline Config", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Record Jar", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Redirect Rules", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Regular Expression", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Rich Text Format", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Riot", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Robots Exclusion Rules", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Roff", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "Roff Manpage", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "SCSS", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "SELinux Policy", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "SPARQL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "SQL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "SRecode Template", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "SSH Config", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "STAR", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "STEP", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "github-linguist", "rule": "wrong_category_or_out_of_domain_from_source"}
+{"raw_value": "(empty-string)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#N/A N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "#NA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "(blank)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "(empty)", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "--", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-1.#IND", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-1.#QNAN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-NaN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-n/a", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "-nan", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "...", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "1.#IND", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "1.#QNAN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "<NA>", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "?", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "??", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "???", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "N.A.", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "N/A", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NULL", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "NaN", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "None", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "TBA", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "TBD", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "missing", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "n/a", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "nan", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "nil", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "no data", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "not applicable", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "null", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "undefined", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
+{"raw_value": "xxx", "expected_state": "decline", "expected_value": null, "label": "decline", "source": "decline-baselines", "rule": "pandas_na_token"}
