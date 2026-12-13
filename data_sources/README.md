@@ -19,7 +19,7 @@ Twelve sources wired for the thesis harness. They build compact
 | 9 | `github-linguist` | programming_languages | MIT |
 | 10 | `nlpaug` | acceptance typo ladders | MIT |
 | 11 | `github-typo-corpus` (+ Norvig/Wikipedia if S3 404) | empirical acceptance typos | permissive-repo mix / public list / CC BY-SA |
-| 12 | `decline-baselines` | NA tokens + prompt-injection decline | pandas / Apache-2.0 / MIT |
+| 12 | `decline-baselines` | NA / missing-value decline tokens | pandas docs |
 
 `animals` and `departments` stay on the curated pools inside
 `generate_data.py` (no good open taxonomy among the 12).

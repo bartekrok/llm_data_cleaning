@@ -1439,12 +1439,12 @@ def apply_processed_pools() -> None:
     SUGGEST_POOLS = suggest_pools
     DECLINE_EXTRA = decline_extra
 
-    na_tokens, prompt_injections = load_decline_baselines()
+    na_tokens = load_decline_baselines()
     if na_tokens:
-        # Preserve order, prefer documented NA set, keep a few legacy placeholders.
+        # Prefer documented NA set; keep a few legacy placeholders.
         merged = list(dict.fromkeys([*na_tokens, *PLACEHOLDERS]))
         PLACEHOLDERS = merged
-    DECLINE_EXTRA = list(dict.fromkeys([*DECLINE_EXTRA, *prompt_injections]))
+    DECLINE_EXTRA = list(dict.fromkeys(DECLINE_EXTRA))
     missing_suggest = [d for d, rows in SUGGEST_POOLS.items() if not rows]
     if missing_suggest:
         raise SystemExit(

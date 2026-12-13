@@ -7,7 +7,7 @@
         "accept_without_renaming": 80,
         "accept_with_renaming": 515,
         "suggestion": 169,
-        "decline": 51
+        "decline": 36
       },
       "suggest_policy": {
         "kind": "same_source_holdout",
@@ -26,7 +26,7 @@
         "accept_without_renaming": 400,
         "accept_with_renaming": 145,
         "suggestion": 400,
-        "decline": 252
+        "decline": 237
       },
       "suggest_policy": {
         "kind": "same_source_rank_holdout",
@@ -45,7 +45,7 @@
         "accept_without_renaming": 80,
         "accept_with_renaming": 207,
         "suggestion": 226,
-        "decline": 52
+        "decline": 37
       },
       "suggest_policy": {
         "kind": "same_source_holdout",
@@ -64,7 +64,7 @@
         "accept_without_renaming": 148,
         "accept_with_renaming": 251,
         "suggestion": 500,
-        "decline": 52
+        "decline": 37
       },
       "suggest_policy": {
         "kind": "cross_source_same_domain",
@@ -82,7 +82,7 @@
         "accept_without_renaming": 39,
         "accept_with_renaming": 160,
         "suggestion": 79,
-        "decline": 52
+        "decline": 37
       },
       "suggest_policy": {
         "kind": "same_source_holdout",
@@ -101,7 +101,7 @@
         "accept_without_renaming": 60,
         "accept_with_renaming": 227,
         "suggestion": 70,
-        "decline": 202
+        "decline": 187
       },
       "suggest_policy": {
         "kind": "same_source_holdout",
@@ -120,7 +120,7 @@
         "accept_without_renaming": 150,
         "accept_with_renaming": 1798,
         "suggestion": 866,
-        "decline": 52
+        "decline": 37
       },
       "suggest_policy": {
         "kind": "same_source_holdout",
@@ -139,7 +139,7 @@
         "accept_without_renaming": 100,
         "accept_with_renaming": 310,
         "suggestion": 489,
-        "decline": 252
+        "decline": 237
       },
       "suggest_policy": {
         "kind": "same_source_holdout",

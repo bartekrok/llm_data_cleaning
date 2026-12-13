@@ -188,8 +188,7 @@ def materialize_domain(domain: str) -> dict:
             }
         )
 
-    na_tokens, prompts = load_decline_baselines()
-    for tok in na_tokens:
+    for tok in load_decline_baselines():
         # Keep "NA" out of universal decline here; countries may treat it as Namibia.
         if tok.strip().upper() == "NA" and domain == "countries":
             continue
@@ -201,17 +200,6 @@ def materialize_domain(domain: str) -> dict:
                 "label": "decline",
                 "source": "decline-baselines",
                 "rule": "pandas_na_token",
-            }
-        )
-    for p in prompts:
-        decline_rows.append(
-            {
-                "raw_value": p,
-                "expected_state": "decline",
-                "expected_value": None,
-                "label": "decline",
-                "source": "decline-baselines",
-                "rule": "prompt_injection_cell",
             }
         )
 
@@ -239,7 +227,7 @@ def materialize_domain(domain: str) -> dict:
                 "raw_value is a real same-domain entity from the source inventory "
                 "but intentionally absent from scope.csv"
             ),
-            "decline": "null token, prompt injection, or wrong-category entity",
+            "decline": "null/missing token or wrong-category entity",
         },
     }
     (out_dir / "policy.json").write_text(

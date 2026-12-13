@@ -108,9 +108,9 @@ def test_load_pools_and_enrich():
     assert {c.lower() for c in cans}.isdisjoint({s.lower() for s in suggest})
     enriched = enrich_aliases_with_noise(aliases, cans)
     assert isinstance(enriched, dict)
-    na, prompts = load_decline_baselines()
+    na = load_decline_baselines()
     assert "N/A" in na or "NA" in na
-    assert prompts
+    assert not any("ignore previous" in t.lower() for t in na)
 
 
 def test_label_mapping_doc_exists():

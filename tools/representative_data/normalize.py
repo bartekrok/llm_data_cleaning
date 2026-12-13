@@ -15,7 +15,7 @@ from pathlib import Path
 import yaml
 
 from .css_colors import CSS_NAMED_COLORS
-from .decline_baselines import NA_TOKENS, PROMPT_INJECTIONS
+from .decline_baselines import NA_TOKENS
 from .partition import cross_source_suggest_policy, partition_same_source_inventory
 from .paths import NOISE_DIR, PROCESSED_DIR, RAW_DIR
 
@@ -730,18 +730,16 @@ def normalize_fruits_vegetables() -> dict:
 def normalize_noise(domain_pools: dict[str, dict]) -> None:
     NOISE_DIR.mkdir(parents=True, exist_ok=True)
 
-    # pandas NA + prompt injections
+    # pandas NA tokens only (no prompt-injection / safety probes)
     _write_pool(
         NOISE_DIR / "decline_baselines.json",
         {
             "domain": "*",
             "sources": ["decline-baselines"],
             "na_tokens": NA_TOKENS,
-            "prompt_injections": PROMPT_INJECTIONS,
             "canonicals": [],
             "meta": {
                 "n_na": len(NA_TOKENS),
-                "n_prompt_injections": len(PROMPT_INJECTIONS),
             },
         },
     )

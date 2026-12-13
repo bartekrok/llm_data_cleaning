@@ -144,18 +144,14 @@
     },
     {
       "id": "decline-baselines",
-      "name": "pandas NA tokens + prompt-injection baselines",
+      "name": "pandas NA tokens",
       "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html",
-      "extra_urls": {
-        "deepset": "https://huggingface.co/datasets/deepset/prompt-injections",
-        "lakera": "https://huggingface.co/datasets/Lakera/mosscap_prompt_injection"
-      },
       "fetch_url": null,
       "embedded": true,
       "domains": ["*"],
       "labels": ["decline"],
-      "license": "pandas docs (open); deepset Apache-2.0; Lakera MIT/CC-BY-4.0",
-      "role": "Null-token decline pool + short cell-level instruction-override decline rows"
+      "license": "pandas docs (open)",
+      "role": "Null/missing-value token decline pool (no prompt-injection / safety probes)"
     }
   ],
   "not_covered_by_external_sources": {

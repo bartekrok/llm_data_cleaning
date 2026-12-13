@@ -19,7 +19,6 @@ not full upstream dumps. Upstream licenses still apply to those derivatives.
 | Norvig spell-errors | https://norvig.com/ngrams/spell-errors.txt (empirical typo fallback) |
 | Wikipedia common misspellings | CC BY-SA — https://en.wikipedia.org/wiki/Wikipedia:Lists_of_common_misspellings/For_machines |
 | pandas NA tokens | Documented defaults from pandas `read_csv` |
-| Prompt-injection baselines | Short patterns in the spirit of deepset (Apache-2.0) / Lakera corpora |
 
 Raw downloads under `data_sources/raw/` are gitignored and must be re-fetched
 with `python -m tools.representative_data fetch`.

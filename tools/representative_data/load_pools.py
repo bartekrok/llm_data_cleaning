@@ -82,12 +82,13 @@ def enrich_aliases_with_noise(
     return out
 
 
-def load_decline_baselines() -> tuple[list[str], list[str]]:
+def load_decline_baselines() -> list[str]:
+    """Return pandas-style NA / missing tokens for decline rows."""
     path = NOISE_DIR / "decline_baselines.json"
     if not path.exists():
-        return [], []
+        return []
     data = json.loads(path.read_text(encoding="utf-8"))
-    return list(data.get("na_tokens") or []), list(data.get("prompt_injections") or [])
+    return list(data.get("na_tokens") or [])
 
 
 def processed_ready() -> bool:
