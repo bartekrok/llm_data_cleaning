@@ -13,8 +13,8 @@ def main(argv: list[str] | None = None) -> None:
     )
     parser.add_argument(
         "command",
-        choices=("fetch", "normalize", "build"),
-        help="fetch raw files, normalize to processed/, or both",
+        choices=("fetch", "normalize", "materialize", "build"),
+        help="fetch raw files, normalize pools, materialize label files, or build all",
     )
     parser.add_argument("--force", action="store_true", help="Re-download on fetch/build")
     args = parser.parse_args(argv)
@@ -27,6 +27,10 @@ def main(argv: list[str] | None = None) -> None:
         from .normalize import normalize_all
 
         normalize_all()
+    elif args.command == "materialize":
+        from .materialize_labels import materialize_all
+
+        materialize_all()
 
 
 if __name__ == "__main__":

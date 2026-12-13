@@ -1170,6 +1170,14 @@
     "pink red",
     "olive brown"
   ],
+  "suggest_policy": {
+    "kind": "cross_source_same_domain",
+    "scope_source": "css-colors",
+    "suggest_source": "xkcd-colors",
+    "rule": "Scope = W3C CSS named colors; suggest = xkcd survey color names that are NOT in the CSS named set (same domain=colors, different dataset rows).",
+    "scope_n": 148,
+    "suggest_n": 500
+  },
   "meta": {
     "n_css": 148,
     "n_xkcd_suggest": 500

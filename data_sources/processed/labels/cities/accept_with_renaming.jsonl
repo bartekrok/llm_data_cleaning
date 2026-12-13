@@ -1,0 +1,145 @@
+{"raw_value": "Xi'an", "expected_state": "acceptance", "expected_value": "Xi’an", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Sao Paulo", "expected_state": "acceptance", "expected_value": "São Paulo", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bogota", "expected_state": "acceptance", "expected_value": "Bogotá", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "UEruemqi", "expected_state": "acceptance", "expected_value": "Ürümqi", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lueliang", "expected_state": "acceptance", "expected_value": "Lüliang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Izmir", "expected_state": "acceptance", "expected_value": "İzmir", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "İzmut", "expected_state": "acceptance", "expected_value": "İzmir", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "İ2mik", "expected_state": "acceptance", "expected_value": "İzmir", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "İzm ir", "expected_state": "acceptance", "expected_value": "İzmir", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Brasilia", "expected_state": "acceptance", "expected_value": "Brasília", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lome", "expected_state": "acceptance", "expected_value": "Lomé", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cordoba", "expected_state": "acceptance", "expected_value": "Córdoba", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Al Mawsil al Jadidah", "expected_state": "acceptance", "expected_value": "Al Mawşil al Jadīdah", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Medellin", "expected_state": "acceptance", "expected_value": "Medellín", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Thane", "expected_state": "acceptance", "expected_value": "Thāne", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Diyarbakir", "expected_state": "acceptance", "expected_value": "Diyarbakır", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Montreal", "expected_state": "acceptance", "expected_value": "Montréal", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Tai'an", "expected_state": "acceptance", "expected_value": "Tai’an", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Rasapudipalem", "expected_state": "acceptance", "expected_value": "Rasapūdipalem", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lu'an", "expected_state": "acceptance", "expected_value": "Lu’an", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Santiago de Queretaro", "expected_state": "acceptance", "expected_value": "Santiago de Querétaro", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Leon de los Aldama", "expected_state": "acceptance", "expected_value": "León de los Aldama", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Goiania", "expected_state": "acceptance", "expected_value": "Goiânia", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ciudad Juarez", "expected_state": "acceptance", "expected_value": "Ciudad Juárez", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Can Tho", "expected_state": "acceptance", "expected_value": "Cần Thơ", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Belem", "expected_state": "acceptance", "expected_value": "Belém", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Be?éj", "expected_state": "acceptance", "expected_value": "Belém", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ee1ém", "expected_state": "acceptance", "expected_value": "Belém", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bel ém", "expected_state": "acceptance", "expected_value": "Belém", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Asuncion", "expected_state": "acceptance", "expected_value": "Asunción", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Rajkot", "expected_state": "acceptance", "expected_value": "Rājkot", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Hue", "expected_state": "acceptance", "expected_value": "Huế", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Yaounde", "expected_state": "acceptance", "expected_value": "Yaoundé", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": ",wxico City", "expected_state": "acceptance", "expected_value": "Mexico City", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mexico Gity", "expected_state": "acceptance", "expected_value": "Mexico City", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mexico Ci ty", "expected_state": "acceptance", "expected_value": "Mexico City", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "JohanbesburF", "expected_state": "acceptance", "expected_value": "Johannesburg", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Johannes6ukg", "expected_state": "acceptance", "expected_value": "Johannesburg", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Johannes burg", "expected_state": "acceptance", "expected_value": "Johannesburg", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Londen", "expected_state": "acceptance", "expected_value": "London", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Londod", "expected_state": "acceptance", "expected_value": "London", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "L*Gdon", "expected_state": "acceptance", "expected_value": "London", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "L0ndun", "expected_state": "acceptance", "expected_value": "London", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Lond on", "expected_state": "acceptance", "expected_value": "London", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cs(e Town", "expected_state": "acceptance", "expected_value": "Cape Town", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cape T0wn", "expected_state": "acceptance", "expected_value": "Cape Town", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cape To wn", "expected_state": "acceptance", "expected_value": "Cape Town", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Zufo", "expected_state": "acceptance", "expected_value": "Zibo", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "2i6o", "expected_state": "acceptance", "expected_value": "Zibo", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Zi bo", "expected_state": "acceptance", "expected_value": "Zibo", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bao ' an", "expected_state": "acceptance", "expected_value": "Bao'an", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "tOza", "expected_state": "acceptance", "expected_value": "Giza", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ci2a", "expected_state": "acceptance", "expected_value": "Giza", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "G iza", "expected_state": "acceptance", "expected_value": "Giza", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Puyxnb", "expected_state": "acceptance", "expected_value": "Puyang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Poyan9", "expected_state": "acceptance", "expected_value": "Puyang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "P uyang", "expected_state": "acceptance", "expected_value": "Puyang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Bsrlib", "expected_state": "acceptance", "expected_value": "Berlin", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eer1in", "expected_state": "acceptance", "expected_value": "Berlin", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B erlin", "expected_state": "acceptance", "expected_value": "Berlin", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ZnDhan", "expected_state": "acceptance", "expected_value": "Anshan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "An8han", "expected_state": "acceptance", "expected_value": "Anshan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "A nshan", "expected_state": "acceptance", "expected_value": "Anshan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Vhangshq", "expected_state": "acceptance", "expected_value": "Changsha", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Ghan9sha", "expected_state": "acceptance", "expected_value": "Changsha", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Chan gsha", "expected_state": "acceptance", "expected_value": "Changsha", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Quezon xjty", "expected_state": "acceptance", "expected_value": "Quezon City", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Qoez0n City", "expected_state": "acceptance", "expected_value": "Quezon City", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Quezon Ci ty", "expected_state": "acceptance", "expected_value": "Quezon City", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "carcas", "expected_state": "acceptance", "expected_value": "Caracas", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "tuizh)u", "expected_state": "acceptance", "expected_value": "Huizhou", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Hui2huu", "expected_state": "acceptance", "expected_value": "Huizhou", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "H uizhou", "expected_state": "acceptance", "expected_value": "Huizhou", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "YOnch tan", "expected_state": "acceptance", "expected_value": "Yinchuan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Yinchoan", "expected_state": "acceptance", "expected_value": "Yinchuan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Yi nchuan", "expected_state": "acceptance", "expected_value": "Yinchuan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "TaOchubg", "expected_state": "acceptance", "expected_value": "Taichung", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Taichon9", "expected_state": "acceptance", "expected_value": "Taichung", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Taich ung", "expected_state": "acceptance", "expected_value": "Taichung", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "HaJLhong", "expected_state": "acceptance", "expected_value": "Haiphong", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Haiphun9", "expected_state": "acceptance", "expected_value": "Haiphong", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Haiph ong", "expected_state": "acceptance", "expected_value": "Haiphong", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "gXndung", "expected_state": "acceptance", "expected_value": "Bandung", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Eandong", "expected_state": "acceptance", "expected_value": "Bandung", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "B andung", "expected_state": "acceptance", "expected_value": "Bandung", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ZhuJaK", "expected_state": "acceptance", "expected_value": "Zhuhai", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "2hohai", "expected_state": "acceptance", "expected_value": "Zhuhai", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Zhu hai", "expected_state": "acceptance", "expected_value": "Zhuhai", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CoiNbat9re", "expected_state": "acceptance", "expected_value": "Coimbatore", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cuimbatoke", "expected_state": "acceptance", "expected_value": "Coimbatore", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Coim batore", "expected_state": "acceptance", "expected_value": "Coimbatore", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "orftoria", "expected_state": "acceptance", "expected_value": "Pretoria", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Pketuria", "expected_state": "acceptance", "expected_value": "Pretoria", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "P retoria", "expected_state": "acceptance", "expected_value": "Pretoria", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "kiadkng", "expected_state": "acceptance", "expected_value": "Jiading", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Jiadin9", "expected_state": "acceptance", "expected_value": "Jiading", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "J iading", "expected_state": "acceptance", "expected_value": "Jiading", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "CaHZyenne", "expected_state": "acceptance", "expected_value": "Camayenne", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Gamayenne", "expected_state": "acceptance", "expected_value": "Camayenne", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Cama yenne", "expected_state": "acceptance", "expected_value": "Camayenne", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Jiwnrmen", "expected_state": "acceptance", "expected_value": "Jiangmen", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Jian9men", "expected_state": "acceptance", "expected_value": "Jiangmen", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Jian gmen", "expected_state": "acceptance", "expected_value": "Jiangmen", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "SFmaranY", "expected_state": "acceptance", "expected_value": "Semarang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "8emakang", "expected_state": "acceptance", "expected_value": "Semarang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Semara ng", "expected_state": "acceptance", "expected_value": "Semarang", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "VuennQ", "expected_state": "acceptance", "expected_value": "Vienna", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "V ienna", "expected_state": "acceptance", "expected_value": "Vienna", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Wcatwpec de Morelos", "expected_state": "acceptance", "expected_value": "Ecatepec de Morelos", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "E catepec de Morelos", "expected_state": "acceptance", "expected_value": "Ecatepec de Morelos", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "ValenVix", "expected_state": "acceptance", "expected_value": "Valencia", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Va1encia", "expected_state": "acceptance", "expected_value": "Valencia", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Valen cia", "expected_state": "acceptance", "expected_value": "Valencia", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Novoxibirs<", "expected_state": "acceptance", "expected_value": "Novosibirsk", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Novusibirsr", "expected_state": "acceptance", "expected_value": "Novosibirsk", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "No vosibirsk", "expected_state": "acceptance", "expected_value": "Novosibirsk", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "jknich", "expected_state": "acceptance", "expected_value": "Munich", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Monich", "expected_state": "acceptance", "expected_value": "Munich", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "M unich", "expected_state": "acceptance", "expected_value": "Munich", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Porto aldgre", "expected_state": "acceptance", "expected_value": "Porto Alegre", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Poktu Alegre", "expected_state": "acceptance", "expected_value": "Porto Alegre", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Porto Aleg re", "expected_state": "acceptance", "expected_value": "Porto Alegre", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "MakWsXar", "expected_state": "acceptance", "expected_value": "Makassar", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Makas8ak", "expected_state": "acceptance", "expected_value": "Makassar", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Makass ar", "expected_state": "acceptance", "expected_value": "Makassar", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "SIqiWn", "expected_state": "acceptance", "expected_value": "Suqian", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "8u9ian", "expected_state": "acceptance", "expected_value": "Suqian", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Su qian", "expected_state": "acceptance", "expected_value": "Suqian", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Tirunelv3lk", "expected_state": "acceptance", "expected_value": "Tirunelveli", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Tikonelveli", "expected_state": "acceptance", "expected_value": "Tirunelveli", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Tirunelve li", "expected_state": "acceptance", "expected_value": "Tirunelveli", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "F6sNun", "expected_state": "acceptance", "expected_value": "Fushun", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Fo8hun", "expected_state": "acceptance", "expected_value": "Fushun", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "F ushun", "expected_state": "acceptance", "expected_value": "Fushun", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "MiPaM", "expected_state": "acceptance", "expected_value": "Milan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mi1an", "expected_state": "acceptance", "expected_value": "Milan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Mi lan", "expected_state": "acceptance", "expected_value": "Milan", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "H2Xe", "expected_state": "acceptance", "expected_value": "Heze", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "He2e", "expected_state": "acceptance", "expected_value": "Heze", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "He ze", "expected_state": "acceptance", "expected_value": "Heze", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "TsVuig", "expected_state": "acceptance", "expected_value": "Taguig", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Tagoi9", "expected_state": "acceptance", "expected_value": "Taguig", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "T aguig", "expected_state": "acceptance", "expected_value": "Taguig", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "Msdibah", "expected_state": "acceptance", "expected_value": "Madinah", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}
+{"raw_value": "M adinah", "expected_state": "acceptance", "expected_value": "Madinah", "label": "accept_with_renaming", "source": "geonames", "rule": "surface_variant_or_alias_of_scope_item"}

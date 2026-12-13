@@ -8,6 +8,949 @@
     "4D",
     "ABAP",
     "ABAP CDS",
+    "ActionScript",
+    "Ada",
+    "Agda",
+    "AGS Script",
+    "AIDL",
+    "Aiken",
+    "AL",
+    "Aleo",
+    "ALGOL",
+    "Alloy",
+    "Alpine Abuild",
+    "AMPL",
+    "AngelScript",
+    "Answer Set Programming",
+    "ANTLR",
+    "Apex",
+    "APL",
+    "Apollo Guidance Computer",
+    "AppleScript",
+    "Arc",
+    "ArkTS",
+    "ARM Assembly",
+    "ASL",
+    "ASP.NET",
+    "AspectJ",
+    "Assembly",
+    "Asymptote",
+    "ATS",
+    "Augeas",
+    "AutoHotkey",
+    "AutoIt",
+    "AviSynth",
+    "Awk",
+    "B",
+    "B (Formal Method)",
+    "B4X",
+    "Ballerina",
+    "BAML",
+    "BASIC",
+    "Batchfile",
+    "BBC BASIC",
+    "Beef",
+    "Befunge",
+    "Bend",
+    "Berry",
+    "BibTeX Style",
+    "Bicep",
+    "Bison",
+    "BitBake",
+    "BlitzBasic",
+    "BlitzMax",
+    "Bluespec",
+    "Bluespec BH",
+    "Boo",
+    "Boogie",
+    "BQN",
+    "Brainfuck",
+    "BrighterScript",
+    "Brightscript",
+    "C",
+    "C#",
+    "C++",
+    "C2hs Haskell",
+    "C3",
+    "Cadence",
+    "Cairo",
+    "Cairo Zero",
+    "CameLIGO",
+    "Cangjie",
+    "CAP CDS",
+    "Cap'n Proto",
+    "Carbon",
+    "CartoCSS",
+    "Cedar",
+    "Ceylon",
+    "Chapel",
+    "Charity",
+    "ChucK",
+    "Circom",
+    "Cirru",
+    "Clarion",
+    "Clarity",
+    "Classic ASP",
+    "Clean",
+    "Click",
+    "CLIPS",
+    "CLLE",
+    "Clojure",
+    "Clue",
+    "CMake",
+    "COBOL",
+    "CodeQL",
+    "CoffeeScript",
+    "ColdFusion",
+    "ColdFusion CFC",
+    "Common Lisp"
+  ],
+  "aliases": {
+    "1C Enterprise": [
+      "bsl",
+      "os"
+    ],
+    "4D": [
+      "4dm"
+    ],
+    "ABAP CDS": [
+      "asddls"
+    ],
+    "AGS Script": [
+      "ags",
+      "asc",
+      "ash"
+    ],
+    "ALGOL": [
+      "alg"
+    ],
+    "AMPL": [
+      "mod"
+    ],
+    "ANTLR": [
+      "g4"
+    ],
+    "APL": [
+      "dyalog",
+      "aplx"
+    ],
+    "ARM Assembly": [
+      "armasm",
+      "s"
+    ],
+    "ASL": [
+      "dsl"
+    ],
+    "ASP.NET": [
+      "aspx",
+      "aspx-vb",
+      "asax",
+      "ascx",
+      "ashx",
+      "asmx"
+    ],
+    "ATS": [
+      "ats2",
+      "dats",
+      "hats",
+      "sats"
+    ],
+    "ActionScript": [
+      "actionscript 3",
+      "actionscript3",
+      "as3",
+      "as"
+    ],
+    "Ada": [
+      "ada95",
+      "ada2005",
+      "adb",
+      "ads"
+    ],
+    "Aiken": [
+      "ak"
+    ],
+    "Alloy": [
+      "als"
+    ],
+    "Alpine Abuild": [
+      "abuild",
+      "apkbuild"
+    ],
+    "AngelScript": [
+      "as"
+    ],
+    "Answer Set Programming": [
+      "lp",
+      "clingo"
+    ],
+    "Apex": [
+      "cls",
+      "trigger"
+    ],
+    "Apollo Guidance Computer": [
+      "agc"
+    ],
+    "AppleScript": [
+      "apples",
+      "osascript",
+      "scpt"
+    ],
+    "ArkTS": [
+      "ets"
+    ],
+    "AspectJ": [
+      "aj"
+    ],
+    "Assembly": [
+      "asm",
+      "nasm",
+      "a51",
+      "i",
+      "inc",
+      "nas"
+    ],
+    "Asymptote": [
+      "asy"
+    ],
+    "Augeas": [
+      "aug"
+    ],
+    "AutoHotkey": [
+      "ahk",
+      "ah1",
+      "ah2",
+      "ahkl"
+    ],
+    "AutoIt": [
+      "au3",
+      "AutoIt3",
+      "AutoItScript"
+    ],
+    "AviSynth": [
+      "avisynth+",
+      "avisynthplus",
+      "avs",
+      "avsplus",
+      "avsi"
+    ],
+    "Awk": [
+      "auk",
+      "gawk",
+      "mawk",
+      "nawk"
+    ],
+    "B (Formal Method)": [
+      "mch"
+    ],
+    "B4X": [
+      "basic for android",
+      "bas"
+    ],
+    "BASIC": [
+      "bas"
+    ],
+    "BBC BASIC": [
+      "bbcbasic",
+      "bas"
+    ],
+    "Ballerina": [
+      "bal"
+    ],
+    "Batchfile": [
+      "bat",
+      "batch",
+      "dosbatch",
+      "winbatch",
+      "cmd"
+    ],
+    "Beef": [
+      "bf"
+    ],
+    "Befunge": [
+      "bf"
+    ],
+    "Bend": [
+      "bend2"
+    ],
+    "Berry": [
+      "be"
+    ],
+    "BibTeX Style": [
+      "bst"
+    ],
+    "Bicep": [
+      "bicepparam"
+    ],
+    "BitBake": [
+      "bb",
+      "bbappend",
+      "bbclass",
+      "inc"
+    ],
+    "BlitzBasic": [
+      "b3d",
+      "blitz3d",
+      "blitzplus",
+      "bplus",
+      "bb",
+      "decls"
+    ],
+    "BlitzMax": [
+      "bmax",
+      "bmx"
+    ],
+    "Bluespec": [
+      "bluespec bsv",
+      "bsv"
+    ],
+    "Bluespec BH": [
+      "bh",
+      "bluespec classic",
+      "bs"
+    ],
+    "Boogie": [
+      "bpl"
+    ],
+    "Brainfuck": [
+      "b",
+      "bf"
+    ],
+    "BrighterScript": [
+      "bs"
+    ],
+    "Brightscript": [
+      "brs"
+    ],
+    "C": [
+      "cats",
+      "h",
+      "h.in",
+      "idc",
+      "tcc"
+    ],
+    "C#": [
+      "csharp",
+      "cake",
+      "cakescript",
+      "cs",
+      "cs.pp",
+      "csx",
+      "linq"
+    ],
+    "C++": [
+      "cpp",
+      "cc",
+      "cp",
+      "cppm"
+    ],
+    "C2hs Haskell": [
+      "c2hs",
+      "chs"
+    ],
+    "CAP CDS": [
+      "cds"
+    ],
+    "CLIPS": [
+      "clp"
+    ],
+    "CLLE": [
+      "control language",
+      "ile cl",
+      "clp"
+    ],
+    "CMake": [
+      "cmake.in"
+    ],
+    "COBOL": [
+      "cob",
+      "cbl",
+      "ccp",
+      "cpy"
+    ],
+    "Cadence": [
+      "cdc"
+    ],
+    "Cairo Zero": [
+      "cairo"
+    ],
+    "CameLIGO": [
+      "mligo"
+    ],
+    "Cangjie": [
+      "cj"
+    ],
+    "Cap'n Proto": [
+      "capnp"
+    ],
+    "CartoCSS": [
+      "Carto",
+      "mss"
+    ],
+    "Chapel": [
+      "chpl"
+    ],
+    "Charity": [
+      "ch"
+    ],
+    "ChucK": [
+      "ck"
+    ],
+    "Clarion": [
+      "clw"
+    ],
+    "Clarity": [
+      "clar"
+    ],
+    "Classic ASP": [
+      "asp"
+    ],
+    "Clean": [
+      "icl",
+      "dcl"
+    ],
+    "Clojure": [
+      "clj",
+      "bb",
+      "boot",
+      "cl2",
+      "cljc"
+    ],
+    "CodeQL": [
+      "ql",
+      "qll"
+    ],
+    "CoffeeScript": [
+      "coffee",
+      "coffee-script",
+      "_coffee",
+      "cake",
+      "cjsx",
+      "coffee.erb"
+    ],
+    "ColdFusion": [
+      "cfm",
+      "cfml",
+      "coldfusion html"
+    ],
+    "ColdFusion CFC": [
+      "cfc"
+    ],
+    "Common Lisp": [
+      "lisp",
+      "asd",
+      "cl",
+      "l",
+      "lsp",
+      "sbcl",
+      "ccl"
+    ]
+  },
+  "suggest_pool": [
+    "Common Workflow Language",
+    "Compact",
+    "Component Pascal",
+    "Cool",
+    "CQL",
+    "Crystal",
+    "Csound",
+    "Csound Document",
+    "Csound Score",
+    "Cuda",
+    "CUE",
+    "Curry",
+    "CWeb",
+    "Cycript",
+    "Cypher",
+    "Cython",
+    "D",
+    "Dafny",
+    "Dart",
+    "Daslang",
+    "DataFlex",
+    "DataWeave",
+    "DAX",
+    "DenizenScript",
+    "Device Modeling Language",
+    "Dhall",
+    "DIGITAL Command Language",
+    "DM",
+    "Dockerfile",
+    "Dogescript",
+    "DTrace",
+    "Dune",
+    "Dylan",
+    "E",
+    "Earthly",
+    "EasyCrypt",
+    "eC",
+    "ECL",
+    "ECLiPSe",
+    "EdgeQL",
+    "Eiffel",
+    "Elixir",
+    "Elm",
+    "Elvish",
+    "Elvish Transcript",
+    "Emacs Lisp",
+    "EmberScript",
+    "EQ",
+    "Erlang",
+    "Euphoria",
+    "F#",
+    "F*",
+    "Factor",
+    "Fancy",
+    "Fantom",
+    "Faust",
+    "Fennel",
+    "Filebench WML",
+    "Filterscript",
+    "FIRRTL",
+    "fish",
+    "Flix",
+    "Fluent",
+    "FLUX",
+    "Forth",
+    "Fortran",
+    "Fortran Free Form",
+    "FPP",
+    "FreeBASIC",
+    "FreeMarker",
+    "Frege",
+    "Futhark",
+    "G-code",
+    "Game Maker Language",
+    "GAML",
+    "GAMS",
+    "GAP",
+    "GCC Machine Description",
+    "GDB",
+    "GDScript",
+    "GDShader",
+    "Genero 4gl",
+    "Genie",
+    "Genshi",
+    "Gentoo Ebuild",
+    "Gentoo Eclass",
+    "Gherkin",
+    "Gleam",
+    "Glimmer JS",
+    "Glimmer TS",
+    "GLSL",
+    "Glyph",
+    "Gno",
+    "Gnuplot",
+    "Go",
+    "Golo",
+    "Goose",
+    "Gosu",
+    "Grace",
+    "Grammatical Framework",
+    "Groovy",
+    "Groovy Server Pages",
+    "GSC",
+    "Hack",
+    "Harbour",
+    "Hare",
+    "Haskell",
+    "Haxe",
+    "HCL",
+    "HIP",
+    "HiveQL",
+    "HLASM",
+    "HLSL",
+    "HolyC",
+    "hoon",
+    "Hurl",
+    "Hy",
+    "HyPhy",
+    "IDL",
+    "Idris",
+    "IGOR Pro",
+    "IL Assembly",
+    "ImageJ Macro",
+    "Imba",
+    "ImHex Pattern Language",
+    "Inform 7",
+    "Ink",
+    "Inno Setup",
+    "Io",
+    "Ioke",
+    "Isabelle",
+    "Isabelle ROOT",
+    "ISPC",
+    "J",
+    "Jac",
+    "Jai",
+    "Janet",
+    "Jasmin",
+    "JASS",
+    "Java",
+    "Java Server Pages",
+    "Java Template Engine",
+    "JavaScript",
+    "JavaScript+ERB",
+    "JCL",
+    "JetBrains MPS",
+    "JFlex",
+    "Jison",
+    "Jison Lex",
+    "Jolie",
+    "jq",
+    "JSONiq",
+    "Jsonnet",
+    "Julia",
+    "Julia REPL",
+    "Just",
+    "Kaitai Struct",
+    "KakouneScript",
+    "KCL",
+    "KerboScript",
+    "KerML",
+    "KFramework",
+    "Koka",
+    "KoLmafia ASH",
+    "Kotlin",
+    "KRL",
+    "LabVIEW",
+    "Lambdapi",
+    "Langium",
+    "Lasso",
+    "Lean",
+    "Lean 4",
+    "Leo",
+    "Lex",
+    "LFE",
+    "LigoLANG",
+    "LilyPond",
+    "Limbo",
+    "Linear Programming",
+    "Linker Script",
+    "Liquidsoap",
+    "Literate Agda",
+    "Literate CoffeeScript",
+    "Literate Haskell",
+    "LiveCode Script",
+    "LiveScript",
+    "LLVM",
+    "LLVM TableGen",
+    "Lobster",
+    "Logos",
+    "Logtalk",
+    "LOLCODE",
+    "LookML",
+    "LoomScript",
+    "lsFusion",
+    "LSL",
+    "Lua",
+    "Luau",
+    "Lumerical Script",
+    "M",
+    "M4",
+    "M4Sugar",
+    "Macaulay2",
+    "Makefile",
+    "Mako",
+    "Maple",
+    "Mathematical Programming System",
+    "MATLAB",
+    "Max",
+    "MAXScript",
+    "mcfunction",
+    "Mercury",
+    "Meson",
+    "METAFONT",
+    "Metal",
+    "MetaPost",
+    "MeTTa",
+    "MiniD",
+    "MiniScript",
+    "MiniZinc",
+    "Mint",
+    "Mirah",
+    "mIRC Script",
+    "MLIR",
+    "Modelica",
+    "Modula-2",
+    "Modula-3",
+    "Module Management System",
+    "Mojo",
+    "Monkey",
+    "Monkey C",
+    "Moocode",
+    "MoonBit",
+    "MoonScript",
+    "Motoko",
+    "Motorola 68K Assembly",
+    "Move",
+    "MQL4",
+    "MQL5",
+    "MUF",
+    "mupad",
+    "Myghty",
+    "Nasal",
+    "NASL",
+    "NCL",
+    "Nearley",
+    "Nemerle",
+    "nesC",
+    "NetLinx",
+    "NetLinx+ERB",
+    "NetLogo",
+    "NewLisp",
+    "Nextflow",
+    "Nickel",
+    "Nim",
+    "Nit",
+    "Nix",
+    "NMODL",
+    "Noir",
+    "NSIS",
+    "Nu",
+    "NumPy",
+    "Nushell",
+    "NWScript",
+    "Oberon",
+    "Objective-C",
+    "Objective-C++",
+    "Objective-J",
+    "ObjectScript",
+    "OCaml",
+    "Odin",
+    "Omgrofl",
+    "OMNeT++ MSG",
+    "OMNeT++ NED",
+    "ooc",
+    "Opa",
+    "Opal",
+    "Open Policy Agent",
+    "OpenCL",
+    "OpenEdge ABL",
+    "OpenQASM",
+    "OpenRC runscript",
+    "OpenSCAD",
+    "OverpassQL",
+    "OverPy",
+    "Ox",
+    "Oxygene",
+    "Oz",
+    "P4",
+    "Pact",
+    "Pan",
+    "Papyrus",
+    "Parrot",
+    "Parrot Assembly",
+    "Parrot Internal Representation",
+    "Pascal",
+    "Pawn",
+    "PDDL",
+    "PEG.js",
+    "Pep8",
+    "Perl",
+    "PHP",
+    "PicoLisp",
+    "PigLatin",
+    "Pike",
+    "Pkl",
+    "PL/I",
+    "PLpgSQL",
+    "PLSQL",
+    "PogoScript",
+    "Polar",
+    "Pony",
+    "Portugol",
+    "POV-Ray SDL",
+    "Power Query",
+    "PowerBuilder",
+    "PowerShell",
+    "Praat",
+    "Pro*C",
+    "Processing",
+    "Procfile",
+    "Prolog",
+    "Promela",
+    "Propeller Spin",
+    "Puppet",
+    "PureBasic",
+    "PureScript",
+    "Pyret",
+    "Python",
+    "Python console",
+    "q",
+    "Q#",
+    "QMake",
+    "QML",
+    "Qt Script",
+    "Quake",
+    "QuakeC",
+    "QuickBASIC",
+    "Quint",
+    "R",
+    "Racket",
+    "Ragel",
+    "Raku",
+    "Rascal",
+    "RAScript",
+    "REALbasic",
+    "Reason",
+    "ReasonLIGO",
+    "Rebol",
+    "Red",
+    "Redcode",
+    "Redscript",
+    "Ren'Py",
+    "RenderScript",
+    "ReScript",
+    "REXX",
+    "Rez",
+    "Rhai",
+    "Ring",
+    "RobotFramework",
+    "Roc",
+    "Rocq Prover",
+    "Rouge",
+    "RouterOS Script",
+    "RPC",
+    "RPGLE",
+    "Ruby",
+    "Rust",
+    "Sage",
+    "Sail",
+    "Salt",
+    "SAS",
+    "Scala",
+    "Scenic",
+    "Scheme",
+    "Scilab",
+    "sed",
+    "Self",
+    "ShaderLab",
+    "Shell",
+    "ShellSession",
+    "Shen",
+    "Sieve",
+    "Singularity",
+    "SIP",
+    "Skip",
+    "Skript",
+    "Slang",
+    "Slash",
+    "Slice",
+    "Smali",
+    "Smalltalk",
+    "Smarty",
+    "Smithy",
+    "SmPL",
+    "SMT",
+    "Snakemake",
+    "Solidity",
+    "SourcePawn",
+    "SQF",
+    "SQLPL",
+    "Squirrel",
+    "Stan",
+    "Standard ML",
+    "Starlark",
+    "Stata",
+    "SuperCollider",
+    "SurrealQL",
+    "Sway",
+    "Swift",
+    "SWIG",
+    "SysML",
+    "SystemVerilog",
+    "Tact",
+    "Talon",
+    "Tape",
+    "Tcl",
+    "Tcsh",
+    "Teal",
+    "Terra",
+    "Thrift",
+    "TI Program",
+    "TL-Verilog",
+    "TLA",
+    "Toit",
+    "Tolk",
+    "TSQL",
+    "TSRX",
+    "TSX",
+    "Turing",
+    "TXL",
+    "TypeScript",
+    "TypeSpec",
+    "Typst",
+    "ucode",
+    "Uiua",
+    "Unified Parallel C",
+    "Unix Assembly",
+    "Uno",
+    "UnrealScript",
+    "Untyped Plutus Core",
+    "UrWeb",
+    "V",
+    "Vala",
+    "VBA",
+    "VBScript",
+    "VCL",
+    "Verilog",
+    "Verse",
+    "Veryl",
+    "VHDL",
+    "Vim script",
+    "Vim9 Script",
+    "Visual Basic .NET",
+    "Visual Basic 6.0",
+    "Volt",
+    "Vyper",
+    "WDL",
+    "WebAssembly",
+    "WebIDL",
+    "WESL",
+    "WGSL",
+    "Whiley",
+    "wisp",
+    "Witcher Script",
+    "Wolfram Language",
+    "Wollok",
+    "Wren",
+    "X10",
+    "xBase",
+    "XC",
+    "Xmake",
+    "Xojo",
+    "Xonsh",
+    "XProc",
+    "XQuery",
+    "XS",
+    "XSLT",
+    "Xtend",
+    "Yacc",
+    "YARA",
+    "Yul",
+    "ZAP",
+    "Zeek",
+    "ZenScript",
+    "Zephir",
+    "Zig",
+    "ZIL",
+    "Zimpl"
+  ],
+  "suggest_policy": {
+    "kind": "same_source_holdout",
+    "source": "github-linguist",
+    "rule": "Scope = first N alphabetically of Linguist entries with type:programming; suggest = remaining type:programming languages from the same languages.yml.",
+    "scope_n": 100,
+    "suggest_n": 489,
+    "inventory_n": 589,
+    "ordering": "case_insensitive_alphabetical"
+  },
+  "inventory": [
+    "1C Enterprise",
+    "4D",
+    "ABAP",
+    "ABAP CDS",
     "AGS Script",
     "AIDL",
     "AL",
@@ -594,1935 +1537,6 @@
     "wisp",
     "xBase"
   ],
-  "aliases": {
-    "1C Enterprise": [
-      "bsl",
-      "os"
-    ],
-    "4D": [
-      "4dm"
-    ],
-    "ABAP CDS": [
-      "asddls"
-    ],
-    "AGS Script": [
-      "ags",
-      "asc",
-      "ash"
-    ],
-    "ALGOL": [
-      "alg"
-    ],
-    "AMPL": [
-      "mod"
-    ],
-    "ANTLR": [
-      "g4"
-    ],
-    "APL": [
-      "dyalog",
-      "aplx"
-    ],
-    "ARM Assembly": [
-      "armasm",
-      "s"
-    ],
-    "ASL": [
-      "dsl"
-    ],
-    "ASP.NET": [
-      "aspx",
-      "aspx-vb",
-      "asax",
-      "ascx",
-      "ashx",
-      "asmx"
-    ],
-    "ATS": [
-      "ats2",
-      "dats",
-      "hats",
-      "sats"
-    ],
-    "ActionScript": [
-      "actionscript 3",
-      "actionscript3",
-      "as3",
-      "as"
-    ],
-    "Ada": [
-      "ada95",
-      "ada2005",
-      "adb",
-      "ads"
-    ],
-    "Aiken": [
-      "ak"
-    ],
-    "Alloy": [
-      "als"
-    ],
-    "Alpine Abuild": [
-      "abuild",
-      "apkbuild"
-    ],
-    "AngelScript": [
-      "as"
-    ],
-    "Answer Set Programming": [
-      "lp",
-      "clingo"
-    ],
-    "Apex": [
-      "cls",
-      "trigger"
-    ],
-    "Apollo Guidance Computer": [
-      "agc"
-    ],
-    "AppleScript": [
-      "apples",
-      "osascript",
-      "scpt"
-    ],
-    "ArkTS": [
-      "ets"
-    ],
-    "AspectJ": [
-      "aj"
-    ],
-    "Assembly": [
-      "asm",
-      "nasm",
-      "a51",
-      "i",
-      "inc",
-      "nas"
-    ],
-    "Asymptote": [
-      "asy"
-    ],
-    "Augeas": [
-      "aug"
-    ],
-    "AutoHotkey": [
-      "ahk",
-      "ah1",
-      "ah2",
-      "ahkl"
-    ],
-    "AutoIt": [
-      "au3",
-      "AutoIt3",
-      "AutoItScript"
-    ],
-    "AviSynth": [
-      "avisynth+",
-      "avisynthplus",
-      "avs",
-      "avsplus",
-      "avsi"
-    ],
-    "Awk": [
-      "auk",
-      "gawk",
-      "mawk",
-      "nawk"
-    ],
-    "B (Formal Method)": [
-      "mch"
-    ],
-    "B4X": [
-      "basic for android",
-      "bas"
-    ],
-    "BASIC": [
-      "bas"
-    ],
-    "BBC BASIC": [
-      "bbcbasic",
-      "bas"
-    ],
-    "Ballerina": [
-      "bal"
-    ],
-    "Batchfile": [
-      "bat",
-      "batch",
-      "dosbatch",
-      "winbatch",
-      "cmd"
-    ],
-    "Beef": [
-      "bf"
-    ],
-    "Befunge": [
-      "bf"
-    ],
-    "Bend": [
-      "bend2"
-    ],
-    "Berry": [
-      "be"
-    ],
-    "BibTeX Style": [
-      "bst"
-    ],
-    "Bicep": [
-      "bicepparam"
-    ],
-    "BitBake": [
-      "bb",
-      "bbappend",
-      "bbclass",
-      "inc"
-    ],
-    "BlitzBasic": [
-      "b3d",
-      "blitz3d",
-      "blitzplus",
-      "bplus",
-      "bb",
-      "decls"
-    ],
-    "BlitzMax": [
-      "bmax",
-      "bmx"
-    ],
-    "Bluespec": [
-      "bluespec bsv",
-      "bsv"
-    ],
-    "Bluespec BH": [
-      "bh",
-      "bluespec classic",
-      "bs"
-    ],
-    "Boogie": [
-      "bpl"
-    ],
-    "Brainfuck": [
-      "b",
-      "bf"
-    ],
-    "BrighterScript": [
-      "bs"
-    ],
-    "Brightscript": [
-      "brs"
-    ],
-    "C": [
-      "cats",
-      "h",
-      "h.in",
-      "idc",
-      "tcc"
-    ],
-    "C#": [
-      "csharp",
-      "cake",
-      "cakescript",
-      "cs",
-      "cs.pp",
-      "csx",
-      "linq"
-    ],
-    "C++": [
-      "cpp",
-      "cc",
-      "cp",
-      "cppm"
-    ],
-    "C2hs Haskell": [
-      "c2hs",
-      "chs"
-    ],
-    "CAP CDS": [
-      "cds"
-    ],
-    "CLIPS": [
-      "clp"
-    ],
-    "CLLE": [
-      "control language",
-      "ile cl",
-      "clp"
-    ],
-    "CMake": [
-      "cmake.in"
-    ],
-    "COBOL": [
-      "cob",
-      "cbl",
-      "ccp",
-      "cpy"
-    ],
-    "CWeb": [
-      "w"
-    ],
-    "Cadence": [
-      "cdc"
-    ],
-    "Cairo Zero": [
-      "cairo"
-    ],
-    "CameLIGO": [
-      "mligo"
-    ],
-    "Cangjie": [
-      "cj"
-    ],
-    "Cap'n Proto": [
-      "capnp"
-    ],
-    "CartoCSS": [
-      "Carto",
-      "mss"
-    ],
-    "Chapel": [
-      "chpl"
-    ],
-    "Charity": [
-      "ch"
-    ],
-    "ChucK": [
-      "ck"
-    ],
-    "Clarion": [
-      "clw"
-    ],
-    "Clarity": [
-      "clar"
-    ],
-    "Classic ASP": [
-      "asp"
-    ],
-    "Clean": [
-      "icl",
-      "dcl"
-    ],
-    "Clojure": [
-      "clj",
-      "bb",
-      "boot",
-      "cl2",
-      "cljc"
-    ],
-    "CodeQL": [
-      "ql",
-      "qll"
-    ],
-    "CoffeeScript": [
-      "coffee",
-      "coffee-script",
-      "_coffee",
-      "cake",
-      "cjsx",
-      "coffee.erb"
-    ],
-    "ColdFusion": [
-      "cfm",
-      "cfml",
-      "coldfusion html"
-    ],
-    "ColdFusion CFC": [
-      "cfc"
-    ],
-    "Common Lisp": [
-      "lisp",
-      "asd",
-      "cl",
-      "l",
-      "lsp",
-      "sbcl",
-      "ccl"
-    ],
-    "Common Workflow Language": [
-      "cwl",
-      "cwl-runner"
-    ],
-    "Component Pascal": [
-      "cp",
-      "cps"
-    ],
-    "Cool": [
-      "cl"
-    ],
-    "Crystal": [
-      "cr"
-    ],
-    "Csound": [
-      "csound-orc",
-      "orc",
-      "udo"
-    ],
-    "Csound Document": [
-      "csound-csd",
-      "csd"
-    ],
-    "Csound Score": [
-      "csound-sco",
-      "sco"
-    ],
-    "Cuda": [
-      "cu",
-      "cuh"
-    ],
-    "Cycript": [
-      "cy"
-    ],
-    "Cypher": [
-      "cyp"
-    ],
-    "Cython": [
-      "pyrex",
-      "pyx",
-      "pxd",
-      "pxi"
-    ],
-    "D": [
-      "Dlang",
-      "di"
-    ],
-    "DAX": [
-      "data analysis expressions"
-    ],
-    "DIGITAL Command Language": [
-      "dcl",
-      "com"
-    ],
-    "DM": [
-      "byond"
-    ],
-    "DTrace": [
-      "dtrace-script",
-      "d"
-    ],
-    "Dafny": [
-      "dfy"
-    ],
-    "Daslang": [
-      "das"
-    ],
-    "DataFlex": [
-      "pkg"
-    ],
-    "DataWeave": [
-      "dwl"
-    ],
-    "DenizenScript": [
-      "dsc"
-    ],
-    "Device Modeling Language": [
-      "DML"
-    ],
-    "Dockerfile": [
-      "Containerfile"
-    ],
-    "Dogescript": [
-      "djs"
-    ],
-    "Dylan": [
-      "dyl",
-      "intr",
-      "lid"
-    ],
-    "E": [
-      "rune"
-    ],
-    "ECL": [
-      "eclxml"
-    ],
-    "ECLiPSe": [
-      "ecl"
-    ],
-    "Earthly": [
-      "Earthfile"
-    ],
-    "EasyCrypt": [
-      "ec"
-    ],
-    "EdgeQL": [
-      "esdl"
-    ],
-    "Eiffel": [
-      "e"
-    ],
-    "Elixir": [
-      "ex",
-      "exs"
-    ],
-    "Elvish": [
-      "elv"
-    ],
-    "Emacs Lisp": [
-      "cask",
-      "eask",
-      "elisp",
-      "emacs",
-      "lisp data",
-      "el",
-      "eld",
-      "emacs.desktop"
-    ],
-    "EmberScript": [
-      "em"
-    ],
-    "Erlang": [
-      "erl",
-      "app",
-      "app.src",
-      "es",
-      "escript"
-    ],
-    "Euphoria": [
-      "e",
-      "ex",
-      "eui",
-      "euiw"
-    ],
-    "F#": [
-      "fsharp",
-      "fs",
-      "fsi",
-      "fsx"
-    ],
-    "F*": [
-      "fstar",
-      "fst",
-      "fsti"
-    ],
-    "FIRRTL": [
-      "fir"
-    ],
-    "FLUX": [
-      "fx"
-    ],
-    "FPP": [
-      "fppi"
-    ],
-    "Fancy": [
-      "fy",
-      "fancypack"
-    ],
-    "Fantom": [
-      "fan"
-    ],
-    "Faust": [
-      "dsp"
-    ],
-    "Fennel": [
-      "fnl"
-    ],
-    "Filebench WML": [
-      "f"
-    ],
-    "Filterscript": [
-      "fs"
-    ],
-    "Fluent": [
-      "ftl"
-    ],
-    "Forth": [
-      "fth",
-      "4th",
-      "f",
-      "for"
-    ],
-    "Fortran": [
-      "f",
-      "f77",
-      "for",
-      "fpp"
-    ],
-    "Fortran Free Form": [
-      "f90",
-      "f03",
-      "f08",
-      "f95"
-    ],
-    "FreeBASIC": [
-      "fb",
-      "bi",
-      "bas"
-    ],
-    "FreeMarker": [
-      "ftl",
-      "ftlh"
-    ],
-    "Frege": [
-      "fr"
-    ],
-    "Futhark": [
-      "fut"
-    ],
-    "G-code": [
-      "g",
-      "cnc",
-      "gco",
-      "gcode"
-    ],
-    "GAMS": [
-      "gms"
-    ],
-    "GAP": [
-      "g",
-      "gd",
-      "gi",
-      "tst"
-    ],
-    "GCC Machine Description": [
-      "md"
-    ],
-    "GDB": [
-      "gdbinit"
-    ],
-    "GDScript": [
-      "gd"
-    ],
-    "GDShader": [
-      "gdshaderinc"
-    ],
-    "GLSL": [
-      "fp",
-      "frag",
-      "frg",
-      "fs"
-    ],
-    "GSC": [
-      "csc",
-      "gsh"
-    ],
-    "Game Maker Language": [
-      "gml"
-    ],
-    "Genero 4gl": [
-      "4gl"
-    ],
-    "Genie": [
-      "gs"
-    ],
-    "Genshi": [
-      "xml+genshi",
-      "xml+kid",
-      "kid"
-    ],
-    "Gentoo Ebuild": [
-      "ebuild"
-    ],
-    "Gentoo Eclass": [
-      "eclass"
-    ],
-    "Gherkin": [
-      "cucumber",
-      "feature",
-      "story"
-    ],
-    "Glimmer JS": [
-      "gjs"
-    ],
-    "Glimmer TS": [
-      "gts"
-    ],
-    "Glyph": [
-      "glf"
-    ],
-    "Gno": [
-      "gnolang"
-    ],
-    "Gnuplot": [
-      "gp",
-      "gnu",
-      "p",
-      "plot"
-    ],
-    "Go": [
-      "golang"
-    ],
-    "Gosu": [
-      "gs",
-      "gst",
-      "gsx",
-      "vark"
-    ],
-    "Grammatical Framework": [
-      "gf"
-    ],
-    "Groovy": [
-      "grt",
-      "gtpl",
-      "gvy"
-    ],
-    "Groovy Server Pages": [
-      "gsp",
-      "java server page"
-    ],
-    "HCL": [
-      "HashiCorp Configuration Language",
-      "opentofu",
-      "terraform",
-      "nomad",
-      "tf",
-      "tfvars",
-      "tofu"
-    ],
-    "HLASM": [
-      "asm"
-    ],
-    "HLSL": [
-      "cginc",
-      "fx",
-      "fxh",
-      "hlsli"
-    ],
-    "Hack": [
-      "hh",
-      "hhi",
-      "php"
-    ],
-    "Harbour": [
-      "hb"
-    ],
-    "Hare": [
-      "ha"
-    ],
-    "Haskell": [
-      "hs",
-      "hs-boot",
-      "hsc",
-      "runghc",
-      "runhaskell",
-      "runhugs"
-    ],
-    "Haxe": [
-      "hx",
-      "hxsl"
-    ],
-    "HiveQL": [
-      "q",
-      "hql"
-    ],
-    "HolyC": [
-      "hc"
-    ],
-    "Hy": [
-      "hylang"
-    ],
-    "HyPhy": [
-      "bf"
-    ],
-    "IDL": [
-      "pro",
-      "dlm"
-    ],
-    "IGOR Pro": [
-      "igor",
-      "igorpro",
-      "ipf"
-    ],
-    "IL Assembly": [
-      "ilasm",
-      "msil",
-      "il"
-    ],
-    "Idris": [
-      "idr",
-      "lidr"
-    ],
-    "ImHex Pattern Language": [
-      "ImHex",
-      "ImHexPatternLanguage",
-      "imhexpl",
-      "hexpat"
-    ],
-    "ImageJ Macro": [
-      "ijm"
-    ],
-    "Inform 7": [
-      "i7",
-      "inform7",
-      "ni",
-      "i7x"
-    ],
-    "Inno Setup": [
-      "iss",
-      "isl"
-    ],
-    "Ioke": [
-      "ik"
-    ],
-    "Isabelle": [
-      "thy"
-    ],
-    "J": [
-      "ijs",
-      "jconsole"
-    ],
-    "JASS": [
-      "jass2",
-      "j"
-    ],
-    "JFlex": [
-      "flex"
-    ],
-    "JSONiq": [
-      "jq"
-    ],
-    "Jasmin": [
-      "j"
-    ],
-    "Java": [
-      "jav",
-      "jsh"
-    ],
-    "Java Server Pages": [
-      "jsp",
-      "tag"
-    ],
-    "Java Template Engine": [
-      "jte"
-    ],
-    "JavaScript": [
-      "js",
-      "node",
-      "_js",
-      "bones",
-      "cjs",
-      "es",
-      "bun",
-      "chakra",
-      "d8"
-    ],
-    "JavaScript+ERB": [
-      "js.erb"
-    ],
-    "JetBrains MPS": [
-      "mps",
-      "mpl",
-      "msd"
-    ],
-    "Jison Lex": [
-      "jisonlex"
-    ],
-    "Jolie": [
-      "ol",
-      "iol"
-    ],
-    "Jsonnet": [
-      "libsonnet"
-    ],
-    "Julia": [
-      "jl"
-    ],
-    "Just": [
-      "Justfile"
-    ],
-    "KCL": [
-      "k"
-    ],
-    "KFramework": [
-      "k"
-    ],
-    "Kaitai Struct": [
-      "ksy"
-    ],
-    "KakouneScript": [
-      "kak",
-      "kakscript"
-    ],
-    "KerboScript": [
-      "ks"
-    ],
-    "KoLmafia ASH": [
-      "ash"
-    ],
-    "Koka": [
-      "kk"
-    ],
-    "Kotlin": [
-      "kt",
-      "ktm",
-      "kts"
-    ],
-    "LLVM": [
-      "ll"
-    ],
-    "LLVM TableGen": [
-      "tablegen",
-      "td"
-    ],
-    "LOLCODE": [
-      "lol"
-    ],
-    "LSL": [
-      "lslp"
-    ],
-    "LabVIEW": [
-      "lvproj",
-      "lvclass",
-      "lvlib"
-    ],
-    "Lambdapi": [
-      "lp"
-    ],
-    "Lasso": [
-      "lassoscript",
-      "las",
-      "lasso8",
-      "lasso9"
-    ],
-    "Lean": [
-      "hlean"
-    ],
-    "Lean 4": [
-      "lean4",
-      "lean"
-    ],
-    "Lex": [
-      "flex",
-      "l"
-    ],
-    "LigoLANG": [
-      "ligo"
-    ],
-    "LilyPond": [
-      "ly",
-      "ily"
-    ],
-    "Limbo": [
-      "b",
-      "m"
-    ],
-    "Linear Programming": [
-      "lp"
-    ],
-    "Linker Script": [
-      "ld",
-      "lds",
-      "x"
-    ],
-    "Liquidsoap": [
-      "liq"
-    ],
-    "Literate Agda": [
-      "lagda"
-    ],
-    "Literate CoffeeScript": [
-      "litcoffee",
-      "coffee.md"
-    ],
-    "Literate Haskell": [
-      "lhaskell",
-      "lhs"
-    ],
-    "LiveCode Script": [
-      "livecodescript"
-    ],
-    "LiveScript": [
-      "live-script",
-      "ls",
-      "_ls"
-    ],
-    "Logos": [
-      "xm",
-      "x",
-      "xi"
-    ],
-    "Logtalk": [
-      "lgt"
-    ],
-    "LookML": [
-      "lkml"
-    ],
-    "LoomScript": [
-      "ls"
-    ],
-    "Lua": [
-      "fcgi",
-      "nse",
-      "p8",
-      "pd_lua",
-      "luajit"
-    ],
-    "Lumerical Script": [
-      "lsf"
-    ],
-    "M": [
-      "mumps"
-    ],
-    "M4": [
-      "mc"
-    ],
-    "M4Sugar": [
-      "autoconf",
-      "m4"
-    ],
-    "MATLAB": [
-      "octave",
-      "m"
-    ],
-    "MAXScript": [
-      "ms",
-      "mcr"
-    ],
-    "METAFONT": [
-      "mf"
-    ],
-    "MQL4": [
-      "mq4",
-      "mqh"
-    ],
-    "MQL5": [
-      "mq5",
-      "mqh"
-    ],
-    "MUF": [
-      "m"
-    ],
-    "Macaulay2": [
-      "m2"
-    ],
-    "Makefile": [
-      "bsdmake",
-      "make",
-      "mf",
-      "mak",
-      "d",
-      "mk"
-    ],
-    "Mako": [
-      "mao"
-    ],
-    "Maple": [
-      "mpl"
-    ],
-    "Mathematical Programming System": [
-      "mps"
-    ],
-    "Max": [
-      "max/msp",
-      "maxmsp",
-      "maxpat",
-      "maxhelp",
-      "maxproj",
-      "mxt",
-      "pat"
-    ],
-    "Mercury": [
-      "m",
-      "moo",
-      "mmi"
-    ],
-    "MetaPost": [
-      "mp"
-    ],
-    "MiniScript": [
-      "ms"
-    ],
-    "MiniZinc": [
-      "mzn"
-    ],
-    "Mirah": [
-      "druby",
-      "duby"
-    ],
-    "Modelica": [
-      "mo"
-    ],
-    "Modula-2": [
-      "mod"
-    ],
-    "Modula-3": [
-      "i3",
-      "ig",
-      "m3",
-      "mg"
-    ],
-    "Module Management System": [
-      "mms",
-      "mmk"
-    ],
-    "Monkey": [
-      "monkey2"
-    ],
-    "Monkey C": [
-      "mc"
-    ],
-    "Moocode": [
-      "moo"
-    ],
-    "MoonBit": [
-      "mbt"
-    ],
-    "MoonScript": [
-      "moon"
-    ],
-    "Motoko": [
-      "mo"
-    ],
-    "Motorola 68K Assembly": [
-      "m68k",
-      "asm",
-      "i",
-      "inc",
-      "s",
-      "x68"
-    ],
-    "Myghty": [
-      "myt"
-    ],
-    "NASL": [
-      "inc"
-    ],
-    "NMODL": [
-      "mod"
-    ],
-    "NSIS": [
-      "nsi",
-      "nsh"
-    ],
-    "NWScript": [
-      "nss"
-    ],
-    "Nasal": [
-      "nas"
-    ],
-    "Nearley": [
-      "ne"
-    ],
-    "Nemerle": [
-      "n"
-    ],
-    "NetLinx": [
-      "axs",
-      "axi"
-    ],
-    "NetLinx+ERB": [
-      "axs.erb",
-      "axi.erb"
-    ],
-    "NetLogo": [
-      "nlogo"
-    ],
-    "NewLisp": [
-      "nl",
-      "lisp",
-      "lsp"
-    ],
-    "Nextflow": [
-      "nf"
-    ],
-    "Nickel": [
-      "ncl"
-    ],
-    "Nim": [
-      "nim.cfg",
-      "nimble",
-      "nimrod",
-      "nims"
-    ],
-    "Nix": [
-      "nixos"
-    ],
-    "Noir": [
-      "nargo",
-      "nr"
-    ],
-    "Nu": [
-      "nush"
-    ],
-    "NumPy": [
-      "numpyw",
-      "numsc"
-    ],
-    "Nushell": [
-      "nu-script",
-      "nushell-script",
-      "nu"
-    ],
-    "OCaml": [
-      "ml",
-      "eliom",
-      "eliomi",
-      "ml4",
-      "mli",
-      "ocamlrun",
-      "ocamlscript"
-    ],
-    "OMNeT++ MSG": [
-      "omnetpp-msg",
-      "msg"
-    ],
-    "OMNeT++ NED": [
-      "omnetpp-ned",
-      "ned"
-    ],
-    "Oberon": [
-      "ob2"
-    ],
-    "ObjectScript": [
-      "cls"
-    ],
-    "Objective-C": [
-      "obj-c",
-      "objc",
-      "objectivec",
-      "m",
-      "h"
-    ],
-    "Objective-C++": [
-      "obj-c++",
-      "objc++",
-      "objectivec++",
-      "mm"
-    ],
-    "Objective-J": [
-      "obj-j",
-      "objectivej",
-      "objj",
-      "j",
-      "sj"
-    ],
-    "Odin": [
-      "odinlang",
-      "odin-lang"
-    ],
-    "Open Policy Agent": [
-      "rego"
-    ],
-    "OpenCL": [
-      "cl"
-    ],
-    "OpenEdge ABL": [
-      "progress",
-      "openedge",
-      "abl",
-      "p",
-      "cls",
-      "w"
-    ],
-    "OpenQASM": [
-      "qasm"
-    ],
-    "OpenRC runscript": [
-      "openrc",
-      "openrc-run"
-    ],
-    "OpenSCAD": [
-      "scad"
-    ],
-    "OverPy": [
-      "opy"
-    ],
-    "Ox": [
-      "oxh",
-      "oxo"
-    ],
-    "PEG.js": [
-      "pegjs",
-      "peggy"
-    ],
-    "PHP": [
-      "inc",
-      "aw",
-      "ctp",
-      "fcgi"
-    ],
-    "PL/I": [
-      "pl1",
-      "pli"
-    ],
-    "PLSQL": [
-      "pls",
-      "bdy",
-      "ddl",
-      "fnc",
-      "pck"
-    ],
-    "PLpgSQL": [
-      "pgsql",
-      "sql"
-    ],
-    "POV-Ray SDL": [
-      "pov-ray",
-      "povray",
-      "pov",
-      "inc"
-    ],
-    "Papyrus": [
-      "psc"
-    ],
-    "Parrot Assembly": [
-      "pasm",
-      "parrot"
-    ],
-    "Parrot Internal Representation": [
-      "pir",
-      "parrot"
-    ],
-    "Pascal": [
-      "delphi",
-      "objectpascal",
-      "pas",
-      "dfm",
-      "dpr",
-      "inc",
-      "lpr",
-      "instantfpc"
-    ],
-    "Pawn": [
-      "pwn",
-      "inc",
-      "sma"
-    ],
-    "Pep8": [
-      "pep"
-    ],
-    "Perl": [
-      "cperl",
-      "pl",
-      "al",
-      "cgi",
-      "fcgi"
-    ],
-    "PicoLisp": [
-      "l",
-      "pil"
-    ],
-    "PigLatin": [
-      "pig"
-    ],
-    "Pike": [
-      "pmod"
-    ],
-    "PogoScript": [
-      "pogo"
-    ],
-    "Portugol": [
-      "por"
-    ],
-    "Power Query": [
-      "powerquery",
-      "m language",
-      "m formula language",
-      "pq"
-    ],
-    "PowerBuilder": [
-      "pbt",
-      "sra",
-      "sru",
-      "srw"
-    ],
-    "PowerShell": [
-      "posh",
-      "pwsh",
-      "ps1",
-      "psd1",
-      "psm1"
-    ],
-    "Pro*C": [
-      "pc"
-    ],
-    "Processing": [
-      "pde"
-    ],
-    "Prolog": [
-      "pl",
-      "plt",
-      "pro",
-      "yap",
-      "swipl"
-    ],
-    "Promela": [
-      "pml"
-    ],
-    "Propeller Spin": [
-      "spin"
-    ],
-    "Puppet": [
-      "pp"
-    ],
-    "PureBasic": [
-      "pb",
-      "pbi"
-    ],
-    "PureScript": [
-      "purs"
-    ],
-    "Pyret": [
-      "arr"
-    ],
-    "Python": [
-      "py",
-      "py3",
-      "python3",
-      "rusthon",
-      "cgi",
-      "fcgi",
-      "gyp",
-      "gypi",
-      "python2"
-    ],
-    "Python console": [
-      "pycon"
-    ],
-    "Q#": [
-      "qsharp",
-      "qs"
-    ],
-    "QML": [
-      "qbs"
-    ],
-    "QMake": [
-      "pro",
-      "pri"
-    ],
-    "Qt Script": [
-      "qs"
-    ],
-    "QuakeC": [
-      "qc"
-    ],
-    "QuickBASIC": [
-      "qb",
-      "qbasic",
-      "qb64",
-      "classic qbasic",
-      "classic quickbasic",
-      "bas",
-      "bi"
-    ],
-    "Quint": [
-      "qnt"
-    ],
-    "R": [
-      "Rscript",
-      "splus",
-      "rd",
-      "rhistory",
-      "rsx"
-    ],
-    "REALbasic": [
-      "rbbas",
-      "rbfrm",
-      "rbmnu",
-      "rbres",
-      "rbtbar"
-    ],
-    "REXX": [
-      "arexx",
-      "pprx",
-      "rex",
-      "regina"
-    ],
-    "RPC": [
-      "rpcgen",
-      "oncrpc",
-      "xdr",
-      "x"
-    ],
-    "RPGLE": [
-      "ile rpg",
-      "sqlrpgle"
-    ],
-    "Racket": [
-      "rkt",
-      "rktd",
-      "rktl",
-      "scrbl"
-    ],
-    "Ragel": [
-      "ragel-rb",
-      "ragel-ruby",
-      "rl"
-    ],
-    "Raku": [
-      "perl6",
-      "perl-6",
-      "6pl",
-      "6pm",
-      "nqp",
-      "p6",
-      "p6l",
-      "rakudo"
-    ],
-    "Rascal": [
-      "rsc"
-    ],
-    "ReScript": [
-      "res",
-      "resi",
-      "ocaml"
-    ],
-    "Reason": [
-      "re",
-      "rei"
-    ],
-    "ReasonLIGO": [
-      "religo"
-    ],
-    "Rebol": [
-      "reb",
-      "r",
-      "r2",
-      "r3"
-    ],
-    "Red": [
-      "red/system",
-      "reds"
-    ],
-    "Redcode": [
-      "cw"
-    ],
-    "Redscript": [
-      "reds"
-    ],
-    "Ren'Py": [
-      "renpy",
-      "rpy"
-    ],
-    "RenderScript": [
-      "rs",
-      "rsh"
-    ],
-    "Rez": [
-      "r"
-    ],
-    "RobotFramework": [
-      "robot",
-      "resource"
-    ],
-    "Rocq Prover": [
-      "coq",
-      "rocq",
-      "v"
-    ],
-    "Rouge": [
-      "rg"
-    ],
-    "RouterOS Script": [
-      "rsc",
-      "RouterOS"
-    ],
-    "Ruby": [
-      "jruby",
-      "macruby",
-      "rake",
-      "rb",
-      "rbx",
-      "builder",
-      "eye",
-      "fcgi",
-      "gemspec"
-    ],
-    "Rust": [
-      "rs",
-      "rs.in",
-      "rust-script"
-    ],
-    "SMT": [
-      "smt2",
-      "z3",
-      "boolector",
-      "cvc4",
-      "mathsat5"
-    ],
-    "SQF": [
-      "hqf"
-    ],
-    "SQLPL": [
-      "sql",
-      "db2"
-    ],
-    "SWIG": [
-      "i",
-      "swg"
-    ],
-    "Sage": [
-      "sagews"
-    ],
-    "Salt": [
-      "saltstack",
-      "saltstate",
-      "sls"
-    ],
-    "Scala": [
-      "kojo",
-      "mill",
-      "sbt",
-      "sc"
-    ],
-    "Scheme": [
-      "scm",
-      "sch",
-      "sld",
-      "sls",
-      "sps",
-      "guile",
-      "bigloo"
-    ],
-    "Scilab": [
-      "sci",
-      "sce",
-      "tst"
-    ],
-    "ShaderLab": [
-      "shader"
-    ],
-    "Shell": [
-      "sh",
-      "shell-script",
-      "bash",
-      "zsh",
-      "envrc",
-      "bats",
-      "cgi",
-      "command",
-      "ash",
-      "dash"
-    ],
-    "ShellSession": [
-      "bash session",
-      "console",
-      "sh-session"
-    ],
-    "Skip": [
-      "sk"
-    ],
-    "Skript": [
-      "sk"
-    ],
-    "Slash": [
-      "sl"
-    ],
-    "Slice": [
-      "ice"
-    ],
-    "SmPL": [
-      "coccinelle",
-      "cocci"
-    ],
-    "Smalltalk": [
-      "squeak",
-      "st",
-      "cs"
-    ],
-    "Smarty": [
-      "tpl"
-    ],
-    "Snakemake": [
-      "snakefile",
-      "smk"
-    ],
-    "Solidity": [
-      "sol"
-    ],
-    "SourcePawn": [
-      "sourcemod",
-      "sp",
-      "inc"
-    ],
-    "Squirrel": [
-      "nut"
-    ],
-    "Standard ML": [
-      "sml",
-      "ml",
-      "fun",
-      "sig"
-    ],
-    "Starlark": [
-      "bazel",
-      "bzl",
-      "MODULE.bazel",
-      "star"
-    ],
-    "Stata": [
-      "do",
-      "ado",
-      "doh",
-      "ihlp",
-      "mata"
-    ],
-    "SuperCollider": [
-      "sc",
-      "scd",
-      "sclang",
-      "scsynth"
-    ],
-    "SurrealQL": [
-      "surql"
-    ],
-    "Sway": [
-      "sw"
-    ],
-    "SysML": [
-      "sysmlv2",
-      "sysml2"
-    ],
-    "SystemVerilog": [
-      "sv",
-      "svh",
-      "vh"
-    ],
-    "TI Program": [
-      "8xp",
-      "8xp.txt"
-    ],
-    "TL-Verilog": [
-      "tlv"
-    ],
-    "TSQL": [
-      "sql"
-    ],
-    "TSX": [
-      "typescriptreact"
-    ],
-    "Tape": [
-      "vhs"
-    ],
-    "Tcl": [
-      "sdc",
-      "xdc",
-      "adp",
-      "tcl.in",
-      "tm",
-      "tclsh",
-      "wish"
-    ],
-    "Tcsh": [
-      "csh"
-    ],
-    "Teal": [
-      "tl"
-    ],
-    "Terra": [
-      "t",
-      "lua"
-    ],
-    "Turing": [
-      "t",
-      "tu"
-    ],
-    "TypeScript": [
-      "ts",
-      "cts",
-      "mts",
-      "bun",
-      "deno",
-      "ts-node"
-    ],
-    "TypeSpec": [
-      "tsp"
-    ],
-    "Typst": [
-      "typ"
-    ],
-    "Uiua": [
-      "ua"
-    ],
-    "Unified Parallel C": [
-      "upc"
-    ],
-    "Unix Assembly": [
-      "gas",
-      "gnu asm",
-      "unix asm",
-      "s",
-      "ms"
-    ],
-    "UnrealScript": [
-      "uc"
-    ],
-    "Untyped Plutus Core": [
-      "uplc"
-    ],
-    "UrWeb": [
-      "Ur/Web",
-      "Ur",
-      "urs"
-    ],
-    "V": [
-      "vlang"
-    ],
-    "VBA": [
-      "visual basic for applications",
-      "bas",
-      "cls",
-      "frm"
-    ],
-    "VBScript": [
-      "vbs"
-    ],
-    "VHDL": [
-      "vhd",
-      "vhf",
-      "vhi",
-      "vho"
-    ],
-    "Vala": [
-      "vapi"
-    ],
-    "Verilog": [
-      "v",
-      "veo"
-    ],
-    "Vim script": [
-      "vim",
-      "viml",
-      "nvim",
-      "vimscript",
-      "vba",
-      "vimrc",
-      "vmb"
-    ],
-    "Vim9 Script": [
-      "vim9",
-      "vim9script",
-      "vim"
-    ],
-    "Visual Basic .NET": [
-      "visual basic",
-      "vbnet",
-      "vb .net",
-      "vb.net",
-      "vb",
-      "vbhtml"
-    ],
-    "Visual Basic 6.0": [
-      "vb6",
-      "vb 6",
-      "visual basic 6",
-      "visual basic classic",
-      "classic visual basic",
-      "bas",
-      "cls",
-      "ctl",
-      "Dsr",
-      "frm"
-    ],
-    "Vyper": [
-      "vy"
-    ],
-    "WDL": [
-      "Workflow Description Language"
-    ],
-    "WebAssembly": [
-      "wast",
-      "wasm",
-      "wat"
-    ],
-    "Witcher Script": [
-      "ws"
-    ],
-    "Wolfram Language": [
-      "mathematica",
-      "mma",
-      "wolfram",
-      "wolfram lang",
-      "wl",
-      "cdf",
-      "m",
-      "ma",
-      "mt",
-      "WolframKernel",
-      "wolframscript"
-    ],
-    "Wollok": [
-      "wlk"
-    ],
-    "Wren": [
-      "wrenlang"
-    ],
-    "X10": [
-      "xten"
-    ],
-    "XProc": [
-      "xpl"
-    ],
-    "XQuery": [
-      "xq",
-      "xql",
-      "xqm",
-      "xqy"
-    ],
-    "XSLT": [
-      "xsl"
-    ],
-    "Xojo": [
-      "xojo_code",
-      "xojo_menu",
-      "xojo_report",
-      "xojo_script",
-      "xojo_toolbar"
-    ],
-    "Xonsh": [
-      "xsh"
-    ],
-    "YARA": [
-      "yar"
-    ],
-    "Yacc": [
-      "y",
-      "yy"
-    ],
-    "ZAP": [
-      "xzap"
-    ],
-    "ZIL": [
-      "mud"
-    ],
-    "Zeek": [
-      "bro"
-    ],
-    "ZenScript": [
-      "zs"
-    ],
-    "Zephir": [
-      "zep"
-    ],
-    "Zig": [
-      "zig.zon"
-    ],
-    "Zimpl": [
-      "zmpl",
-      "zpl"
-    ],
-    "eC": [
-      "eh"
-    ],
-    "jq": [
-      "gojq",
-      "jaq"
-    ],
-    "lsFusion": [
-      "lsf"
-    ],
-    "mIRC Script": [
-      "mrc"
-    ],
-    "mupad": [
-      "mu"
-    ],
-    "nesC": [
-      "nc"
-    ],
-    "sed": [
-      "gsed",
-      "minised"
-    ],
-    "ucode": [
-      "uc"
-    ],
-    "xBase": [
-      "advpl",
-      "clipper",
-      "foxpro",
-      "prg",
-      "ch",
-      "prw"
-    ]
-  },
   "decline_pool": [
     "2-Dimensional Array",
     "ABNF",
@@ -2726,7 +1740,9 @@
     "STEP"
   ],
   "meta": {
-    "n_programming": 589,
+    "n_canonicals": 100,
+    "n_suggest": 489,
+    "n_inventory": 589,
     "n_decline": 200
   }
 }

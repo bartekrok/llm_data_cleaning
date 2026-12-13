@@ -4,6 +4,258 @@
     "pubchem-elements"
   ],
   "canonicals": [
+    "Actinium",
+    "Aluminum",
+    "Americium",
+    "Antimony",
+    "Argon",
+    "Arsenic",
+    "Astatine",
+    "Barium",
+    "Berkelium",
+    "Beryllium",
+    "Bismuth",
+    "Bohrium",
+    "Boron",
+    "Bromine",
+    "Cadmium",
+    "Calcium",
+    "Californium",
+    "Carbon",
+    "Cerium",
+    "Cesium",
+    "Chlorine",
+    "Chromium",
+    "Cobalt",
+    "Copernicium",
+    "Copper",
+    "Curium",
+    "Darmstadtium",
+    "Dubnium",
+    "Dysprosium",
+    "Einsteinium",
+    "Erbium",
+    "Europium",
+    "Fermium",
+    "Flerovium",
+    "Fluorine",
+    "Francium",
+    "Gadolinium",
+    "Gallium",
+    "Germanium"
+  ],
+  "aliases": {
+    "Beryllium": [
+      "Be"
+    ],
+    "Boron": [
+      "B"
+    ],
+    "Carbon": [
+      "C"
+    ],
+    "Fluorine": [
+      "F"
+    ],
+    "Aluminum": [
+      "Al",
+      "Aluminium"
+    ],
+    "Chlorine": [
+      "Cl"
+    ],
+    "Argon": [
+      "Ar"
+    ],
+    "Calcium": [
+      "Ca"
+    ],
+    "Chromium": [
+      "Cr"
+    ],
+    "Cobalt": [
+      "Co"
+    ],
+    "Copper": [
+      "Cu"
+    ],
+    "Gallium": [
+      "Ga"
+    ],
+    "Germanium": [
+      "Ge"
+    ],
+    "Arsenic": [
+      "As"
+    ],
+    "Bromine": [
+      "Br"
+    ],
+    "Cadmium": [
+      "Cd"
+    ],
+    "Antimony": [
+      "Sb"
+    ],
+    "Cesium": [
+      "Cs",
+      "Caesium"
+    ],
+    "Barium": [
+      "Ba"
+    ],
+    "Cerium": [
+      "Ce"
+    ],
+    "Europium": [
+      "Eu"
+    ],
+    "Gadolinium": [
+      "Gd"
+    ],
+    "Dysprosium": [
+      "Dy"
+    ],
+    "Erbium": [
+      "Er"
+    ],
+    "Bismuth": [
+      "Bi"
+    ],
+    "Astatine": [
+      "At"
+    ],
+    "Francium": [
+      "Fr"
+    ],
+    "Actinium": [
+      "Ac"
+    ],
+    "Americium": [
+      "Am"
+    ],
+    "Curium": [
+      "Cm"
+    ],
+    "Berkelium": [
+      "Bk"
+    ],
+    "Californium": [
+      "Cf"
+    ],
+    "Einsteinium": [
+      "Es"
+    ],
+    "Fermium": [
+      "Fm"
+    ],
+    "Dubnium": [
+      "Db"
+    ],
+    "Bohrium": [
+      "Bh"
+    ],
+    "Darmstadtium": [
+      "Ds"
+    ],
+    "Copernicium": [
+      "Cn"
+    ],
+    "Flerovium": [
+      "Fl"
+    ]
+  },
+  "suggest_pool": [
+    "Gold",
+    "Hafnium",
+    "Hassium",
+    "Helium",
+    "Holmium",
+    "Hydrogen",
+    "Indium",
+    "Iodine",
+    "Iridium",
+    "Iron",
+    "Krypton",
+    "Lanthanum",
+    "Lawrencium",
+    "Lead",
+    "Lithium",
+    "Livermorium",
+    "Lutetium",
+    "Magnesium",
+    "Manganese",
+    "Meitnerium",
+    "Mendelevium",
+    "Mercury",
+    "Molybdenum",
+    "Moscovium",
+    "Neodymium",
+    "Neon",
+    "Neptunium",
+    "Nickel",
+    "Nihonium",
+    "Niobium",
+    "Nitrogen",
+    "Nobelium",
+    "Oganesson",
+    "Osmium",
+    "Oxygen",
+    "Palladium",
+    "Phosphorus",
+    "Platinum",
+    "Plutonium",
+    "Polonium",
+    "Potassium",
+    "Praseodymium",
+    "Promethium",
+    "Protactinium",
+    "Radium",
+    "Radon",
+    "Rhenium",
+    "Rhodium",
+    "Roentgenium",
+    "Rubidium",
+    "Ruthenium",
+    "Rutherfordium",
+    "Samarium",
+    "Scandium",
+    "Seaborgium",
+    "Selenium",
+    "Silicon",
+    "Silver",
+    "Sodium",
+    "Strontium",
+    "Sulfur",
+    "Tantalum",
+    "Technetium",
+    "Tellurium",
+    "Tennessine",
+    "Terbium",
+    "Thallium",
+    "Thorium",
+    "Thulium",
+    "Tin",
+    "Titanium",
+    "Tungsten",
+    "Uranium",
+    "Vanadium",
+    "Xenon",
+    "Ytterbium",
+    "Yttrium",
+    "Zinc",
+    "Zirconium"
+  ],
+  "suggest_policy": {
+    "kind": "same_source_holdout",
+    "source": "pubchem-elements",
+    "rule": "Scope = first N alphabetically from PubChem periodic-table element names; suggest = remaining real elements from the same PubChem table.",
+    "scope_n": 39,
+    "suggest_n": 79,
+    "inventory_n": 118,
+    "ordering": "case_insensitive_alphabetical"
+  },
+  "inventory": [
     "Hydrogen",
     "Helium",
     "Lithium",
@@ -123,366 +375,9 @@
     "Tennessine",
     "Oganesson"
   ],
-  "aliases": {
-    "Hydrogen": [
-      "H"
-    ],
-    "Helium": [
-      "He"
-    ],
-    "Lithium": [
-      "Li"
-    ],
-    "Beryllium": [
-      "Be"
-    ],
-    "Boron": [
-      "B"
-    ],
-    "Carbon": [
-      "C"
-    ],
-    "Nitrogen": [
-      "N"
-    ],
-    "Oxygen": [
-      "O"
-    ],
-    "Fluorine": [
-      "F"
-    ],
-    "Neon": [
-      "Ne"
-    ],
-    "Sodium": [
-      "Na"
-    ],
-    "Magnesium": [
-      "Mg"
-    ],
-    "Aluminum": [
-      "Al",
-      "Aluminium"
-    ],
-    "Silicon": [
-      "Si"
-    ],
-    "Phosphorus": [
-      "P"
-    ],
-    "Sulfur": [
-      "S",
-      "Sulphur"
-    ],
-    "Chlorine": [
-      "Cl"
-    ],
-    "Argon": [
-      "Ar"
-    ],
-    "Potassium": [
-      "K"
-    ],
-    "Calcium": [
-      "Ca"
-    ],
-    "Scandium": [
-      "Sc"
-    ],
-    "Titanium": [
-      "Ti"
-    ],
-    "Vanadium": [
-      "V"
-    ],
-    "Chromium": [
-      "Cr"
-    ],
-    "Manganese": [
-      "Mn"
-    ],
-    "Iron": [
-      "Fe"
-    ],
-    "Cobalt": [
-      "Co"
-    ],
-    "Nickel": [
-      "Ni"
-    ],
-    "Copper": [
-      "Cu"
-    ],
-    "Zinc": [
-      "Zn"
-    ],
-    "Gallium": [
-      "Ga"
-    ],
-    "Germanium": [
-      "Ge"
-    ],
-    "Arsenic": [
-      "As"
-    ],
-    "Selenium": [
-      "Se"
-    ],
-    "Bromine": [
-      "Br"
-    ],
-    "Krypton": [
-      "Kr"
-    ],
-    "Rubidium": [
-      "Rb"
-    ],
-    "Strontium": [
-      "Sr"
-    ],
-    "Yttrium": [
-      "Y"
-    ],
-    "Zirconium": [
-      "Zr"
-    ],
-    "Niobium": [
-      "Nb"
-    ],
-    "Molybdenum": [
-      "Mo"
-    ],
-    "Technetium": [
-      "Tc"
-    ],
-    "Ruthenium": [
-      "Ru"
-    ],
-    "Rhodium": [
-      "Rh"
-    ],
-    "Palladium": [
-      "Pd"
-    ],
-    "Silver": [
-      "Ag"
-    ],
-    "Cadmium": [
-      "Cd"
-    ],
-    "Indium": [
-      "In"
-    ],
-    "Tin": [
-      "Sn"
-    ],
-    "Antimony": [
-      "Sb"
-    ],
-    "Tellurium": [
-      "Te"
-    ],
-    "Iodine": [
-      "I"
-    ],
-    "Xenon": [
-      "Xe"
-    ],
-    "Cesium": [
-      "Cs",
-      "Caesium"
-    ],
-    "Barium": [
-      "Ba"
-    ],
-    "Lanthanum": [
-      "La"
-    ],
-    "Cerium": [
-      "Ce"
-    ],
-    "Praseodymium": [
-      "Pr"
-    ],
-    "Neodymium": [
-      "Nd"
-    ],
-    "Promethium": [
-      "Pm"
-    ],
-    "Samarium": [
-      "Sm"
-    ],
-    "Europium": [
-      "Eu"
-    ],
-    "Gadolinium": [
-      "Gd"
-    ],
-    "Terbium": [
-      "Tb"
-    ],
-    "Dysprosium": [
-      "Dy"
-    ],
-    "Holmium": [
-      "Ho"
-    ],
-    "Erbium": [
-      "Er"
-    ],
-    "Thulium": [
-      "Tm"
-    ],
-    "Ytterbium": [
-      "Yb"
-    ],
-    "Lutetium": [
-      "Lu"
-    ],
-    "Hafnium": [
-      "Hf"
-    ],
-    "Tantalum": [
-      "Ta"
-    ],
-    "Tungsten": [
-      "W"
-    ],
-    "Rhenium": [
-      "Re"
-    ],
-    "Osmium": [
-      "Os"
-    ],
-    "Iridium": [
-      "Ir"
-    ],
-    "Platinum": [
-      "Pt"
-    ],
-    "Gold": [
-      "Au"
-    ],
-    "Mercury": [
-      "Hg"
-    ],
-    "Thallium": [
-      "Tl"
-    ],
-    "Lead": [
-      "Pb"
-    ],
-    "Bismuth": [
-      "Bi"
-    ],
-    "Polonium": [
-      "Po"
-    ],
-    "Astatine": [
-      "At"
-    ],
-    "Radon": [
-      "Rn"
-    ],
-    "Francium": [
-      "Fr"
-    ],
-    "Radium": [
-      "Ra"
-    ],
-    "Actinium": [
-      "Ac"
-    ],
-    "Thorium": [
-      "Th"
-    ],
-    "Protactinium": [
-      "Pa"
-    ],
-    "Uranium": [
-      "U"
-    ],
-    "Neptunium": [
-      "Np"
-    ],
-    "Plutonium": [
-      "Pu"
-    ],
-    "Americium": [
-      "Am"
-    ],
-    "Curium": [
-      "Cm"
-    ],
-    "Berkelium": [
-      "Bk"
-    ],
-    "Californium": [
-      "Cf"
-    ],
-    "Einsteinium": [
-      "Es"
-    ],
-    "Fermium": [
-      "Fm"
-    ],
-    "Mendelevium": [
-      "Md"
-    ],
-    "Nobelium": [
-      "No"
-    ],
-    "Lawrencium": [
-      "Lr"
-    ],
-    "Rutherfordium": [
-      "Rf"
-    ],
-    "Dubnium": [
-      "Db"
-    ],
-    "Seaborgium": [
-      "Sg"
-    ],
-    "Bohrium": [
-      "Bh"
-    ],
-    "Hassium": [
-      "Hs"
-    ],
-    "Meitnerium": [
-      "Mt"
-    ],
-    "Darmstadtium": [
-      "Ds"
-    ],
-    "Roentgenium": [
-      "Rg"
-    ],
-    "Copernicium": [
-      "Cn"
-    ],
-    "Nihonium": [
-      "Nh"
-    ],
-    "Flerovium": [
-      "Fl"
-    ],
-    "Moscovium": [
-      "Mc"
-    ],
-    "Livermorium": [
-      "Lv"
-    ],
-    "Tennessine": [
-      "Ts"
-    ],
-    "Oganesson": [
-      "Og"
-    ]
-  },
   "meta": {
-    "n_canonicals": 118
+    "n_canonicals": 39,
+    "n_suggest": 79,
+    "n_inventory": 118
   }
 }

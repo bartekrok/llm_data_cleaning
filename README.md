@@ -147,16 +147,18 @@ the corpus with `python generate_data.py` (fixed seed).
 ### Representative external pools (optional)
 
 Twelve curated sources under `data_sources/` can replace the hard-coded entity
-pools for 8 domains (animals + departments stay curated):
+pools for 8 domains (animals + departments stay curated). Suggest rows are
+**held out from the source inventories themselves** — see
+`data_sources/LABEL_MAPPING.md`.
 
 ```bash
-python -m tools.representative_data build          # fetch + normalize
+python -m tools.representative_data build          # fetch + normalize + labels
 python generate_data.py --from-processed           # rebuild large_tests/
 # or keep legacy large_tests/ and write a parallel suite:
 python generate_data.py --from-processed --out large_tests_processed
 ```
 
-See `data_sources/README.md` and `data_sources/ATTRIBUTION.md`.
+See also `data_sources/README.md` and `data_sources/ATTRIBUTION.md`.
 
 ## Database tables (thesis vs QA)
 

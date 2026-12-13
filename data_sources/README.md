@@ -35,12 +35,15 @@ Or step-wise:
 
 ```bash
 python -m tools.representative_data fetch
-python -m tools.representative_data normalize
+python -m tools.representative_data normalize      # also materializes labels/
+python -m tools.representative_data materialize   # labels only
 ```
 
 - `raw/` — downloaded dumps (gitignored)
-- `processed/` — compact JSON committed for reproducible generation
-- `manifest.json` — machine-readable registry
+- `processed/*.json` — domain pools with **dataset-native `suggest_pool`**
+- `processed/labels/<domain>/` — explicit 4-outcome files + `policy.json`
+- `LABEL_MAPPING.md` — **how each source maps to accept / suggest / decline**
+- `manifest.json` — machine-readable source registry
 
 ## Use in gold generation
 

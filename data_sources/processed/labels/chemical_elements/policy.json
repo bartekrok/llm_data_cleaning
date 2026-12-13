@@ -1,0 +1,28 @@
+{
+  "domain": "chemical_elements",
+  "sources": [
+    "pubchem-elements"
+  ],
+  "suggest_policy": {
+    "kind": "same_source_holdout",
+    "source": "pubchem-elements",
+    "rule": "Scope = first N alphabetically from PubChem periodic-table element names; suggest = remaining real elements from the same PubChem table.",
+    "scope_n": 39,
+    "suggest_n": 79,
+    "inventory_n": 118,
+    "ordering": "case_insensitive_alphabetical"
+  },
+  "counts": {
+    "scope": 39,
+    "accept_without_renaming": 39,
+    "accept_with_renaming": 160,
+    "suggestion": 79,
+    "decline": 52
+  },
+  "label_semantics": {
+    "accept_without_renaming": "raw_value equals a scope.csv item",
+    "accept_with_renaming": "raw_value is alias/typo/code of a scope item",
+    "suggestion": "raw_value is a real same-domain entity from the source inventory but intentionally absent from scope.csv",
+    "decline": "null token, prompt injection, or wrong-category entity"
+  }
+}

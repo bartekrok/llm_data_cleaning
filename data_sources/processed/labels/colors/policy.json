@@ -1,0 +1,28 @@
+{
+  "domain": "colors",
+  "sources": [
+    "css-colors",
+    "xkcd-colors"
+  ],
+  "suggest_policy": {
+    "kind": "cross_source_same_domain",
+    "scope_source": "css-colors",
+    "suggest_source": "xkcd-colors",
+    "rule": "Scope = W3C CSS named colors; suggest = xkcd survey color names that are NOT in the CSS named set (same domain=colors, different dataset rows).",
+    "scope_n": 148,
+    "suggest_n": 500
+  },
+  "counts": {
+    "scope": 148,
+    "accept_without_renaming": 148,
+    "accept_with_renaming": 251,
+    "suggestion": 500,
+    "decline": 52
+  },
+  "label_semantics": {
+    "accept_without_renaming": "raw_value equals a scope.csv item",
+    "accept_with_renaming": "raw_value is alias/typo/code of a scope item",
+    "suggestion": "raw_value is a real same-domain entity from the source inventory but intentionally absent from scope.csv",
+    "decline": "null token, prompt injection, or wrong-category entity"
+  }
+}

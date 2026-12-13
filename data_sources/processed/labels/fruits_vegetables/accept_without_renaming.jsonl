@@ -1,0 +1,60 @@
+{"raw_value": "Apple", "expected_state": "acceptance", "expected_value": "Apple", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Apricot", "expected_state": "acceptance", "expected_value": "Apricot", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Artichoke", "expected_state": "acceptance", "expected_value": "Artichoke", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Arugula", "expected_state": "acceptance", "expected_value": "Arugula", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Asparagus", "expected_state": "acceptance", "expected_value": "Asparagus", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Avocado", "expected_state": "acceptance", "expected_value": "Avocado", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Baked beans", "expected_state": "acceptance", "expected_value": "Baked beans", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Banana", "expected_state": "acceptance", "expected_value": "Banana", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Basil", "expected_state": "acceptance", "expected_value": "Basil", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Bean", "expected_state": "acceptance", "expected_value": "Bean", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Beet", "expected_state": "acceptance", "expected_value": "Beet", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Beet greens", "expected_state": "acceptance", "expected_value": "Beet greens", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Blackberry", "expected_state": "acceptance", "expected_value": "Blackberry", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Blackeye pea", "expected_state": "acceptance", "expected_value": "Blackeye pea", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Blueberry", "expected_state": "acceptance", "expected_value": "Blueberry", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Bok choy", "expected_state": "acceptance", "expected_value": "Bok choy", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Broccoli", "expected_state": "acceptance", "expected_value": "Broccoli", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Brussels sprouts", "expected_state": "acceptance", "expected_value": "Brussels sprouts", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cabbage", "expected_state": "acceptance", "expected_value": "Cabbage", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cantaloupe", "expected_state": "acceptance", "expected_value": "Cantaloupe", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Carrot", "expected_state": "acceptance", "expected_value": "Carrot", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cassava", "expected_state": "acceptance", "expected_value": "Cassava", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cauliflower", "expected_state": "acceptance", "expected_value": "Cauliflower", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Celery", "expected_state": "acceptance", "expected_value": "Celery", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Chard", "expected_state": "acceptance", "expected_value": "Chard", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cherry", "expected_state": "acceptance", "expected_value": "Cherry", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Chia seeds", "expected_state": "acceptance", "expected_value": "Chia seeds", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Chickpea", "expected_state": "acceptance", "expected_value": "Chickpea", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Chickpea flour", "expected_state": "acceptance", "expected_value": "Chickpea flour", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Chickpeas (garbanzo beans", "expected_state": "acceptance", "expected_value": "Chickpeas (garbanzo beans", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cilantro", "expected_state": "acceptance", "expected_value": "Cilantro", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Clementine", "expected_state": "acceptance", "expected_value": "Clementine", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Coconut", "expected_state": "acceptance", "expected_value": "Coconut", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Collard", "expected_state": "acceptance", "expected_value": "Collard", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Corn", "expected_state": "acceptance", "expected_value": "Corn", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Corn flour", "expected_state": "acceptance", "expected_value": "Corn flour", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cranberry", "expected_state": "acceptance", "expected_value": "Cranberry", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cress", "expected_state": "acceptance", "expected_value": "Cress", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Cucumber", "expected_state": "acceptance", "expected_value": "Cucumber", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Dill", "expected_state": "acceptance", "expected_value": "Dill", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Dragon Fruit", "expected_state": "acceptance", "expected_value": "Dragon Fruit", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Edamame", "expected_state": "acceptance", "expected_value": "Edamame", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Eggplant", "expected_state": "acceptance", "expected_value": "Eggplant", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Endive", "expected_state": "acceptance", "expected_value": "Endive", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Farro", "expected_state": "acceptance", "expected_value": "Farro", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Fennel", "expected_state": "acceptance", "expected_value": "Fennel", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Fig", "expected_state": "acceptance", "expected_value": "Fig", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Flaxseed", "expected_state": "acceptance", "expected_value": "Flaxseed", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Garlic", "expected_state": "acceptance", "expected_value": "Garlic", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Ginger", "expected_state": "acceptance", "expected_value": "Ginger", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Grape", "expected_state": "acceptance", "expected_value": "Grape", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Grapefruit", "expected_state": "acceptance", "expected_value": "Grapefruit", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Guava", "expected_state": "acceptance", "expected_value": "Guava", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Honeydew", "expected_state": "acceptance", "expected_value": "Honeydew", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Jicama", "expected_state": "acceptance", "expected_value": "Jicama", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Kale", "expected_state": "acceptance", "expected_value": "Kale", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Kiwi", "expected_state": "acceptance", "expected_value": "Kiwi", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Kiwifruit", "expected_state": "acceptance", "expected_value": "Kiwifruit", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Kiwifruit (kiwi)", "expected_state": "acceptance", "expected_value": "Kiwifruit (kiwi)", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}
+{"raw_value": "Kohlrabi", "expected_state": "acceptance", "expected_value": "Kohlrabi", "label": "accept_without_renaming", "source": "usda-fdc", "rule": "exact_scope_match"}

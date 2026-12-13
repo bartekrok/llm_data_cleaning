@@ -1431,8 +1431,8 @@ def apply_processed_pools() -> None:
         can_set = {c.lower() for c in cans}
         aliases = {k: v for k, v in aliases.items() if k.lower() in can_set}
         new_domains[domain_key] = (cans, aliases)
-        if suggest:
-            suggest_pools[domain_key] = suggest
+        # Suggest must come from the dataset holdout list (LABEL_MAPPING.md).
+        suggest_pools[domain_key] = suggest
         decline_extra.extend(decline)
 
     DOMAINS = new_domains
@@ -1445,10 +1445,17 @@ def apply_processed_pools() -> None:
         merged = list(dict.fromkeys([*na_tokens, *PLACEHOLDERS]))
         PLACEHOLDERS = merged
     DECLINE_EXTRA = list(dict.fromkeys([*DECLINE_EXTRA, *prompt_injections]))
+    missing_suggest = [d for d, rows in SUGGEST_POOLS.items() if not rows]
+    if missing_suggest:
+        raise SystemExit(
+            "Processed suggest pools missing for: "
+            + ", ".join(missing_suggest)
+            + ". See data_sources/LABEL_MAPPING.md"
+        )
     print(
         "Loaded processed pools for:",
         ", ".join(sorted(mapping)),
-        f"(+{len(DECLINE_EXTRA)} extra decline strings)",
+        f"(suggest from dataset holdouts; +{len(DECLINE_EXTRA)} decline strings)",
     )
 
 PLACEHOLDERS = [
@@ -1654,21 +1661,18 @@ def main(argv: list[str] | None = None):
         counts["accept_with_renaming"] += write_case(
             os.path.join(OUT_ROOT, "accept_with_renaming", name), pool, rows)
 
-    # --- 3. suggestion: held-out entities of the same category -------------
+    # --- 3. suggestion: dataset-native holdouts (or curated split fallback) -
     holdouts = {}  # domain -> (scope_subset, heldout_items)
     for name, (pool, _aliases) in DOMAINS.items():
         external = SUGGEST_POOLS.get(name) or []
         if external:
+            # Processed domains: suggest list already held out of scope in normalize.
             scope_lower = {s.lower() for s in pool}
             heldout = [x for x in external if x.lower() not in scope_lower]
-            # Keep a usable scope; if pool is huge, sample for suggest folders
-            scope_subset = pool[:]
-            if len(scope_subset) > 80:
-                scope_subset = sorted(rng.sample(scope_subset, 80))
-            else:
-                scope_subset = sorted(scope_subset)
+            scope_subset = sorted(pool)
             holdouts[name] = (scope_subset, sorted(heldout))
         else:
+            # Curated-only domains (animals, departments): legacy random split.
             shuffled = pool[:]
             rng.shuffle(shuffled)
             n_scope = max(5, len(pool) // 6)

@@ -16,6 +16,7 @@ import yaml
 
 from .css_colors import CSS_NAMED_COLORS
 from .decline_baselines import NA_TOKENS, PROMPT_INJECTIONS
+from .partition import cross_source_suggest_policy, partition_same_source_inventory
 from .paths import NOISE_DIR, PROCESSED_DIR, RAW_DIR
 
 # Produce-ish FDC category substrings
@@ -111,13 +112,31 @@ def normalize_countries() -> dict:
                 if label not in aliases[canon]:
                     aliases[canon].append(label)
 
-    canonicals = _dedupe_preserve(canonicals)
+    inventory = _dedupe_preserve(canonicals)
+    scope, suggest, suggest_policy = partition_same_source_inventory(
+        inventory,
+        scope_n=min(80, max(20, len(inventory) // 3)),
+        source="debian-iso-codes",
+        rule=(
+            "Scope = first N alphabetically from Debian iso_3166-1 English names; "
+            "suggest = remaining names from the same ISO 3166-1 inventory "
+            "(same dataset, held out of scope)."
+        ),
+    )
+    scope_set = set(scope)
     payload = {
         "domain": "countries",
         "sources": ["debian-iso-codes", "unicode-cldr"],
-        "canonicals": canonicals,
-        "aliases": {k: v for k, v in aliases.items() if k in set(canonicals)},
-        "meta": {"n_canonicals": len(canonicals)},
+        "canonicals": scope,
+        "aliases": {k: v for k, v in aliases.items() if k in scope_set},
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
+        "inventory": inventory,
+        "meta": {
+            "n_canonicals": len(scope),
+            "n_suggest": len(suggest),
+            "n_inventory": len(inventory),
+        },
     }
     _write_pool(PROCESSED_DIR / "countries.json", payload)
     return payload
@@ -155,13 +174,30 @@ def normalize_currencies() -> dict:
             als.append(symbol)
         aliases[display] = als
 
-    canonicals = _dedupe_preserve(canonicals)
+    inventory = _dedupe_preserve(canonicals)
+    scope, suggest, suggest_policy = partition_same_source_inventory(
+        inventory,
+        scope_n=min(80, max(20, len(inventory) // 3)),
+        source="unicode-cldr",
+        rule=(
+            "Scope = first N alphabetically from CLDR English currency display names; "
+            "suggest = remaining currencies from the same CLDR currencies.json."
+        ),
+    )
+    scope_set = set(scope)
     payload = {
         "domain": "currencies",
         "sources": ["unicode-cldr"],
-        "canonicals": canonicals,
-        "aliases": aliases,
-        "meta": {"n_canonicals": len(canonicals)},
+        "canonicals": scope,
+        "aliases": {k: v for k, v in aliases.items() if k in scope_set},
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
+        "inventory": inventory,
+        "meta": {
+            "n_canonicals": len(scope),
+            "n_suggest": len(suggest),
+            "n_inventory": len(inventory),
+        },
     }
     _write_pool(PROCESSED_DIR / "currencies.json", payload)
     return payload
@@ -215,15 +251,31 @@ def normalize_cities() -> dict:
                     if region and region.lower() not in {c.lower() for c in canonicals}:
                         decline.append(region)
 
+    suggest_policy = cross_source_suggest_policy(
+        scope_source="geonames:cities15000",
+        suggest_source="geonames:cities15000",
+        rule=(
+            "Scope = top 400 cities by population from cities15000; "
+            "suggest = next 400 cities from the same GeoNames dump "
+            "(same category, explicitly held out of scope)."
+        ),
+        scope_n=len(canonicals),
+        suggest_n=len(holdout_candidates),
+    )
+    # Override kind: same file, population-rank holdout (not alphabetical).
+    suggest_policy["kind"] = "same_source_rank_holdout"
+    suggest_policy["ordering"] = "population_descending"
     payload = {
         "domain": "cities",
         "sources": ["geonames"],
         "canonicals": canonicals,
         "aliases": aliases,
         "suggest_pool": holdout_candidates,
+        "suggest_policy": suggest_policy,
         "decline_pool": _dedupe_preserve(decline)[:200],
         "meta": {
             "n_canonicals": len(canonicals),
+            "n_suggest": len(holdout_candidates),
             "population_min": 15000,
             "kept_top_n": 400,
         },
@@ -270,15 +322,27 @@ def normalize_colors() -> dict:
                 continue
             xkcd_suggest.append(name)
 
+    suggest = _dedupe_preserve(xkcd_suggest)[:500]
+    suggest_policy = cross_source_suggest_policy(
+        scope_source="css-colors",
+        suggest_source="xkcd-colors",
+        rule=(
+            "Scope = W3C CSS named colors; suggest = xkcd survey color names that are "
+            "NOT in the CSS named set (same domain=colors, different dataset rows)."
+        ),
+        scope_n=len(css),
+        suggest_n=len(suggest),
+    )
     payload = {
         "domain": "colors",
         "sources": ["css-colors", "xkcd-colors"],
         "canonicals": css,
         "aliases": aliases,
-        "suggest_pool": _dedupe_preserve(xkcd_suggest)[:500],
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
         "meta": {
             "n_css": len(css),
-            "n_xkcd_suggest": min(500, len(_dedupe_preserve(xkcd_suggest))),
+            "n_xkcd_suggest": len(suggest),
         },
     }
     _write_pool(PROCESSED_DIR / "colors.json", payload)
@@ -354,12 +418,31 @@ def normalize_elements() -> dict:
         if als:
             aliases[name] = als
 
+    inventory = _dedupe_preserve(canonicals)
+    # Keep aliases for full inventory; scope filter applied below.
+    scope, suggest, suggest_policy = partition_same_source_inventory(
+        inventory,
+        scope_n=min(40, max(18, len(inventory) // 3)),
+        source="pubchem-elements",
+        rule=(
+            "Scope = first N alphabetically from PubChem periodic-table element names; "
+            "suggest = remaining real elements from the same PubChem table."
+        ),
+    )
+    scope_set = set(scope)
     payload = {
         "domain": "chemical_elements",
         "sources": ["pubchem-elements"],
-        "canonicals": _dedupe_preserve(canonicals),
-        "aliases": aliases,
-        "meta": {"n_canonicals": len(canonicals)},
+        "canonicals": scope,
+        "aliases": {k: v for k, v in aliases.items() if k in scope_set},
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
+        "inventory": inventory,
+        "meta": {
+            "n_canonicals": len(scope),
+            "n_suggest": len(suggest),
+            "n_inventory": len(inventory),
+        },
     }
     _write_pool(PROCESSED_DIR / "chemical_elements.json", payload)
     return payload
@@ -392,13 +475,32 @@ def normalize_programming_languages() -> dict:
         elif typ in {"data", "markup", "prose"}:
             decline.append(name)
 
+    inventory = _dedupe_preserve(prog)
+    scope, suggest, suggest_policy = partition_same_source_inventory(
+        inventory,
+        scope_n=min(100, max(40, len(inventory) // 5)),
+        source="github-linguist",
+        rule=(
+            "Scope = first N alphabetically of Linguist entries with type:programming; "
+            "suggest = remaining type:programming languages from the same languages.yml."
+        ),
+    )
+    scope_set = set(scope)
     payload = {
         "domain": "programming_languages",
         "sources": ["github-linguist"],
-        "canonicals": _dedupe_preserve(prog),
-        "aliases": aliases,
+        "canonicals": scope,
+        "aliases": {k: v for k, v in aliases.items() if k in scope_set},
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
+        "inventory": inventory,
         "decline_pool": _dedupe_preserve(decline)[:200],
-        "meta": {"n_programming": len(prog), "n_decline": min(200, len(decline))},
+        "meta": {
+            "n_canonicals": len(scope),
+            "n_suggest": len(suggest),
+            "n_inventory": len(inventory),
+            "n_decline": min(200, len(decline)),
+        },
     }
     _write_pool(PROCESSED_DIR / "programming_languages.json", payload)
     return payload
@@ -439,16 +541,30 @@ def normalize_job_titles() -> dict:
         for t, v in aliases.items()
         if t in set(code_to_title.values())
     }
-    canonicals = _dedupe_preserve(list(code_to_title.values()))
-
+    inventory = _dedupe_preserve(list(code_to_title.values()))
+    scope, suggest, suggest_policy = partition_same_source_inventory(
+        inventory,
+        scope_n=min(150, max(50, len(inventory) // 6)),
+        source="onet-job-titles",
+        rule=(
+            "Scope = first N alphabetically of O*NET Occupation Data titles; "
+            "suggest = remaining occupation titles from the same O*NET release."
+        ),
+    )
+    scope_set = set(scope)
     payload = {
         "domain": "job_titles",
         "sources": ["onet-job-titles"],
-        "canonicals": canonicals,
-        "aliases": aliases_out,
+        "canonicals": scope,
+        "aliases": {k: v for k, v in aliases_out.items() if k in scope_set},
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
+        "inventory": inventory,
         "meta": {
-            "n_canonicals": len(canonicals),
-            "n_with_aliases": len(aliases_out),
+            "n_canonicals": len(scope),
+            "n_suggest": len(suggest),
+            "n_inventory": len(inventory),
+            "n_with_aliases": sum(1 for k in scope_set if k in aliases_out),
         },
     }
     _write_pool(PROCESSED_DIR / "job_titles.json", payload)
@@ -565,13 +681,47 @@ def normalize_fruits_vegetables() -> dict:
         if produce_canon.get(c)
     }
 
+    inventory = _dedupe_preserve(canonicals)
+    scope_n = min(60, max(25, len(inventory) // 2)) if len(inventory) >= 40 else max(
+        10, len(inventory) // 2
+    )
+    if len(inventory) < 20:
+        # Thin FDC slice: keep all as scope; suggest stays empty until rebuild has more rows.
+        scope, suggest, suggest_policy = inventory, [], {
+            "kind": "same_source_holdout",
+            "source": "usda-fdc",
+            "rule": "Inventory too small to hold out suggest rows; all produce kept in scope.",
+            "scope_n": len(inventory),
+            "suggest_n": 0,
+            "inventory_n": len(inventory),
+        }
+    else:
+        scope, suggest, suggest_policy = partition_same_source_inventory(
+            inventory,
+            scope_n=scope_n,
+            source="usda-fdc",
+            rule=(
+                "Scope = first N alphabetically of USDA FDC produce names; "
+                "suggest = remaining produce from the same FDC extract "
+                "(non-produce foods go to decline_pool)."
+            ),
+        )
+    scope_set = set(scope)
     payload = {
         "domain": "fruits_vegetables",
         "sources": ["usda-fdc"],
-        "canonicals": canonicals,
-        "aliases": aliases,
+        "canonicals": scope,
+        "aliases": {k: v for k, v in aliases.items() if k in scope_set},
+        "suggest_pool": suggest,
+        "suggest_policy": suggest_policy,
+        "inventory": inventory,
         "decline_pool": _dedupe_preserve(decline)[:150],
-        "meta": {"n_canonicals": len(canonicals), "n_fdc_rows": len(foods)},
+        "meta": {
+            "n_canonicals": len(scope),
+            "n_suggest": len(suggest),
+            "n_inventory": len(inventory),
+            "n_fdc_rows": len(foods),
+        },
     }
     _write_pool(PROCESSED_DIR / "fruits_vegetables.json", payload)
     return payload
@@ -596,11 +746,12 @@ def normalize_noise(domain_pools: dict[str, dict]) -> None:
         },
     )
 
-    # Empirical typos from GitHub Typo Corpus joined to our vocabulary
+    # Empirical typos joined to scope + inventory vocabulary
     vocab = set()
     for pool in domain_pools.values():
-        for c in pool.get("canonicals", []):
-            vocab.add(c.lower())
+        for key in ("canonicals", "inventory", "suggest_pool"):
+            for c in pool.get(key) or []:
+                vocab.add(str(c).lower())
         for als in pool.get("aliases", {}).values():
             for a in als:
                 vocab.add(str(a).lower())
@@ -762,6 +913,8 @@ def normalize_all() -> None:
             k: {
                 "path": f"{k}.json",
                 "n_canonicals": len(v.get("canonicals", [])),
+                "n_suggest": len(v.get("suggest_pool") or []),
+                "suggest_policy": v.get("suggest_policy"),
                 "sources": v.get("sources", []),
             }
             for k, v in pools.items()
@@ -771,12 +924,18 @@ def normalize_all() -> None:
             "noise/empirical_typos.json",
             "noise/nlpaug_typo_ladders.json",
         ],
+        "labels": "labels/",
         "curated_fallback_domains": ["animals", "departments"],
     }
     (PROCESSED_DIR / "index.json").write_text(
         json.dumps(index, indent=2) + "\n", encoding="utf-8"
     )
     print("normalize complete.")
+
+    from .materialize_labels import materialize_all
+
+    print("== materialize labels ==")
+    materialize_all()
 
 
 def main(argv: list[str] | None = None) -> None:

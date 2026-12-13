@@ -2,7 +2,17 @@
   "domains": {
     "countries": {
       "path": "countries.json",
-      "n_canonicals": 249,
+      "n_canonicals": 80,
+      "n_suggest": 169,
+      "suggest_policy": {
+        "kind": "same_source_holdout",
+        "source": "debian-iso-codes",
+        "rule": "Scope = first N alphabetically from Debian iso_3166-1 English names; suggest = remaining names from the same ISO 3166-1 inventory (same dataset, held out of scope).",
+        "scope_n": 80,
+        "suggest_n": 169,
+        "inventory_n": 249,
+        "ordering": "case_insensitive_alphabetical"
+      },
       "sources": [
         "debian-iso-codes",
         "unicode-cldr"
@@ -10,7 +20,17 @@
     },
     "currencies": {
       "path": "currencies.json",
-      "n_canonicals": 306,
+      "n_canonicals": 80,
+      "n_suggest": 226,
+      "suggest_policy": {
+        "kind": "same_source_holdout",
+        "source": "unicode-cldr",
+        "rule": "Scope = first N alphabetically from CLDR English currency display names; suggest = remaining currencies from the same CLDR currencies.json.",
+        "scope_n": 80,
+        "suggest_n": 226,
+        "inventory_n": 306,
+        "ordering": "case_insensitive_alphabetical"
+      },
       "sources": [
         "unicode-cldr"
       ]
@@ -18,6 +38,16 @@
     "cities": {
       "path": "cities.json",
       "n_canonicals": 400,
+      "n_suggest": 400,
+      "suggest_policy": {
+        "kind": "same_source_rank_holdout",
+        "scope_source": "geonames:cities15000",
+        "suggest_source": "geonames:cities15000",
+        "rule": "Scope = top 400 cities by population from cities15000; suggest = next 400 cities from the same GeoNames dump (same category, explicitly held out of scope).",
+        "scope_n": 400,
+        "suggest_n": 400,
+        "ordering": "population_descending"
+      },
       "sources": [
         "geonames"
       ]
@@ -25,6 +55,15 @@
     "colors": {
       "path": "colors.json",
       "n_canonicals": 148,
+      "n_suggest": 500,
+      "suggest_policy": {
+        "kind": "cross_source_same_domain",
+        "scope_source": "css-colors",
+        "suggest_source": "xkcd-colors",
+        "rule": "Scope = W3C CSS named colors; suggest = xkcd survey color names that are NOT in the CSS named set (same domain=colors, different dataset rows).",
+        "scope_n": 148,
+        "suggest_n": 500
+      },
       "sources": [
         "css-colors",
         "xkcd-colors"
@@ -32,28 +71,68 @@
     },
     "chemical_elements": {
       "path": "chemical_elements.json",
-      "n_canonicals": 118,
+      "n_canonicals": 39,
+      "n_suggest": 79,
+      "suggest_policy": {
+        "kind": "same_source_holdout",
+        "source": "pubchem-elements",
+        "rule": "Scope = first N alphabetically from PubChem periodic-table element names; suggest = remaining real elements from the same PubChem table.",
+        "scope_n": 39,
+        "suggest_n": 79,
+        "inventory_n": 118,
+        "ordering": "case_insensitive_alphabetical"
+      },
       "sources": [
         "pubchem-elements"
       ]
     },
     "programming_languages": {
       "path": "programming_languages.json",
-      "n_canonicals": 589,
+      "n_canonicals": 100,
+      "n_suggest": 489,
+      "suggest_policy": {
+        "kind": "same_source_holdout",
+        "source": "github-linguist",
+        "rule": "Scope = first N alphabetically of Linguist entries with type:programming; suggest = remaining type:programming languages from the same languages.yml.",
+        "scope_n": 100,
+        "suggest_n": 489,
+        "inventory_n": 589,
+        "ordering": "case_insensitive_alphabetical"
+      },
       "sources": [
         "github-linguist"
       ]
     },
     "job_titles": {
       "path": "job_titles.json",
-      "n_canonicals": 1016,
+      "n_canonicals": 150,
+      "n_suggest": 866,
+      "suggest_policy": {
+        "kind": "same_source_holdout",
+        "source": "onet-job-titles",
+        "rule": "Scope = first N alphabetically of O*NET Occupation Data titles; suggest = remaining occupation titles from the same O*NET release.",
+        "scope_n": 150,
+        "suggest_n": 866,
+        "inventory_n": 1016,
+        "ordering": "case_insensitive_alphabetical"
+      },
       "sources": [
         "onet-job-titles"
       ]
     },
     "fruits_vegetables": {
       "path": "fruits_vegetables.json",
-      "n_canonicals": 130,
+      "n_canonicals": 60,
+      "n_suggest": 70,
+      "suggest_policy": {
+        "kind": "same_source_holdout",
+        "source": "usda-fdc",
+        "rule": "Scope = first N alphabetically of USDA FDC produce names; suggest = remaining produce from the same FDC extract (non-produce foods go to decline_pool).",
+        "scope_n": 60,
+        "suggest_n": 70,
+        "inventory_n": 130,
+        "ordering": "case_insensitive_alphabetical"
+      },
       "sources": [
         "usda-fdc"
       ]
@@ -64,6 +143,7 @@
     "noise/empirical_typos.json",
     "noise/nlpaug_typo_ladders.json"
   ],
+  "labels": "labels/",
   "curated_fallback_domains": [
     "animals",
     "departments"

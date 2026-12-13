@@ -5,11 +5,14 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .paths import NOISE_DIR, PROCESSED_DIR
+from .paths import LABELS_DIR, NOISE_DIR, PROCESSED_DIR
 
 
 def load_domain_pool(domain: str) -> tuple[list[str], dict[str, list[str]], list[str], list[str]]:
-    """Return (canonicals, aliases, suggest_pool, decline_pool)."""
+    """Return (canonicals/scope, aliases, suggest_pool, decline_pool).
+
+    ``suggest_pool`` is required to be dataset-native (see LABEL_MAPPING.md).
+    """
     path = PROCESSED_DIR / f"{domain}.json"
     if not path.exists():
         raise FileNotFoundError(
@@ -20,7 +23,18 @@ def load_domain_pool(domain: str) -> tuple[list[str], dict[str, list[str]], list
     aliases = {k: list(v) for k, v in (data.get("aliases") or {}).items()}
     suggest = list(data.get("suggest_pool") or [])
     decline = list(data.get("decline_pool") or [])
+    if not suggest:
+        raise ValueError(
+            f"{domain}: empty suggest_pool — refuse opaque holdouts. "
+            "Re-run normalize/materialize (see data_sources/LABEL_MAPPING.md)."
+        )
     return canonicals, aliases, suggest, decline
+
+
+def labels_ready(domain: str | None = None) -> bool:
+    if domain:
+        return (LABELS_DIR / domain / "suggestion.jsonl").exists()
+    return (LABELS_DIR / "index.json").exists()
 
 
 def enrich_aliases_with_noise(
@@ -77,4 +91,4 @@ def load_decline_baselines() -> tuple[list[str], list[str]]:
 
 
 def processed_ready() -> bool:
-    return (PROCESSED_DIR / "index.json").exists()
+    return (PROCESSED_DIR / "index.json").exists() and labels_ready()

@@ -1,0 +1,28 @@
+{
+  "domain": "job_titles",
+  "sources": [
+    "onet-job-titles"
+  ],
+  "suggest_policy": {
+    "kind": "same_source_holdout",
+    "source": "onet-job-titles",
+    "rule": "Scope = first N alphabetically of O*NET Occupation Data titles; suggest = remaining occupation titles from the same O*NET release.",
+    "scope_n": 150,
+    "suggest_n": 866,
+    "inventory_n": 1016,
+    "ordering": "case_insensitive_alphabetical"
+  },
+  "counts": {
+    "scope": 150,
+    "accept_without_renaming": 150,
+    "accept_with_renaming": 1798,
+    "suggestion": 866,
+    "decline": 52
+  },
+  "label_semantics": {
+    "accept_without_renaming": "raw_value equals a scope.csv item",
+    "accept_with_renaming": "raw_value is alias/typo/code of a scope item",
+    "suggestion": "raw_value is a real same-domain entity from the source inventory but intentionally absent from scope.csv",
+    "decline": "null token, prompt injection, or wrong-category entity"
+  }
+}

@@ -6,665 +6,684 @@
   "ladders": {
     "countries": [
       {
-        "canonical": "Nigeria",
+        "canonical": "Azerbaijan",
         "variants": {
-          "keyboard": "giFeria",
-          "ocr": "Ni9ekia",
-          "split": "Nig eria"
+          "keyboard": "AzeDbai<an",
+          "ocr": "A2er6aijan",
+          "split": "Aze rbaijan"
         }
       },
       {
-        "canonical": "Belarus",
+        "canonical": "American Samoa",
         "variants": {
-          "keyboard": "Be.arks",
-          "ocr": "Eelaru8",
-          "split": "Bel arus"
+          "keyboard": "AmericQJ Samoa",
+          "ocr": "American 8amua",
+          "split": "American S amoa"
         }
       },
       {
-        "canonical": "Andorra",
+        "canonical": "Burundi",
         "variants": {
-          "keyboard": "AnVorrZ",
-          "ocr": "Andokka",
-          "split": "Ando rra"
+          "keyboard": "B*dundi",
+          "ocr": "Eorundi",
+          "split": "Buru ndi"
         }
       },
       {
-        "canonical": "Russian Federation",
+        "canonical": "British Indian Ocean Territory",
         "variants": {
-          "keyboard": "RudsUan Federation",
-          "ocr": "Ros8ian Federation",
-          "split": "Russian Federati on"
+          "keyboard": "British Indian Ocean Ferri4ory",
+          "ocr": "British Indian Ocean Tekkitory",
+          "split": "British Indi an Oce an Territory"
         }
       },
       {
-        "canonical": "Estonia",
+        "canonical": "Botswana",
         "variants": {
-          "keyboard": "EE$onia",
-          "ocr": "Bst0nia",
-          "split": "Eston ia"
-        }
-      },
-      {
-        "canonical": "Denmark",
-        "variants": {
-          "keyboard": "Rdnmark",
-          "ocr": "Oenmarr",
-          "split": "Denma rk"
-        }
-      },
-      {
-        "canonical": "Cyprus",
-        "variants": {
-          "keyboard": "Cyp5uA",
-          "ocr": "Gypkus",
-          "split": "Cyp rus"
-        }
-      },
-      {
-        "canonical": "Bhutan",
-        "variants": {
-          "keyboard": "Btutxn",
-          "ocr": "Ehotan",
-          "split": "Bhu tan"
-        }
-      },
-      {
-        "canonical": "Romania",
-        "variants": {
-          "keyboard": "RomQnJa",
-          "ocr": "Rumania",
-          "split": "Roma nia"
-        }
-      },
-      {
-        "canonical": "Bosnia and Herzegovina",
-        "variants": {
-          "keyboard": "Bosnia and Herz2govinz",
-          "split": "Bosnia and Herzeg ovina"
-        }
-      },
-      {
-        "canonical": "Panama",
-        "variants": {
-          "keyboard": "Lanzma",
-          "split": "Pana ma"
-        }
-      },
-      {
-        "canonical": "Yemen",
-        "variants": {
-          "keyboard": "YfmRn",
-          "split": "Yem en"
-        }
-      },
-      {
-        "canonical": "Taiwan, Province of China",
-        "variants": {
-          "keyboard": "FaiwaB, Province of China",
-          "ocr": "Taiwan, Province 0f China",
-          "split": "T aiwan, Pro vince of China"
-        }
-      },
-      {
-        "canonical": "Moldova, Republic of",
-        "variants": {
-          "keyboard": "Moldova, Re(jblic of",
-          "ocr": "Mo1d0va, Republic of",
-          "split": "Mo ldova, R epublic of"
+          "keyboard": "BotswQnZ",
+          "ocr": "But8wana",
+          "split": "Bo tswana"
         }
       },
       {
         "canonical": "Bangladesh",
         "variants": {
-          "keyboard": "Baggladesb",
-          "ocr": "Bang1ade8h",
-          "split": "Banglade sh"
+          "keyboard": "BangIadest",
+          "ocr": "Ban9lade8h",
+          "split": "Bang ladesh"
         }
       },
       {
-        "canonical": "Mozambique",
+        "canonical": "Austria",
         "variants": {
-          "keyboard": "Mozahbiquf",
-          "ocr": "Mo2am6ique",
-          "split": "Mozambi que"
+          "keyboard": "xuqtria",
+          "ocr": "Ao8tria",
+          "split": "Aus tria"
         }
       },
       {
-        "canonical": "Iraq",
+        "canonical": "Eswatini",
         "variants": {
-          "keyboard": "I5wq",
-          "ocr": "Ika9",
-          "split": "Ir aq"
+          "keyboard": "SswXtini",
+          "ocr": "B8watini",
+          "split": "Esw atini"
         }
       },
       {
-        "canonical": "Argentina",
+        "canonical": "Aruba",
         "variants": {
-          "keyboard": "ArvRntina",
-          "ocr": "Ak9entina",
-          "split": "Argent ina"
+          "keyboard": "Arhva",
+          "ocr": "Aku6a",
+          "split": "Ar uba"
         }
       },
       {
-        "canonical": "United Arab Emirates",
+        "canonical": "Cuba",
         "variants": {
-          "keyboard": "jniteC Arab Emirates",
-          "ocr": "United Arab Bmirate8",
-          "split": "United Ar ab Emirates"
+          "keyboard": "xKba",
+          "ocr": "Goba",
+          "split": "C uba"
         }
       },
       {
-        "canonical": "Bulgaria",
+        "canonical": "Andorra",
         "variants": {
-          "keyboard": "BulVarix",
-          "ocr": "Bol9aria",
-          "split": "Bulga ria"
+          "keyboard": "And)rfa",
+          "ocr": "Andokka",
+          "split": "An dorra"
+        }
+      },
+      {
+        "canonical": "French Southern Territories",
+        "variants": {
+          "keyboard": "French Southern Te3ritIries",
+          "ocr": "Fkench Southern Territories",
+          "split": "Fren ch Southern Territories"
+        }
+      },
+      {
+        "canonical": "Falkland Islands (Malvinas)",
+        "variants": {
+          "keyboard": "dWlkland Islands (Malvinas )",
+          "ocr": "Falr1and Islands (Malvinas )",
+          "split": "Falkla nd Isl ands (Malvinas )"
+        }
+      },
+      {
+        "canonical": "Bosnia and Herzegovina",
+        "variants": {
+          "keyboard": "hosniw and Herzegovina",
+          "ocr": "Eo8nia and Herzegovina",
+          "split": "Bosnia and He rzegovina"
+        }
+      },
+      {
+        "canonical": "Bouvet Island",
+        "variants": {
+          "keyboard": "Bouvet Iwlanf",
+          "ocr": "Bouvet I81and",
+          "split": "B ouvet Island"
+        }
+      },
+      {
+        "canonical": "Egypt",
+        "variants": {
+          "keyboard": "EBy)t",
+          "ocr": "B9ypt",
+          "split": "E gypt"
+        }
+      },
+      {
+        "canonical": "Estonia",
+        "variants": {
+          "keyboard": "Eatonua",
+          "ocr": "Bst0nia",
+          "split": "Es tonia"
+        }
+      },
+      {
+        "canonical": "French Polynesia",
+        "variants": {
+          "keyboard": "French Pol5nesoa",
+          "ocr": "Fkench Polynesia",
+          "split": "French Po lynesia"
+        }
+      },
+      {
+        "canonical": "Australia",
+        "variants": {
+          "keyboard": "AuEtrapia",
+          "ocr": "Au8tkalia",
+          "split": "Aust ralia"
         }
       },
       {
         "canonical": "Christmas Island",
         "variants": {
-          "keyboard": "Christmas IQlabd",
-          "ocr": "Chkistma8 Island",
-          "split": "Christmas Isla nd"
+          "keyboard": "FhristmQs Island",
+          "ocr": "Chki8tmas Island",
+          "split": "C hristmas Island"
         }
       },
       {
-        "canonical": "Germany",
+        "canonical": "Central African Republic",
         "variants": {
-          "keyboard": "n#rmany",
-          "ocr": "Cekmany",
-          "split": "Ge rmany"
+          "keyboard": "Central African Repubpjc",
+          "ocr": "Central Afkican Republic",
+          "split": "Cen tral African Republic"
         }
       },
       {
-        "canonical": "Liechtenstein",
+        "canonical": "China",
         "variants": {
-          "keyboard": "Liecht4nstfin",
-          "ocr": "Liechten8tein",
-          "split": "Liec htenstein"
+          "keyboard": "CMiha",
+          "ocr": "Ghina",
+          "split": "Ch ina"
         }
       },
       {
-        "canonical": "Martinique",
+        "canonical": "Burkina Faso",
         "variants": {
-          "keyboard": "Mart8n9que",
-          "ocr": "Maktini9ue",
-          "split": "Marti nique"
+          "keyboard": "Burkina das(",
+          "ocr": "Eukkina Faso",
+          "split": "Burkina Fa so"
         }
       },
       {
-        "canonical": "South Africa",
+        "canonical": "Bonaire, Sint Eustatius and Saba",
         "variants": {
-          "keyboard": "South AfDics",
-          "ocr": "80uth Africa",
-          "split": "South Afri ca"
+          "keyboard": "Bonaire, Sint Eustatius and dwba",
+          "ocr": "Bonaire, Sint Eu8tatiu8 and Saba",
+          "split": "Bonai re, Sint Eu statius and Saba"
         }
       },
       {
-        "canonical": "Marshall Islands",
+        "canonical": "Gabon",
         "variants": {
-          "keyboard": "Marshall Islznws",
-          "ocr": "Mar8ha1l Islands",
-          "split": "Marshall Is lands"
+          "keyboard": "GaN0n",
+          "ocr": "Ga60n",
+          "split": "Ga bon"
         }
       },
       {
-        "canonical": "Comoros",
+        "canonical": "France",
         "variants": {
-          "keyboard": "vo<oros",
-          "ocr": "Gomuros",
-          "split": "Como ros"
+          "keyboard": "Ftande",
+          "ocr": "Fkance",
+          "split": "Fran ce"
         }
       },
       {
-        "canonical": "Paraguay",
+        "canonical": "Cambodia",
         "variants": {
-          "keyboard": "ParaFuat",
-          "ocr": "Pakagoay",
-          "split": "Parag uay"
+          "keyboard": "CaHbodiA",
+          "ocr": "Gam6odia",
+          "split": "Camb odia"
         }
       },
       {
-        "canonical": "Netherlands",
+        "canonical": "Finland",
         "variants": {
-          "keyboard": "NFtherlanSs",
-          "ocr": "Nether1and8",
-          "split": "Neth erlands"
+          "keyboard": "eUnland",
+          "ocr": "Fin1and",
+          "split": "Finla nd"
         }
       },
       {
-        "canonical": "Poland",
+        "canonical": "Cook Islands",
         "variants": {
-          "keyboard": "(olaJd",
-          "ocr": "Pu1and",
-          "split": "P oland"
-        }
-      },
-      {
-        "canonical": "Uzbekistan",
-        "variants": {
-          "keyboard": "Uzb$klstan",
-          "ocr": "Uz6eristan",
-          "split": "Uzbeki stan"
-        }
-      },
-      {
-        "canonical": "Iran, Islamic Republic of",
-        "variants": {
-          "keyboard": "Iran, IslsmLc Republic of",
-          "split": "Ir an, Islam ic Republic of"
-        }
-      },
-      {
-        "canonical": "Cayman Islands",
-        "variants": {
-          "keyboard": "Cayman *slandQ",
-          "ocr": "Cayman I8land8",
-          "split": "Cayman Is lands"
-        }
-      },
-      {
-        "canonical": "Jordan",
-        "variants": {
-          "keyboard": "JorsSn",
-          "ocr": "J0kdan",
-          "split": "Jo rdan"
-        }
-      },
-      {
-        "canonical": "Northern Mariana Islands",
-        "variants": {
-          "keyboard": "Northern Mar7anQ Islands",
-          "ocr": "Northern Makiana Islands",
-          "split": "Northern Mariana Is lands"
-        }
-      },
-      {
-        "canonical": "Ethiopia",
-        "variants": {
-          "keyboard": "EthooLia",
-          "ocr": "Bthiupia",
-          "split": "Ethi opia"
-        }
-      },
-      {
-        "canonical": "Suriname",
-        "variants": {
-          "keyboard": "SkrinaHe",
-          "ocr": "Sokiname",
-          "split": "Surina me"
+          "keyboard": "Fpok Islands",
+          "ocr": "Cuuk Islands",
+          "split": "C ook Islands"
         }
       },
       {
         "canonical": "Afghanistan",
         "variants": {
-          "keyboard": "AfgganistZn",
+          "keyboard": "AfghaMisHan",
           "ocr": "Af9hani8tan",
-          "split": "Afghanist an"
+          "split": "Af ghanistan"
         }
       },
       {
-        "canonical": "Singapore",
+        "canonical": "Comoros",
         "variants": {
-          "keyboard": "Zinfapore",
-          "ocr": "Sin9apoke",
-          "split": "Sin gapore"
+          "keyboard": "ComProQ",
+          "ocr": "Gomoro8",
+          "split": "Comor os"
         }
       },
       {
-        "canonical": "Sao Tome and Principe",
+        "canonical": "Armenia",
         "variants": {
-          "keyboard": "Sao TKmw and Principe",
-          "ocr": "8ao Tome and Principe",
-          "split": "Sao T ome and Princ ipe"
+          "keyboard": "qrKenia",
+          "ocr": "Akmenia",
+          "split": "Arme nia"
+        }
+      },
+      {
+        "canonical": "Côte d'Ivoire",
+        "variants": {
+          "keyboard": "Dôye d ' Ivoire",
+          "ocr": "Gôte d ' Ivoire",
+          "split": "C ôte d ' Ivo ire"
+        }
+      },
+      {
+        "canonical": "Equatorial Guinea",
+        "variants": {
+          "keyboard": "E2uatorJal Guinea",
+          "ocr": "Eqoatoria1 Guinea",
+          "split": "Equa torial Guinea"
+        }
+      },
+      {
+        "canonical": "Belize",
+        "variants": {
+          "keyboard": "Bel8Ae",
+          "ocr": "Eeli2e",
+          "split": "Bel ize"
+        }
+      },
+      {
+        "canonical": "Costa Rica",
+        "variants": {
+          "keyboard": "C(eta Rica",
+          "split": "Costa R ica"
+        }
+      },
+      {
+        "canonical": "Argentina",
+        "variants": {
+          "keyboard": "srgentiga",
+          "ocr": "Ak9entina",
+          "split": "Arg entina"
+        }
+      },
+      {
+        "canonical": "Fiji",
+        "variants": {
+          "keyboard": "FiKu",
+          "split": "Fi ji"
+        }
+      },
+      {
+        "canonical": "Djibouti",
+        "variants": {
+          "keyboard": "Dj7bou5i",
+          "ocr": "Dji60uti",
+          "split": "D jibouti"
+        }
+      },
+      {
+        "canonical": "Anguilla",
+        "variants": {
+          "keyboard": "Ajg7illa",
+          "ocr": "Angoil1a",
+          "split": "Angui lla"
         }
       }
     ],
     "currencies": [
       {
-        "canonical": "Dominican Peso",
+        "canonical": "Argentine Austral",
         "variants": {
-          "keyboard": "Dominican PRs9",
-          "ocr": "Dominican Pe8u",
-          "split": "Domi nican Peso"
+          "keyboard": "ArgeJtJne Austral",
+          "ocr": "Ak9entine Austral",
+          "split": "Argentine Aust ral"
         }
       },
       {
-        "canonical": "Sudanese Pound",
+        "canonical": "Brazilian New Cruzado (1989–1990)",
         "variants": {
-          "keyboard": "Sudanese Poimd",
-          "ocr": "Sudanese P0ond",
-          "split": "Sudanese Po und"
+          "keyboard": "Brazilian New Cruzado (1989 – !)90 )",
+          "ocr": "Brazilian New Cruzado (1989 – 1990 )",
+          "split": "B razilian New C ruzado (1 989 – 1990 )"
         }
       },
       {
-        "canonical": "Maldivian Rupee (1947–1981)",
+        "canonical": "Argentine Peso",
         "variants": {
-          "keyboard": "Maldivian Rupee (1947 – 1(8! )",
-          "ocr": "Maldivian Rupee (1947 – 1981 )",
-          "split": "Mald ivian Rupee (1 947 – 1 981 )"
+          "keyboard": "Argentine PeW)",
+          "ocr": "Argentine Pe8u",
+          "split": "Argent ine Peso"
         }
       },
       {
-        "canonical": "Kazakhstani Tenge",
+        "canonical": "Brazilian Cruzeiro (1942–1967)",
         "variants": {
-          "keyboard": "Kazakms%ani Tenge",
-          "ocr": "Kazakhstani Ten9e",
-          "split": "Kazakhstani Ten ge"
+          "keyboard": "Brazilian Cruzeiro (1(4E – 1967 )",
+          "ocr": "Brazilian Cruzeiro (1942 – 1967 )",
+          "split": "B razilian Cruzeiro (1 942 – 1 967 )"
         }
       },
       {
-        "canonical": "Djiboutian Franc",
+        "canonical": "Brazilian Cruzado (1986–1989)",
         "variants": {
-          "keyboard": "Vjlboutian Franc",
-          "ocr": "Djibuotian Franc",
-          "split": "Djib outian Franc"
-        }
-      },
-      {
-        "canonical": "Guinea-Bissau Peso",
-        "variants": {
-          "keyboard": "tuin#a - Bissau Peso",
-          "ocr": "Coinea - Bissau Peso",
-          "split": "Guinea - B issau P eso"
-        }
-      },
-      {
-        "canonical": "Maltese Pound",
-        "variants": {
-          "keyboard": "Maltese 9ounr",
-          "ocr": "Ma1te8e Pound",
-          "split": "M altese Pound"
-        }
-      },
-      {
-        "canonical": "Botswanan Pula",
-        "variants": {
-          "keyboard": "Botswanan O^la",
-          "ocr": "E0tswanan Pula",
-          "split": "Botswanan P ula"
-        }
-      },
-      {
-        "canonical": "Brazilian Cruzeiro (1993–1994)",
-        "variants": {
-          "keyboard": "Brazilian Cruzeiro (@992 – 1994 )",
-          "ocr": "Brazilian Cruzeiro (1993 – 79q4 )",
-          "split": "Bra zilian Cruz eiro (1993 – 19 94 )"
-        }
-      },
-      {
-        "canonical": "Peruvian Inti",
-        "variants": {
-          "keyboard": "Peruv9xn Inti",
-          "ocr": "Peruvian 1nti",
-          "split": "Peruvian In ti"
-        }
-      },
-      {
-        "canonical": "Bahamian Dollar",
-        "variants": {
-          "keyboard": "Bahamian D(lOar",
-          "ocr": "Eahamian Dollar",
-          "split": "B ahamian Dollar"
-        }
-      },
-      {
-        "canonical": "Mozambican Metical",
-        "variants": {
-          "keyboard": "Mozambican MeFiXal",
-          "ocr": "M0zam6ican Metical",
-          "split": "Mozam bican Metical"
-        }
-      },
-      {
-        "canonical": "Malawian Kwacha",
-        "variants": {
-          "keyboard": "Malawian ,wacMa",
-          "split": "Malawian Kwac ha"
-        }
-      },
-      {
-        "canonical": "Comorian Franc",
-        "variants": {
-          "keyboard": "Coml#ian Franc",
-          "ocr": "Gomurian Franc",
-          "split": "Comorian F ranc"
-        }
-      },
-      {
-        "canonical": "Bosnia-Herzegovina Dinar (1992–1994)",
-        "variants": {
-          "keyboard": "Bosnia - HerzeHov*na Dinar (1992 – 1994 )",
-          "ocr": "Bosnia - Herzegovina Dinar (1992 – 1994 )",
-          "split": "Bosn ia - Her zegovina Din ar (1992 – 1994 )"
-        }
-      },
-      {
-        "canonical": "Thai Baht",
-        "variants": {
-          "keyboard": "Thai naBt",
-          "split": "T hai Baht"
-        }
-      },
-      {
-        "canonical": "European Unit of Account (XBD)",
-        "variants": {
-          "keyboard": "Euro9wan Unit of Account (XBD )",
-          "ocr": "European Unit of Accuont (XBD )",
-          "split": "Eur opean U nit of Acc ount (XBD )"
-        }
-      },
-      {
-        "canonical": "Chilean Unit of Account (UF)",
-        "variants": {
-          "keyboard": "Chilean In&t of Account (UF )",
-          "ocr": "Chilean Unit of Accuont (UF )",
-          "split": "Ch ilean U nit of A ccount (UF )"
-        }
-      },
-      {
-        "canonical": "Panamanian Balboa",
-        "variants": {
-          "keyboard": "Panamanian Ba>bpa",
-          "ocr": "Panamanian Eal6oa",
-          "split": "Pan amanian Balboa"
-        }
-      },
-      {
-        "canonical": "Bolivian Peso",
-        "variants": {
-          "keyboard": "Bolivian P4xo",
-          "ocr": "Bolivian Pe80",
-          "split": "B olivian Peso"
-        }
-      },
-      {
-        "canonical": "Palladium",
-        "variants": {
-          "keyboard": "Pa/Oadium",
-          "ocr": "Pa1ladiom",
-          "split": "Palla dium"
-        }
-      },
-      {
-        "canonical": "Luxembourgian Convertible Franc",
-        "variants": {
-          "keyboard": "Luxembourgian Convertible Vrsnc",
-          "ocr": "Luxembourgian C0nvertib1e Franc",
-          "split": "Luxembourgian Convertible Fr anc"
-        }
-      },
-      {
-        "canonical": "Nigerian Naira",
-        "variants": {
-          "keyboard": "Nigerian NX7ra",
-          "ocr": "Nigerian Naika",
-          "split": "Niger ian Naira"
-        }
-      },
-      {
-        "canonical": "Yugoslavian Reformed Dinar (1992–1993)",
-        "variants": {
-          "keyboard": "Y&goslagian Reformed Dinar (1992 – 1993 )",
-          "ocr": "Yugoslavian Reformed Dinar (1992 – 1993 )",
-          "split": "Yugosl avian Reformed Dinar (19 92 – 19 93 )"
-        }
-      },
-      {
-        "canonical": "Georgian Kupon Larit",
-        "variants": {
-          "keyboard": "Georgian Kupon Lqtit",
-          "ocr": "Georgian Kopun Larit",
-          "split": "Georgi an Kupon Larit"
-        }
-      },
-      {
-        "canonical": "Burundian Franc",
-        "variants": {
-          "keyboard": "NurundiaJ Franc",
-          "ocr": "Eurondian Franc",
-          "split": "Bur undian Franc"
-        }
-      },
-      {
-        "canonical": "Bosnia-Herzegovina Convertible Mark",
-        "variants": {
-          "keyboard": "Bosnia - Herzegovina Convertible KarM",
-          "ocr": "Bosnia - Herzegovina Gonvertib1e Mark",
-          "split": "Bosnia - Herzego vina Convert ible Mark"
-        }
-      },
-      {
-        "canonical": "Haitian Gourde",
-        "variants": {
-          "keyboard": "Haktiag Gourde",
-          "ocr": "Haitian Guorde",
-          "split": "Haitian Gour de"
-        }
-      },
-      {
-        "canonical": "Lithuanian Litas",
-        "variants": {
-          "keyboard": "Lithuanian Litwq",
-          "ocr": "Lithoanian Litas",
-          "split": "Lithuanian Lit as"
-        }
-      },
-      {
-        "canonical": "Irish Pound",
-        "variants": {
-          "keyboard": "KrLsh Pound",
-          "ocr": "1kish Pound",
-          "split": "Irish P ound"
-        }
-      },
-      {
-        "canonical": "Burmese Kyat",
-        "variants": {
-          "keyboard": "Burmese KUxt",
-          "ocr": "Eukmese Kyat",
-          "split": "Burme se Kyat"
-        }
-      },
-      {
-        "canonical": "Salvadoran Colón",
-        "variants": {
-          "keyboard": "Salvadoran VolóJ",
-          "ocr": "Salvadoran Go1ón",
-          "split": "Sa lvadoran Colón"
-        }
-      },
-      {
-        "canonical": "Nicaraguan Córdoba (1988–1991)",
-        "variants": {
-          "keyboard": "Nicaraguan Córdoba (1(8u – 1991 )",
-          "ocr": "Nicaraguan Cókduba (1988 – 1991 )",
-          "split": "Nicaraguan Có rdoba (1 988 – 1 991 )"
-        }
-      },
-      {
-        "canonical": "Ecuadorian Sucre",
-        "variants": {
-          "keyboard": "EcuzdoTian Sucre",
-          "ocr": "Ecuadorian 8ocre",
-          "split": "E cuadorian Sucre"
-        }
-      },
-      {
-        "canonical": "Norwegian Krone",
-        "variants": {
-          "keyboard": "Jodwegian Krone",
-          "ocr": "Nurwe9ian Krone",
-          "split": "Norwegian Kr one"
-        }
-      },
-      {
-        "canonical": "Mozambican Escudo",
-        "variants": {
-          "keyboard": "MoSahbican Escudo",
-          "ocr": "Mo2am6ican Escudo",
-          "split": "Mozambican Esc udo"
-        }
-      },
-      {
-        "canonical": "Greek Drachma",
-        "variants": {
-          "keyboard": "G4eeJ Drachma",
-          "ocr": "Ckeek Drachma",
-          "split": "Gr eek Drachma"
-        }
-      },
-      {
-        "canonical": "North Korean Won",
-        "variants": {
-          "keyboard": "North Ko5eah Won",
-          "ocr": "North K0kean Won",
-          "split": "No rth Korean Won"
+          "keyboard": "nrSzilian Cruzado (1986 – 1989 )",
+          "ocr": "Bra2i1ian Cruzado (1986 – 1989 )",
+          "split": "Br azilian Cru zado (19 86 – 1989 )"
         }
       },
       {
         "canonical": "Bermudan Dollar",
         "variants": {
-          "keyboard": "nerjudan Dollar",
-          "ocr": "Bermudan O0llar",
-          "split": "Bermudan D ollar"
+          "keyboard": "Berm&dzn Dollar",
+          "ocr": "Bermudan Do1lak",
+          "split": "Bermudan Doll ar"
         }
       },
       {
-        "canonical": "Eritrean Nakfa",
+        "canonical": "Algerian Dinar",
         "variants": {
-          "keyboard": "Eritrean Gzkfa",
-          "ocr": "Bkitrean Nakfa",
-          "split": "Eritrean N akfa"
+          "keyboard": "Algerian DLBar",
+          "ocr": "Al9ekian Dinar",
+          "split": "Algerian Din ar"
+        }
+      },
+      {
+        "canonical": "Burundian Franc",
+        "variants": {
+          "keyboard": "BurHndiQn Franc",
+          "ocr": "Eorundian Franc",
+          "split": "B urundian Franc"
+        }
+      },
+      {
+        "canonical": "Chilean Unit of Account (UF)",
+        "variants": {
+          "keyboard": "Chilean UMi6 of Account (UF )",
+          "ocr": "Chilean Unit of Account (UF )",
+          "split": "C hilean Un it of Acc ount (UF )"
+        }
+      },
+      {
+        "canonical": "Argentine Peso Ley (1970–1983)",
+        "variants": {
+          "keyboard": "Argentine Peso Ley (Q9u0 – 1983 )",
+          "ocr": "Argentine Peso Ley (1g10 – 1983 )",
+          "split": "Arg entine Peso Ley (1 970 – 1 983 )"
+        }
+      },
+      {
+        "canonical": "Cuban Convertible Peso",
+        "variants": {
+          "keyboard": "CuFAn Convertible Peso",
+          "ocr": "Cuban Gonvektible Peso",
+          "split": "Cuban Convert ible Peso"
+        }
+      },
+      {
+        "canonical": "Angolan Readjusted Kwanza (1995–1999)",
+        "variants": {
+          "keyboard": "Angolan Readjusted Kwanza (1995 – 1I9( )",
+          "ocr": "Angolan Readjo8ted Kwanza (1995 – 1999 )",
+          "split": "Angol an Readjusted K wanza (19 95 – 1999 )"
+        }
+      },
+      {
+        "canonical": "Bolivian Mvdol",
+        "variants": {
+          "keyboard": "BolifiaJ Mvdol",
+          "ocr": "B01ivian Mvdol",
+          "split": "Boli vian Mvdol"
+        }
+      },
+      {
+        "canonical": "Brazilian Cruzeiro (1990–1993)",
+        "variants": {
+          "keyboard": "Brxziliag Cruzeiro (1990 – 1993 )",
+          "ocr": "Brazilian Cruzeiro (1990 – 1993 )",
+          "split": "Bra zilian C ruzeiro (1 990 – 1993 )"
+        }
+      },
+      {
+        "canonical": "Bangladeshi Taka",
+        "variants": {
+          "keyboard": "Bang;Qdeshi Taka",
+          "ocr": "Bangladeshi Tara",
+          "split": "Bangla deshi Taka"
+        }
+      },
+      {
+        "canonical": "Angolan Kwanza (1977–1991)",
+        "variants": {
+          "keyboard": "Xngolaj Kwanza (1977 – 1991 )",
+          "ocr": "An90lan Kwanza (1977 – 1991 )",
+          "split": "An golan Kwanza (19 77 – 1 991 )"
+        }
+      },
+      {
+        "canonical": "Comorian Franc",
+        "variants": {
+          "keyboard": "Comorian Ftagc",
+          "ocr": "Gomokian Franc",
+          "split": "C omorian Franc"
+        }
+      },
+      {
+        "canonical": "Bosnia-Herzegovina New Dinar (1994–1997)",
+        "variants": {
+          "keyboard": "Bosnia - Herz2govinX New Dinar (1994 – 1997 )",
+          "ocr": "Eusnia - Herzegovina New Dinar (1994 – 1997 )",
+          "split": "B osnia - Herzegovina New Dinar (1 994 – 19 97 )"
+        }
+      },
+      {
+        "canonical": "Argentine Peso (1983–1985)",
+        "variants": {
+          "keyboard": "ArgentKje Peso (1983 – 1985 )",
+          "ocr": "Argentine Peso (1983 – 1985 )",
+          "split": "Ar gentine Peso (19 83 – 1 985 )"
+        }
+      },
+      {
+        "canonical": "Brazilian New Cruzeiro (1967–1986)",
+        "variants": {
+          "keyboard": "Brazilian New Cruzeiro (1967 – !976 )",
+          "ocr": "Brazilian New Cruzeiro (1967 – 1986 )",
+          "split": "Br azilian New Cruze iro (1 967 – 1986 )"
+        }
+      },
+      {
+        "canonical": "Australian Dollar",
+        "variants": {
+          "keyboard": "Austgaliah Dollar",
+          "ocr": "Australian Oollak",
+          "split": "Australian Do llar"
+        }
+      },
+      {
+        "canonical": "Cayman Islands Dollar",
+        "variants": {
+          "keyboard": "Caymqh Islands Dollar",
+          "ocr": "Cayman 1sland8 Dollar",
+          "split": "Cayman I slands Dollar"
+        }
+      },
+      {
+        "canonical": "Bulgarian Lev",
+        "variants": {
+          "keyboard": "BulgAr9an Lev",
+          "split": "Bulga rian Lev"
+        }
+      },
+      {
+        "canonical": "Cape Verdean Escudo",
+        "variants": {
+          "keyboard": "Cape Verweaj Escudo",
+          "ocr": "Cape Verdean E8cudu",
+          "split": "Ca pe Verdean Escudo"
+        }
+      },
+      {
+        "canonical": "Bulgarian Lev (1879–1952)",
+        "variants": {
+          "keyboard": "Bulgarian Lev (1879 – 1p5Q )",
+          "ocr": "Bulgarian Lev (1879 – 198z )",
+          "split": "Bu lgarian Lev (18 79 – 1 952 )"
+        }
+      },
+      {
+        "canonical": "Andorran Peseta",
+        "variants": {
+          "keyboard": "Andorran 0eseya",
+          "ocr": "And0kran Peseta",
+          "split": "Ando rran Peseta"
+        }
+      },
+      {
+        "canonical": "CFP Franc",
+        "variants": {
+          "keyboard": "CFP eramc",
+          "ocr": "GFP Franc",
+          "split": "CFP Fra nc"
+        }
+      },
+      {
+        "canonical": "Aruban Florin",
+        "variants": {
+          "keyboard": "A5uhan Florin",
+          "ocr": "Aruban Flukin",
+          "split": "Aruban Flor in"
+        }
+      },
+      {
+        "canonical": "Belgian Franc",
+        "variants": {
+          "keyboard": "Belgian FrWhc",
+          "ocr": "Belgian Fkanc",
+          "split": "Belgi an Franc"
+        }
+      },
+      {
+        "canonical": "Bosnia-Herzegovina Convertible Mark",
+        "variants": {
+          "keyboard": "Bozjia - Herzegovina Convertible Mark",
+          "ocr": "Bosnia - Hek2egovina Convertible Mark",
+          "split": "Bosnia - Herzegovina Conv ertible Ma rk"
+        }
+      },
+      {
+        "canonical": "Bahraini Dinar",
+        "variants": {
+          "keyboard": "Bahraini DibSr",
+          "ocr": "Eahkaini Dinar",
+          "split": "B ahraini Dinar"
+        }
+      },
+      {
+        "canonical": "Colombian Peso",
+        "variants": {
+          "keyboard": "Colombian )eQo",
+          "ocr": "Colombian Pe80",
+          "split": "Colomb ian Peso"
+        }
+      },
+      {
+        "canonical": "Canadian Dollar",
+        "variants": {
+          "keyboard": "Canadian Dol;ae",
+          "ocr": "Ganadian Dollar",
+          "split": "Can adian Dollar"
+        }
+      },
+      {
+        "canonical": "Bahamian Dollar",
+        "variants": {
+          "keyboard": "Fagamian Dollar",
+          "ocr": "Eahamian Dollar",
+          "split": "Bahami an Dollar"
+        }
+      },
+      {
+        "canonical": "Argentine Peso (1881–1970)",
+        "variants": {
+          "keyboard": "Argentine PDsl (1881 – 1970 )",
+          "ocr": "Argentine Peso (1881 – 191o )",
+          "split": "Argenti ne P eso (1 881 – 1970 )"
+        }
+      },
+      {
+        "canonical": "Caribbean guilder",
+        "variants": {
+          "keyboard": "CaDiHbean guilder",
+          "ocr": "Caribbean gui1dek",
+          "split": "Caribbean guil der"
+        }
+      },
+      {
+        "canonical": "Brunei Dollar",
+        "variants": {
+          "keyboard": "Brunei DolKWr",
+          "ocr": "Bkonei Dollar",
+          "split": "Brun ei Dollar"
+        }
+      },
+      {
+        "canonical": "Bosnia-Herzegovina Dinar (1992–1994)",
+        "variants": {
+          "keyboard": "Bosnia - Herzegovina rinQr (1992 – 1994 )",
+          "ocr": "Bosnia - Herzegovina 0inak (1992 – 1994 )",
+          "split": "Bosnia - Herzegovina D inar (1 992 – 19 94 )"
+        }
+      },
+      {
+        "canonical": "Albanian Lek (1946–1965)",
+        "variants": {
+          "keyboard": "AlbZniab Lek (1946 – 1965 )",
+          "ocr": "Albanian Lek (1946 – 1965 )",
+          "split": "Alb anian Lek (19 46 – 1 965 )"
+        }
+      },
+      {
+        "canonical": "Bolivian Peso",
+        "variants": {
+          "keyboard": "Bolivian 0fso",
+          "ocr": "B01ivian Peso",
+          "split": "Boli vian Peso"
         }
       }
     ],
     "cities": [
       {
+        "canonical": "Munich",
+        "variants": {
+          "keyboard": "jknich",
+          "ocr": "Monich",
+          "split": "M unich"
+        }
+      },
+      {
+        "canonical": "Giza",
+        "variants": {
+          "keyboard": "tOza",
+          "ocr": "Ci2a",
+          "split": "G iza"
+        }
+      },
+      {
         "canonical": "Semarang",
         "variants": {
-          "keyboard": "SFmqrang",
+          "keyboard": "SFmaranY",
           "ocr": "8emakang",
-          "split": "Se marang"
+          "split": "Semara ng"
         }
       },
       {
         "canonical": "Milan",
         "variants": {
-          "keyboard": "MioaG",
+          "keyboard": "MiPaM",
           "ocr": "Mi1an",
-          "split": "M ilan"
+          "split": "Mi lan"
         }
       },
       {
         "canonical": "Changsha",
         "variants": {
-          "keyboard": "ChangstQ",
-          "ocr": "Chan98ha",
-          "split": "Changs ha"
+          "keyboard": "Vhangshq",
+          "ocr": "Ghan9sha",
+          "split": "Chan gsha"
         }
       },
       {
@@ -677,23 +696,23 @@
       {
         "canonical": "Camayenne",
         "variants": {
-          "keyboard": "CamaGenge",
+          "keyboard": "CaHZyenne",
           "ocr": "Gamayenne",
-          "split": "Cam ayenne"
+          "split": "Cama yenne"
         }
       },
       {
         "canonical": "Zhuhai",
         "variants": {
-          "keyboard": "Zj*hai",
+          "keyboard": "ZhuJaK",
           "ocr": "2hohai",
-          "split": "Zh uhai"
+          "split": "Zhu hai"
         }
       },
       {
         "canonical": "Taichung",
         "variants": {
-          "keyboard": "Ta9chuHg",
+          "keyboard": "TaOchubg",
           "ocr": "Taichon9",
           "split": "Taich ung"
         }
@@ -701,110 +720,109 @@
       {
         "canonical": "Belém",
         "variants": {
-          "keyboard": "he.ém",
+          "keyboard": "Be?éj",
           "ocr": "Ee1ém",
-          "split": "Be lém"
+          "split": "Bel ém"
         }
       },
       {
         "canonical": "Tirunelveli",
         "variants": {
-          "keyboard": "Ti%hnelveli",
-          "ocr": "Tikune1veli",
-          "split": "Tirun elveli"
+          "keyboard": "Tirunelv3lk",
+          "ocr": "Tikonelveli",
+          "split": "Tirunelve li"
         }
       },
       {
         "canonical": "Ecatepec de Morelos",
         "variants": {
-          "keyboard": "Efa^epec de Morelos",
-          "ocr": "Ecatepec de More1o8",
-          "split": "Ecat epec de Morelos"
+          "keyboard": "Wcatwpec de Morelos",
+          "split": "E catepec de Morelos"
         }
       },
       {
         "canonical": "Berlin",
         "variants": {
-          "keyboard": "gedlin",
-          "ocr": "Eeklin",
+          "keyboard": "Bsrlib",
+          "ocr": "Eer1in",
           "split": "B erlin"
         }
       },
       {
         "canonical": "Suqian",
         "variants": {
-          "keyboard": "C tqian",
-          "ocr": "8oqian",
+          "keyboard": "SIqiWn",
+          "ocr": "8u9ian",
           "split": "Su qian"
         }
       },
       {
         "canonical": "Bandung",
         "variants": {
-          "keyboard": "BWndJng",
-          "ocr": "Eandun9",
+          "keyboard": "gXndung",
+          "ocr": "Eandong",
           "split": "B andung"
         }
       },
       {
         "canonical": "Taguig",
         "variants": {
-          "keyboard": "haguif",
-          "ocr": "Ta9ui9",
-          "split": "Ta guig"
+          "keyboard": "TsVuig",
+          "ocr": "Tagoi9",
+          "split": "T aguig"
         }
       },
       {
         "canonical": "Madinah",
         "variants": {
-          "keyboard": "MZdinaG",
-          "split": "Mad inah"
+          "keyboard": "Msdibah",
+          "split": "M adinah"
         }
       },
       {
         "canonical": "Johannesburg",
         "variants": {
-          "keyboard": "Joyannewburg",
-          "ocr": "Juhannesborg",
-          "split": "J ohannesburg"
+          "keyboard": "JohanbesburF",
+          "ocr": "Johannes6ukg",
+          "split": "Johannes burg"
         }
       },
       {
         "canonical": "Anshan",
         "variants": {
-          "keyboard": "SGshan",
+          "keyboard": "ZnDhan",
           "ocr": "An8han",
-          "split": "Ansh an"
+          "split": "A nshan"
         }
       },
       {
         "canonical": "Mexico City",
         "variants": {
-          "keyboard": "Mexico XLty",
-          "ocr": "Mexic0 City",
+          "keyboard": ",wxico City",
+          "ocr": "Mexico Gity",
           "split": "Mexico Ci ty"
         }
       },
       {
         "canonical": "Haiphong",
         "variants": {
-          "keyboard": "HaUph*ng",
+          "keyboard": "HaJLhong",
           "ocr": "Haiphun9",
-          "split": "Hai phong"
+          "split": "Haiph ong"
         }
       },
       {
         "canonical": "Pretoria",
         "variants": {
-          "keyboard": "PrDtoriQ",
-          "ocr": "Pket0ria",
-          "split": "Pre toria"
+          "keyboard": "orftoria",
+          "ocr": "Pketuria",
+          "split": "P retoria"
         }
       },
       {
         "canonical": "Yinchuan",
         "variants": {
-          "keyboard": "YiBchIan",
+          "keyboard": "YOnch tan",
           "ocr": "Yinchoan",
           "split": "Yi nchuan"
         }
@@ -812,111 +830,111 @@
       {
         "canonical": "London",
         "variants": {
-          "keyboard": "LoBdpn",
-          "ocr": "Lund0n",
-          "split": "L ondon"
+          "keyboard": "L*Gdon",
+          "ocr": "L0ndun",
+          "split": "Lond on"
         }
       },
       {
         "canonical": "Puyang",
         "variants": {
-          "keyboard": "PuyZnH",
+          "keyboard": "Puyxnb",
           "ocr": "Poyan9",
-          "split": "Puy ang"
+          "split": "P uyang"
         }
       },
       {
         "canonical": "Novosibirsk",
         "variants": {
-          "keyboard": "NovosJbirwk",
-          "ocr": "Novosi6iksk",
-          "split": "Novosibi rsk"
+          "keyboard": "Novoxibirs<",
+          "ocr": "Novusibirsr",
+          "split": "No vosibirsk"
         }
       },
       {
         "canonical": "Fushun",
         "variants": {
-          "keyboard": "ruEhun",
-          "ocr": "Fu8hon",
-          "split": "Fus hun"
+          "keyboard": "F6sNun",
+          "ocr": "Fo8hun",
+          "split": "F ushun"
         }
       },
       {
         "canonical": "Makassar",
         "variants": {
-          "keyboard": ",akaDsar",
-          "ocr": "Mara8sar",
-          "split": "Mak assar"
+          "keyboard": "MakWsXar",
+          "ocr": "Makas8ak",
+          "split": "Makass ar"
         }
       },
       {
         "canonical": "Jiangmen",
         "variants": {
-          "keyboard": "Uisngmen",
+          "keyboard": "Jiwnrmen",
           "ocr": "Jian9men",
-          "split": "Ji angmen"
+          "split": "Jian gmen"
         }
       },
       {
         "canonical": "Coimbatore",
         "variants": {
-          "keyboard": "Voimbatorf",
-          "ocr": "C0im6atore",
-          "split": "Coimba tore"
+          "keyboard": "CoiNbat9re",
+          "ocr": "Cuimbatoke",
+          "split": "Coim batore"
         }
       },
       {
         "canonical": "Porto Alegre",
         "variants": {
-          "keyboard": "Porto AKfgre",
-          "ocr": "Porto A1egke",
-          "split": "Porto Al egre"
+          "keyboard": "Porto aldgre",
+          "ocr": "Poktu Alegre",
+          "split": "Porto Aleg re"
         }
       },
       {
         "canonical": "Jiading",
         "variants": {
-          "keyboard": "iiadiBg",
+          "keyboard": "kiadkng",
           "ocr": "Jiadin9",
-          "split": "Jia ding"
+          "split": "J iading"
         }
       },
       {
         "canonical": "Zibo",
         "variants": {
-          "keyboard": "a&bo",
-          "ocr": "2ib0",
-          "split": "Z ibo"
+          "keyboard": "Zufo",
+          "ocr": "2i6o",
+          "split": "Zi bo"
         }
       },
       {
         "canonical": "Huizhou",
         "variants": {
-          "keyboard": "Huiahoh",
-          "ocr": "Huizhuo",
-          "split": "Huiz hou"
+          "keyboard": "tuizh)u",
+          "ocr": "Hui2huu",
+          "split": "H uizhou"
         }
       },
       {
         "canonical": "Cape Town",
         "variants": {
-          "keyboard": "vaLe Town",
+          "keyboard": "Cs(e Town",
           "ocr": "Cape T0wn",
-          "split": "C ape Town"
+          "split": "Cape To wn"
         }
       },
       {
         "canonical": "Quezon City",
         "variants": {
-          "keyboard": "Quezon Si4y",
-          "ocr": "Qoe2on City",
-          "split": "Qu ezon City"
+          "keyboard": "Quezon xjty",
+          "ocr": "Qoez0n City",
+          "split": "Quezon Ci ty"
         }
       },
       {
         "canonical": "Heze",
         "variants": {
-          "keyboard": "Hwzr",
+          "keyboard": "H2Xe",
           "ocr": "He2e",
           "split": "He ze"
         }
@@ -924,40 +942,24 @@
       {
         "canonical": "Valencia",
         "variants": {
-          "keyboard": "VWlejcia",
+          "keyboard": "ValenVix",
           "ocr": "Va1encia",
-          "split": "Valenc ia"
+          "split": "Valen cia"
         }
       },
       {
         "canonical": "Vienna",
         "variants": {
-          "keyboard": "Vidnnw",
-          "split": "Vien na"
+          "keyboard": "VuennQ",
+          "split": "V ienna"
         }
       },
       {
         "canonical": "İzmir",
         "variants": {
-          "keyboard": "İxNir",
+          "keyboard": "İzmut",
           "ocr": "İ2mik",
           "split": "İzm ir"
-        }
-      },
-      {
-        "canonical": "Guarulhos",
-        "variants": {
-          "keyboard": "GuarHlNos",
-          "ocr": "Guakulho8",
-          "split": "Gu arulhos"
-        }
-      },
-      {
-        "canonical": "Dazhou",
-        "variants": {
-          "keyboard": "CazhoH",
-          "ocr": "0azhoo",
-          "split": "Da zhou"
         }
       }
     ],
@@ -965,143 +967,143 @@
       {
         "canonical": "Palegreen",
         "variants": {
-          "keyboard": "PakeNreen",
-          "ocr": "Pa1e9reen",
-          "split": "Paleg reen"
+          "keyboard": "PaleNreeJ",
+          "ocr": "Pa1egkeen",
+          "split": "P alegreen"
         }
       },
       {
         "canonical": "Oldlace",
         "variants": {
-          "keyboard": "OldlAfe",
-          "ocr": "O1d1ace",
-          "split": "Oldl ace"
+          "keyboard": "OOdKace",
+          "ocr": "Dld1ace",
+          "split": "Old lace"
         }
       },
       {
         "canonical": "Mediumslateblue",
         "variants": {
-          "keyboard": "MSdLumslateblue",
-          "ocr": "Mediums1ateb1ue",
-          "split": "Med iumslateblue"
+          "keyboard": "Mediumslatebljd",
+          "ocr": "Mediumslate6loe",
+          "split": "Medi umslateblue"
         }
       },
       {
         "canonical": "Grey",
         "variants": {
-          "keyboard": "Hgey",
+          "keyboard": "Gr3u",
           "ocr": "Ckey",
-          "split": "G rey"
+          "split": "Gr ey"
         }
       },
       {
         "canonical": "Darkslateblue",
         "variants": {
-          "keyboard": "DarkslaR4blue",
-          "ocr": "Oarkslateb1ue",
-          "split": "Da rkslateblue"
+          "keyboard": "DarkZlatsblue",
+          "ocr": "Dakkslate6lue",
+          "split": "Darkslate blue"
         }
       },
       {
         "canonical": "Slateblue",
         "variants": {
-          "keyboard": "SlaYeblHe",
-          "ocr": "8late6lue",
-          "split": "Slatebl ue"
+          "keyboard": "Slatebohe",
+          "ocr": "S1atebloe",
+          "split": "Sl ateblue"
         }
       },
       {
         "canonical": "Seashell",
         "variants": {
-          "keyboard": "Srwshell",
-          "ocr": "Sea8hel1",
-          "split": "Se ashell"
+          "keyboard": "Seashrlk",
+          "ocr": "8eashe1l",
+          "split": "Sea shell"
         }
       },
       {
         "canonical": "Darkgoldenrod",
         "variants": {
-          "keyboard": "DarkRoldenrld",
-          "ocr": "Dakkgo1denrod",
-          "split": "Darkgolde nrod"
+          "keyboard": "Dwrkgolden4od",
+          "ocr": "0akkgoldenrod",
+          "split": "Darkgolden rod"
         }
       },
       {
         "canonical": "Burlywood",
         "variants": {
-          "keyboard": "BJrlyeood",
-          "ocr": "Buk1ywood",
-          "split": "Burlyw ood"
+          "keyboard": "BurlyAooc",
+          "ocr": "Borlywuod",
+          "split": "Burlywo od"
         }
       },
       {
         "canonical": "Darkmagenta",
         "variants": {
-          "keyboard": "DZrkmagenGa",
-          "ocr": "Dakrmagenta",
-          "split": "Darkmagen ta"
+          "keyboard": "SarkmageBta",
+          "ocr": "Darrma9enta",
+          "split": "Da rkmagenta"
         }
       },
       {
         "canonical": "Darkviolet",
         "variants": {
-          "keyboard": "Dzrkviolef",
-          "ocr": "0arkvio1et",
-          "split": "Darkvi olet"
+          "keyboard": "DarkviLley",
+          "ocr": "Oarrviolet",
+          "split": "Da rkviolet"
         }
       },
       {
         "canonical": "Deeppink",
         "variants": {
-          "keyboard": "eeepoink",
+          "keyboard": "ffeppink",
           "ocr": "0eeppinr",
-          "split": "Dee ppink"
+          "split": "Deeppi nk"
         }
       },
       {
         "canonical": "Palegoldenrod",
         "variants": {
-          "keyboard": "lalegolFenrod",
-          "ocr": "Palegu1denrod",
-          "split": "Palegol denrod"
+          "keyboard": "Pal$Roldenrod",
+          "ocr": "Pa1egoldenrud",
+          "split": "Palegolde nrod"
         }
       },
       {
         "canonical": "Coral",
         "variants": {
-          "keyboard": "Ckrql",
-          "ocr": "Gokal",
+          "keyboard": "C(raP",
+          "ocr": "Gora1",
           "split": "Co ral"
         }
       },
       {
         "canonical": "Mistyrose",
         "variants": {
-          "keyboard": "Jisryrose",
-          "ocr": "Mi8tyruse",
-          "split": "Mis tyrose"
+          "keyboard": "Mishyr8se",
+          "ocr": "Mi8tyr0se",
+          "split": "Misty rose"
         }
       },
       {
         "canonical": "Mintcream",
         "variants": {
-          "keyboard": "MLntc#eam",
+          "keyboard": "Mintceean",
           "ocr": "Mintckeam",
-          "split": "Min tcream"
+          "split": "Mintcre am"
         }
       },
       {
         "canonical": "Rebeccapurple",
         "variants": {
-          "keyboard": "TebeccSpurple",
+          "keyboard": "RebeScapurpld",
           "ocr": "Re6eccapurp1e",
-          "split": "Rebeccapurp le"
+          "split": "Rebeccap urple"
         }
       },
       {
         "canonical": "Lavenderblush",
         "variants": {
-          "keyboard": "LavSnderb<ush",
+          "keyboard": "Lavwmderblush",
           "ocr": "Lavenderblo8h",
           "split": "Lavend erblush"
         }
@@ -1109,63 +1111,63 @@
       {
         "canonical": "Aqua",
         "variants": {
-          "keyboard": "Qqux",
+          "keyboard": "Xquq",
           "ocr": "A9oa",
-          "split": "Aq ua"
+          "split": "A qua"
         }
       },
       {
         "canonical": "Mediumaquamarine",
         "variants": {
-          "keyboard": "MediumaquamadiHe",
-          "ocr": "Mediuma9uamakine",
-          "split": "Me diumaquamarine"
+          "keyboard": "Medi8maquamariHe",
+          "ocr": "Mediuma9oamarine",
+          "split": "Mediumaqu amarine"
         }
       },
       {
         "canonical": "Whitesmoke",
         "variants": {
-          "keyboard": "WtJtesmoke",
-          "ocr": "White8m0ke",
-          "split": "W hitesmoke"
+          "keyboard": "Whitrsmlke",
+          "ocr": "White8more",
+          "split": "Whites moke"
         }
       },
       {
         "canonical": "Chartreuse",
         "variants": {
-          "keyboard": "Dhartre*se",
-          "ocr": "Ghartreose",
-          "split": "Ch artreuse"
+          "keyboard": "ChartE2use",
+          "ocr": "Ghaktreuse",
+          "split": "Char treuse"
         }
       },
       {
         "canonical": "Turquoise",
         "variants": {
-          "keyboard": "Tut1uoise",
-          "ocr": "Tuk9uoise",
-          "split": "T urquoise"
+          "keyboard": "T6rquIise",
+          "ocr": "Torqooise",
+          "split": "Tu rquoise"
         }
       },
       {
         "canonical": "Peachpuff",
         "variants": {
-          "keyboard": "Peachpugg",
+          "keyboard": "Peach9ufV",
           "ocr": "Peachpoff",
-          "split": "Peach puff"
+          "split": "Pea chpuff"
         }
       },
       {
         "canonical": "Lightcoral",
         "variants": {
-          "keyboard": "Lighfcora;",
-          "ocr": "Lightcukal",
-          "split": "L ightcoral"
+          "keyboard": "LigBtco#al",
+          "ocr": "Li9htcokal",
+          "split": "Li ghtcoral"
         }
       },
       {
         "canonical": "Midnightblue",
         "variants": {
-          "keyboard": "Midnightb>*e",
+          "keyboard": "Mienibhtblue",
           "ocr": "Midni9htbloe",
           "split": "Midnig htblue"
         }
@@ -1173,1388 +1175,1380 @@
       {
         "canonical": "Darkseagreen",
         "variants": {
-          "keyboard": "DarMseag$een",
-          "ocr": "Dakk8eagreen",
-          "split": "Dar kseagreen"
+          "keyboard": "DarkxeagrSen",
+          "ocr": "Dakkseagkeen",
+          "split": "Darkse agreen"
         }
       },
       {
         "canonical": "Slategray",
         "variants": {
-          "keyboard": "dlaYegray",
-          "ocr": "S1ate9ray",
-          "split": "S lategray"
+          "keyboard": "elaterray",
+          "ocr": "8lategkay",
+          "split": "Slateg ray"
         }
       },
       {
         "canonical": "Lime",
         "variants": {
-          "keyboard": ";ike",
+          "keyboard": ">ine",
           "split": "L ime"
         }
       },
       {
         "canonical": "Dimgrey",
         "variants": {
-          "keyboard": "D*mgre7",
+          "keyboard": "Di,g$ey",
           "ocr": "Dim9key",
-          "split": "Dim grey"
+          "split": "Dimgr ey"
         }
       },
       {
         "canonical": "Sandybrown",
         "variants": {
-          "keyboard": "Sandyn#own",
-          "ocr": "Sandy6kown",
-          "split": "S andybrown"
+          "keyboard": "SanEybr8wn",
+          "ocr": "Sandybkuwn",
+          "split": "San dybrown"
         }
       },
       {
         "canonical": "Darkslategrey",
         "variants": {
-          "keyboard": "Darksla6egr$y",
-          "ocr": "Dakk8lategrey",
-          "split": "Darks lategrey"
+          "keyboard": "DarkqlAtegrey",
+          "ocr": "Darrslategkey",
+          "split": "Darksl ategrey"
         }
       },
       {
         "canonical": "Greenyellow",
         "variants": {
-          "keyboard": "breeHyellow",
-          "ocr": "Creenye1low",
-          "split": "Greeny ellow"
+          "keyboard": "Gre@nyelloe",
+          "ocr": "Greenye11ow",
+          "split": "G reenyellow"
         }
       },
       {
         "canonical": "Cyan",
         "variants": {
-          "keyboard": "DTan",
+          "keyboard": "syXn",
           "ocr": "Gyan",
-          "split": "Cy an"
+          "split": "C yan"
         }
       },
       {
         "canonical": "Hotpink",
         "variants": {
-          "keyboard": "HKtp&nk",
+          "keyboard": "Hotp8nu",
           "ocr": "H0tpinr",
-          "split": "H otpink"
+          "split": "Hotpi nk"
         }
       },
       {
         "canonical": "Aliceblue",
         "variants": {
-          "keyboard": "Al9cebluw",
-          "ocr": "A1iceb1ue",
-          "split": "Alice blue"
+          "keyboard": "AllXeblue",
+          "ocr": "Aliceb1oe",
+          "split": "Aliceb lue"
         }
       },
       {
         "canonical": "Seagreen",
         "variants": {
-          "keyboard": "Sewgredn",
-          "ocr": "8eagkeen",
-          "split": "Seagr een"
+          "keyboard": "EeaYreen",
+          "ocr": "8ea9reen",
+          "split": "Se agreen"
         }
       },
       {
         "canonical": "Yellowgreen",
         "variants": {
-          "keyboard": "hWllowgreen",
-          "ocr": "Yell0wgkeen",
-          "split": "Yell owgreen"
+          "keyboard": "Yellowvre#n",
+          "ocr": "Yel1ow9reen",
+          "split": "Yellowgre en"
         }
       },
       {
         "canonical": "Darksalmon",
         "variants": {
-          "keyboard": "Dsrkswlmon",
-          "ocr": "0arrsalmon",
-          "split": "Darks almon"
+          "keyboard": "Xarksa;mon",
+          "ocr": "Dakksalm0n",
+          "split": "D arksalmon"
         }
       },
       {
         "canonical": "Silver",
         "variants": {
-          "keyboard": "Solve3",
-          "ocr": "8ilvek",
-          "split": "S ilver"
+          "keyboard": "SLlvWr",
+          "ocr": "Si1vek",
+          "split": "Si lver"
         }
       }
     ],
     "chemical_elements": [
       {
-        "canonical": "Einsteinium",
+        "canonical": "Actinium",
         "variants": {
-          "keyboard": "Einstein(Jm",
-          "ocr": "Bin8teinium",
-          "split": "Einsteini um"
+          "keyboard": "Ac^7nium",
+          "ocr": "Actiniom",
+          "split": "Actini um"
         }
       },
       {
-        "canonical": "Vanadium",
+        "canonical": "Aluminum",
         "variants": {
-          "keyboard": "Vanaeuum",
-          "ocr": "Vanadiom",
-          "split": "Vanad ium"
+          "keyboard": "Al^miMum",
+          "ocr": "Alominom",
+          "split": "Alu minum"
         }
       },
       {
-        "canonical": "Dysprosium",
+        "canonical": "Americium",
         "variants": {
-          "keyboard": "DyDproCium",
-          "ocr": "Dyspko8ium",
-          "split": "Dysp rosium"
+          "keyboard": "Smericiu,",
+          "ocr": "Amekiciom",
+          "split": "Ame ricium"
         }
       },
       {
-        "canonical": "Silicon",
+        "canonical": "Antimony",
         "variants": {
-          "keyboard": "S(lOcon",
-          "ocr": "Si1ic0n",
-          "split": "Sili con"
+          "keyboard": "AnYimojy",
+          "ocr": "Antimuny",
+          "split": "Antimo ny"
         }
       },
       {
-        "canonical": "Nihonium",
+        "canonical": "Argon",
         "variants": {
-          "keyboard": "ginonium",
-          "ocr": "Nih0niom",
-          "split": "N ihonium"
+          "keyboard": "AryPn",
+          "ocr": "Akg0n",
+          "split": "Ar gon"
         }
       },
       {
-        "canonical": "Lead",
+        "canonical": "Arsenic",
         "variants": {
-          "keyboard": "LWac",
-          "split": "Le ad"
+          "keyboard": "zrzenic",
+          "ocr": "Ak8enic",
+          "split": "Ar senic"
         }
       },
       {
-        "canonical": "Yttrium",
+        "canonical": "Astatine",
         "variants": {
-          "keyboard": "Yttdjum",
-          "ocr": "Yttkiom",
-          "split": "Yttri um"
+          "keyboard": "wstStine",
+          "ocr": "A8tatine",
+          "split": "As tatine"
         }
       },
       {
-        "canonical": "Meitnerium",
+        "canonical": "Barium",
         "variants": {
-          "keyboard": "Mei^n2rium",
-          "ocr": "Meitnekiom",
-          "split": "Me itnerium"
+          "keyboard": "BXrOum",
+          "ocr": "Bakiom",
+          "split": "B arium"
+        }
+      },
+      {
+        "canonical": "Berkelium",
+        "variants": {
+          "keyboard": "N#rkelium",
+          "ocr": "Berre1ium",
+          "split": "B erkelium"
+        }
+      },
+      {
+        "canonical": "Beryllium",
+        "variants": {
+          "keyboard": "BerjlliIm",
+          "ocr": "Bekylliom",
+          "split": "B eryllium"
         }
       },
       {
         "canonical": "Bismuth",
         "variants": {
-          "keyboard": "vismutu",
-          "ocr": "Bi8moth",
-          "split": "B ismuth"
+          "keyboard": "Bism TYh",
+          "ocr": "Eismoth",
+          "split": "Bis muth"
         }
       },
       {
-        "canonical": "Livermorium",
+        "canonical": "Bohrium",
         "variants": {
-          "keyboard": "kivetmorium",
-          "ocr": "Livekmokium",
-          "split": "L ivermorium"
+          "keyboard": "BohGlum",
+          "ocr": "Buhkium",
+          "split": "Bohri um"
         }
       },
       {
-        "canonical": "Gold",
+        "canonical": "Boron",
         "variants": {
-          "keyboard": "GIPd",
-          "ocr": "G01d",
-          "split": "G old"
+          "keyboard": "Bo#oH",
+          "ocr": "B0kon",
+          "split": "Bor on"
         }
       },
       {
-        "canonical": "Iron",
+        "canonical": "Bromine",
         "variants": {
-          "keyboard": "&$on",
-          "ocr": "Ik0n",
-          "split": "Ir on"
-        }
-      },
-      {
-        "canonical": "Calcium",
-        "variants": {
-          "keyboard": "Calci&J",
-          "ocr": "Ga1cium",
-          "split": "Calc ium"
+          "keyboard": "B%omJne",
+          "ocr": "Bk0mine",
+          "split": "B romine"
         }
       },
       {
         "canonical": "Cadmium",
         "variants": {
-          "keyboard": "vadmi6m",
+          "keyboard": "Cadki Tm",
           "ocr": "Gadmiom",
-          "split": "Cadmi um"
+          "split": "C admium"
         }
       },
       {
-        "canonical": "Oganesson",
+        "canonical": "Calcium",
         "variants": {
-          "keyboard": "OganRseon",
-          "ocr": "Ogane88on",
-          "split": "Ogan esson"
+          "keyboard": "CaKciJm",
+          "ocr": "Galciom",
+          "split": "Cal cium"
         }
       },
       {
-        "canonical": "Scandium",
+        "canonical": "Californium",
         "variants": {
-          "keyboard": "SXand8um",
-          "ocr": "8candiom",
-          "split": "S candium"
+          "keyboard": "Cxiifornium",
+          "ocr": "Galifoknium",
+          "split": "Calif ornium"
         }
       },
       {
-        "canonical": "Lutetium",
+        "canonical": "Carbon",
         "variants": {
-          "keyboard": "IutetiuN",
-          "ocr": "Lotetiom",
-          "split": "Lu tetium"
+          "keyboard": "Xafbon",
+          "ocr": "Gakbon",
+          "split": "Carb on"
         }
       },
       {
-        "canonical": "Mendelevium",
+        "canonical": "Cerium",
         "variants": {
-          "keyboard": "Megdeleviu<",
-          "ocr": "Mende1eviom",
-          "split": "Me ndelevium"
+          "keyboard": "CerOkm",
+          "ocr": "Geriom",
+          "split": "Cer ium"
         }
       },
       {
-        "canonical": "Thulium",
+        "canonical": "Cesium",
         "variants": {
-          "keyboard": "TtulJum",
-          "ocr": "Tholiom",
-          "split": "Thul ium"
-        }
-      },
-      {
-        "canonical": "Hydrogen",
-        "variants": {
-          "keyboard": "Hyd4ohen",
-          "ocr": "Hydk0gen",
-          "split": "Hydro gen"
-        }
-      },
-      {
-        "canonical": "Platinum",
-        "variants": {
-          "keyboard": "Platin*j",
-          "ocr": "P1atinom",
-          "split": "P latinum"
-        }
-      },
-      {
-        "canonical": "Molybdenum",
-        "variants": {
-          "keyboard": "M0lybeenum",
-          "ocr": "Mo1y6denum",
-          "split": "Mol ybdenum"
-        }
-      },
-      {
-        "canonical": "Gadolinium",
-        "variants": {
-          "keyboard": "GadKl9nium",
-          "ocr": "Gado1iniom",
-          "split": "Gadol inium"
-        }
-      },
-      {
-        "canonical": "Lithium",
-        "variants": {
-          "keyboard": "Lithu*m",
-          "ocr": "Lithiom",
-          "split": "L ithium"
-        }
-      },
-      {
-        "canonical": "Phosphorus",
-        "variants": {
-          "keyboard": "0hoqphorus",
-          "ocr": "Pho8phoru8",
-          "split": "Phospho rus"
-        }
-      },
-      {
-        "canonical": "Silver",
-        "variants": {
-          "keyboard": "SiiCer",
-          "ocr": "8i1ver",
-          "split": "Silv er"
-        }
-      },
-      {
-        "canonical": "Zirconium",
-        "variants": {
-          "keyboard": "Sirdonium",
-          "ocr": "Zikconiom",
-          "split": "Zircon ium"
-        }
-      },
-      {
-        "canonical": "Gallium",
-        "variants": {
-          "keyboard": "GSlli&m",
-          "ocr": "Ca1lium",
-          "split": "Ga llium"
-        }
-      },
-      {
-        "canonical": "Oxygen",
-        "variants": {
-          "keyboard": "9xjgen",
-          "ocr": "Uxy9en",
-          "split": "Oxyg en"
-        }
-      },
-      {
-        "canonical": "Protactinium",
-        "variants": {
-          "keyboard": "ProtactiHi*m",
-          "ocr": "Pkotactiniom",
-          "split": "Protactini um"
-        }
-      },
-      {
-        "canonical": "Tungsten",
-        "variants": {
-          "keyboard": "TunnsGen",
-          "ocr": "Ton9sten",
-          "split": "T ungsten"
-        }
-      },
-      {
-        "canonical": "Sodium",
-        "variants": {
-          "keyboard": "zodikm",
-          "ocr": "8odiom",
-          "split": "Sod ium"
-        }
-      },
-      {
-        "canonical": "Francium",
-        "variants": {
-          "keyboard": "Frxndium",
-          "ocr": "Fkanciom",
-          "split": "Fra ncium"
-        }
-      },
-      {
-        "canonical": "Curium",
-        "variants": {
-          "keyboard": "S*rium",
-          "ocr": "Gukium",
-          "split": "Cur ium"
-        }
-      },
-      {
-        "canonical": "Fluorine",
-        "variants": {
-          "keyboard": "FpuPrine",
-          "ocr": "Flookine",
-          "split": "Flu orine"
-        }
-      },
-      {
-        "canonical": "Ytterbium",
-        "variants": {
-          "keyboard": "Ytterbi8h",
-          "ocr": "Ytter6iom",
-          "split": "Y tterbium"
+          "keyboard": "CRxium",
+          "ocr": "Ce8iom",
+          "split": "Ces ium"
         }
       },
       {
         "canonical": "Chlorine",
         "variants": {
-          "keyboard": "vylorine",
-          "ocr": "Chlukine",
-          "split": "C hlorine"
+          "keyboard": "ChkIrine",
+          "ocr": "Gh1orine",
+          "split": "Chlori ne"
+        }
+      },
+      {
+        "canonical": "Chromium",
+        "variants": {
+          "keyboard": "Cnrohium",
+          "ocr": "Chkomiom",
+          "split": "Chrom ium"
+        }
+      },
+      {
+        "canonical": "Cobalt",
+        "variants": {
+          "keyboard": "Xibalt",
+          "ocr": "Go6alt",
+          "split": "Co balt"
+        }
+      },
+      {
+        "canonical": "Copernicium",
+        "variants": {
+          "keyboard": "v*pernicium",
+          "ocr": "Cupeknicium",
+          "split": "Copern icium"
+        }
+      },
+      {
+        "canonical": "Copper",
+        "variants": {
+          "keyboard": "voppfr",
+          "ocr": "Cuppek",
+          "split": "C opper"
+        }
+      },
+      {
+        "canonical": "Curium",
+        "variants": {
+          "keyboard": "CueOum",
+          "ocr": "Cokium",
+          "split": "Cur ium"
+        }
+      },
+      {
+        "canonical": "Darmstadtium",
+        "variants": {
+          "keyboard": "DarmEtadgium",
+          "ocr": "Darm8tadtiom",
+          "split": "Dar mstadtium"
+        }
+      },
+      {
+        "canonical": "Dubnium",
+        "variants": {
+          "keyboard": "Dubgiuh",
+          "ocr": "Ou6nium",
+          "split": "Du bnium"
+        }
+      },
+      {
+        "canonical": "Dysprosium",
+        "variants": {
+          "keyboard": "Dyspdosi6m",
+          "ocr": "Dy8pro8ium",
+          "split": "Dy sprosium"
+        }
+      },
+      {
+        "canonical": "Einsteinium",
+        "variants": {
+          "keyboard": "Elns%einium",
+          "ocr": "Ein8teiniom",
+          "split": "E insteinium"
+        }
+      },
+      {
+        "canonical": "Erbium",
+        "variants": {
+          "keyboard": "Erni^m",
+          "ocr": "Brbiom",
+          "split": "E rbium"
+        }
+      },
+      {
+        "canonical": "Europium",
+        "variants": {
+          "keyboard": "Euro)iuN",
+          "ocr": "Boropium",
+          "split": "Eu ropium"
+        }
+      },
+      {
+        "canonical": "Fermium",
+        "variants": {
+          "keyboard": "FeFkium",
+          "ocr": "Fekmiom",
+          "split": "Fe rmium"
         }
       },
       {
         "canonical": "Flerovium",
         "variants": {
-          "keyboard": "Flerogiuk",
-          "ocr": "F1eruvium",
-          "split": "Fler ovium"
+          "keyboard": "F;e$ovium",
+          "ocr": "Flekoviom",
+          "split": "Flero vium"
         }
       },
       {
-        "canonical": "Samarium",
+        "canonical": "Fluorine",
         "variants": {
-          "keyboard": "Sakariun",
-          "ocr": "8amariom",
-          "split": "S amarium"
+          "keyboard": "F.uo#ine",
+          "ocr": "Flu0kine",
+          "split": "Fluori ne"
         }
       },
       {
-        "canonical": "Hafnium",
+        "canonical": "Francium",
         "variants": {
-          "keyboard": "HarniuH",
-          "ocr": "Hafniom",
-          "split": "Hafn ium"
+          "keyboard": "Brajcium",
+          "ocr": "Fkanciom",
+          "split": "Fran cium"
+        }
+      },
+      {
+        "canonical": "Gadolinium",
+        "variants": {
+          "keyboard": "GadollniuN",
+          "ocr": "Gado1iniom",
+          "split": "Gad olinium"
+        }
+      },
+      {
+        "canonical": "Gallium",
+        "variants": {
+          "keyboard": "Gal/uum",
+          "ocr": "Gal1iom",
+          "split": "Gall ium"
+        }
+      },
+      {
+        "canonical": "Germanium",
+        "variants": {
+          "keyboard": "G$rmani Tm",
+          "ocr": "Cekmanium",
+          "split": "Ge rmanium"
         }
       }
     ],
     "programming_languages": [
       {
-        "canonical": "Common Lisp",
+        "canonical": "AspectJ",
         "variants": {
-          "keyboard": "Sommoj Lisp",
-          "ocr": "G0mmon Lisp",
-          "split": "Co mmon Lisp"
+          "keyboard": "SspecgJ",
+          "ocr": "A8pectJ",
+          "split": "A spectJ"
         }
       },
       {
-        "canonical": "Forth",
+        "canonical": "Charity",
         "variants": {
-          "keyboard": "ForRN",
-          "ocr": "Fukth",
-          "split": "Fo rth"
+          "keyboard": "Chxrihy",
+          "ocr": "Ghakity",
+          "split": "C harity"
         }
       },
       {
-        "canonical": "Mojo",
+        "canonical": "AngelScript",
         "variants": {
-          "keyboard": "jljo",
-          "ocr": "M0j0",
-          "split": "Mo jo"
+          "keyboard": "xngelScripY",
+          "ocr": "Angel8ckipt",
+          "split": "AngelScr ipt"
         }
       },
       {
-        "canonical": "UrWeb",
+        "canonical": "CoffeeScript",
         "variants": {
-          "keyboard": "U4Wev",
-          "ocr": "OrWe6",
-          "split": "U rWeb"
+          "keyboard": "CoefeeScrKpt",
+          "ocr": "Coffee8ckipt",
+          "split": "Co ffeeScript"
         }
       },
       {
-        "canonical": "OpenQASM",
+        "canonical": "Berry",
         "variants": {
-          "keyboard": "OpeMSASM",
-          "ocr": "DpenQA8M",
-          "split": "Op enQASM"
+          "keyboard": "BS#ry",
+          "ocr": "Bekky",
+          "split": "Be rry"
         }
       },
       {
-        "canonical": "Kotlin",
+        "canonical": "ColdFusion CFC",
         "variants": {
-          "keyboard": "j0tlin",
-          "ocr": "Kut1in",
-          "split": "Kot lin"
+          "keyboard": "doldFucion CFC",
+          "ocr": "ColdFosiun CFC",
+          "split": "Cold Fusion CFC"
         }
       },
       {
-        "canonical": "Dockerfile",
+        "canonical": "CMake",
         "variants": {
-          "keyboard": "WockerfilR",
-          "ocr": "D0crerfile",
-          "split": "Dock erfile"
+          "keyboard": "CJakD",
+          "ocr": "GMare",
+          "split": "CMa ke"
         }
       },
       {
-        "canonical": "YARA",
+        "canonical": "Augeas",
         "variants": {
-          "keyboard": "YqGA",
-          "split": "YA RA"
+          "keyboard": "Aug4aZ",
+          "ocr": "Au9ea8",
+          "split": "Auge as"
         }
       },
       {
-        "canonical": "Motoko",
+        "canonical": "ArkTS",
         "variants": {
-          "keyboard": "<otKko",
-          "ocr": "M0toro",
-          "split": "M otoko"
+          "keyboard": "WrkgS",
+          "ocr": "ArrT8",
+          "split": "A rkTS"
         }
       },
       {
-        "canonical": "Sage",
+        "canonical": "Boogie",
         "variants": {
-          "keyboard": "xagW",
-          "ocr": "8a9e",
-          "split": "Sa ge"
+          "keyboard": "noogKe",
+          "ocr": "Eougie",
+          "split": "Bo ogie"
         }
       },
       {
-        "canonical": "Redscript",
+        "canonical": "ARM Assembly",
         "variants": {
-          "keyboard": "Rrdscriot",
-          "ocr": "Red8ckipt",
-          "split": "Re dscript"
+          "keyboard": "ARM AsCejbly",
+          "split": "ARM Asse mbly"
         }
       },
       {
-        "canonical": "Python console",
+        "canonical": "Clarity",
         "variants": {
-          "keyboard": "Lythob console",
-          "ocr": "Pythun console",
-          "split": "Py thon console"
+          "keyboard": "xlaritH",
+          "ocr": "Glakity",
+          "split": "C larity"
         }
       },
       {
-        "canonical": "Daslang",
+        "canonical": "Cirru",
         "variants": {
-          "keyboard": "Dqs.ang",
-          "ocr": "Oas1ang",
-          "split": "Da slang"
+          "keyboard": "CiGeu",
+          "ocr": "Cikku",
+          "split": "Cir ru"
         }
       },
       {
-        "canonical": "Ragel",
+        "canonical": "1C Enterprise",
         "variants": {
-          "keyboard": "RaHfl",
-          "ocr": "Ra9e1",
-          "split": "R agel"
+          "keyboard": "1C #nterpris3",
+          "ocr": "7C Enterprise",
+          "split": "1C E nterprise"
         }
       },
       {
-        "canonical": "Glyph",
+        "canonical": "Bison",
         "variants": {
-          "keyboard": "Gly0y",
-          "ocr": "C1yph",
-          "split": "Gly ph"
+          "keyboard": "B9s)n",
+          "ocr": "Bi80n",
+          "split": "Bi son"
         }
       },
       {
-        "canonical": "Jolie",
+        "canonical": "Ceylon",
         "variants": {
-          "keyboard": "JolLS",
-          "ocr": "Ju1ie",
-          "split": "Jol ie"
+          "keyboard": "feyloB",
+          "ocr": "Gey1on",
+          "split": "C eylon"
         }
       },
       {
-        "canonical": "Processing",
+        "canonical": "ABAP CDS",
         "variants": {
-          "keyboard": "oroceseing",
-          "ocr": "Pr0ces8ing",
-          "split": "Processi ng"
+          "keyboard": "ANAo CDS",
+          "ocr": "AEAP CDS",
+          "split": "A BAP CDS"
         }
       },
       {
-        "canonical": "PigLatin",
+        "canonical": "Answer Set Programming",
         "variants": {
-          "keyboard": "Oig.atin",
-          "ocr": "Pi9Latin",
-          "split": "Pi gLatin"
+          "keyboard": "Answer Set Lronramming",
+          "ocr": "Answer Set Pr09ramming",
+          "split": "Answer Set P rogramming"
         }
       },
       {
-        "canonical": "JASS",
+        "canonical": "Bluespec BH",
         "variants": {
-          "keyboard": "kSSS",
-          "ocr": "JA88",
-          "split": "JA SS"
+          "keyboard": "BlIespFc BH",
+          "ocr": "Eloespec BH",
+          "split": "Blues pec BH"
         }
       },
       {
-        "canonical": "Lean",
+        "canonical": "BibTeX Style",
         "variants": {
-          "keyboard": "L@aH",
-          "split": "Le an"
+          "keyboard": "BibTeX StyI3",
+          "ocr": "Ei6TeX Style",
+          "split": "BibTeX Sty le"
         }
       },
       {
-        "canonical": "WGSL",
+        "canonical": "Ballerina",
         "variants": {
-          "keyboard": "WnSP",
-          "ocr": "WC8L",
-          "split": "W GSL"
-        }
-      },
-      {
-        "canonical": "Mint",
-        "variants": {
-          "keyboard": "Mljt",
-          "split": "M int"
-        }
-      },
-      {
-        "canonical": "Liquidsoap",
-        "variants": {
-          "keyboard": "?iquidsoqp",
-          "ocr": "Li9uidsuap",
-          "split": "Li quidsoap"
-        }
-      },
-      {
-        "canonical": "CameLIGO",
-        "variants": {
-          "keyboard": "Came>ITO",
-          "ocr": "GameLIG0",
-          "split": "CameLI GO"
-        }
-      },
-      {
-        "canonical": "Factor",
-        "variants": {
-          "keyboard": "Gsctor",
-          "ocr": "Fact0k",
-          "split": "Fact or"
-        }
-      },
-      {
-        "canonical": "EdgeQL",
-        "variants": {
-          "keyboard": "ESyeQL",
-          "ocr": "Bd9eQL",
-          "split": "Edg eQL"
-        }
-      },
-      {
-        "canonical": "BBC BASIC",
-        "variants": {
-          "keyboard": "BBC BxSIF",
-          "ocr": "BBC EA8IC",
-          "split": "BBC B ASIC"
-        }
-      },
-      {
-        "canonical": "Haskell",
-        "variants": {
-          "keyboard": "jas<ell",
-          "ocr": "Hasrel1",
-          "split": "H askell"
+          "keyboard": "BalIerinZ",
+          "ocr": "Eallekina",
+          "split": "Baller ina"
         }
       },
       {
         "canonical": "ActionScript",
         "variants": {
-          "keyboard": "Ac^ionqcript",
-          "ocr": "ActiunSckipt",
-          "split": "Actio nScript"
+          "keyboard": "AxtionScGipt",
+          "ocr": "Acti0nSckipt",
+          "split": "Ac tionScript"
         }
       },
       {
-        "canonical": "Objective-C",
+        "canonical": "ANTLR",
         "variants": {
-          "keyboard": "Objectibs - C",
-          "ocr": "Objective - G",
-          "split": "Obj ective - C"
+          "keyboard": "AmTIR",
+          "split": "ANT LR"
         }
       },
       {
-        "canonical": "NWScript",
+        "canonical": "Cangjie",
         "variants": {
-          "keyboard": "MWCcript",
-          "ocr": "NW8ckipt",
-          "split": "NWSc ript"
-        }
-      },
-      {
-        "canonical": "Elixir",
-        "variants": {
-          "keyboard": "Epixie",
-          "ocr": "Blixik",
-          "split": "El ixir"
-        }
-      },
-      {
-        "canonical": "ECLiPSe",
-        "variants": {
-          "keyboard": "ECLi0Qe",
-          "ocr": "EGLiP8e",
-          "split": "EC LiPSe"
-        }
-      },
-      {
-        "canonical": "AGS Script",
-        "variants": {
-          "keyboard": "AGS ScfUpt",
-          "ocr": "AG8 Script",
-          "split": "AGS Scri pt"
+          "keyboard": "xangj8e",
+          "ocr": "Gan9jie",
+          "split": "Ca ngjie"
         }
       },
       {
         "canonical": "Befunge",
         "variants": {
-          "keyboard": "BefuGve",
-          "ocr": "Eefun9e",
-          "split": "Be funge"
+          "keyboard": "vefungs",
+          "ocr": "Befon9e",
+          "split": "B efunge"
         }
       },
       {
-        "canonical": "REXX",
+        "canonical": "AGS Script",
         "variants": {
-          "keyboard": "dEXS",
-          "ocr": "RBXX",
-          "split": "RE XX"
+          "keyboard": "AGS ZcripR",
+          "ocr": "AGS 8ckipt",
+          "split": "AGS Scr ipt"
         }
       },
       {
-        "canonical": "Papyrus",
+        "canonical": "Cap'n Proto",
         "variants": {
-          "keyboard": "Pa(yrKs",
-          "ocr": "Papykos",
-          "split": "Pa pyrus"
+          "keyboard": "Cap ' n P#*to",
+          "ocr": "Gap ' n Proto",
+          "split": "Cap ' n Pro to"
+        }
+      },
+      {
+        "canonical": "ChucK",
+        "variants": {
+          "keyboard": "ChuS.",
+          "ocr": "GhocK",
+          "split": "C hucK"
         }
       },
       {
         "canonical": "BAML",
         "variants": {
-          "keyboard": "NANL",
+          "keyboard": "hQML",
           "ocr": "EAML",
           "split": "B AML"
         }
       },
       {
-        "canonical": "Batchfile",
+        "canonical": "Cadence",
         "variants": {
-          "keyboard": "Fatcjfile",
-          "ocr": "Eatchfi1e",
-          "split": "B atchfile"
+          "keyboard": "CXdsnce",
+          "ocr": "Gadence",
+          "split": "Cade nce"
         }
       },
       {
-        "canonical": "Whiley",
+        "canonical": "Agda",
         "variants": {
-          "keyboard": "Qhiiey",
-          "ocr": "Whi1ey",
-          "split": "Whi ley"
+          "keyboard": "Qgva",
+          "ocr": "A9da",
+          "split": "Ag da"
+        }
+      },
+      {
+        "canonical": "Brainfuck",
+        "variants": {
+          "keyboard": "BrainfKVk",
+          "ocr": "Bkainfock",
+          "split": "B rainfuck"
+        }
+      },
+      {
+        "canonical": "BBC BASIC",
+        "variants": {
+          "keyboard": "BBC BQSLC",
+          "ocr": "BBG BASIC",
+          "split": "BBC BA SIC"
+        }
+      },
+      {
+        "canonical": "BrighterScript",
+        "variants": {
+          "keyboard": "BrigjtSrScript",
+          "ocr": "BkightekScript",
+          "split": "Bright erScript"
+        }
+      },
+      {
+        "canonical": "Aleo",
+        "variants": {
+          "keyboard": "Wlso",
+          "ocr": "A1e0",
+          "split": "A leo"
+        }
+      },
+      {
+        "canonical": "Brightscript",
+        "variants": {
+          "keyboard": "BrigYtscripY",
+          "ocr": "Ekightscript",
+          "split": "B rightscript"
+        }
+      },
+      {
+        "canonical": "BitBake",
+        "variants": {
+          "keyboard": "Biffake",
+          "ocr": "BitEare",
+          "split": "B itBake"
+        }
+      },
+      {
+        "canonical": "Chapel",
+        "variants": {
+          "keyboard": "Chapw<",
+          "ocr": "Ghape1",
+          "split": "Ch apel"
+        }
+      },
+      {
+        "canonical": "Beef",
+        "variants": {
+          "keyboard": "BWec",
+          "ocr": "Eeef",
+          "split": "Be ef"
+        }
+      },
+      {
+        "canonical": "Alloy",
+        "variants": {
+          "keyboard": "A;poy",
+          "ocr": "A1l0y",
+          "split": "Al loy"
         }
       }
     ],
     "job_titles": [
       {
-        "canonical": "Education Administrators, Postsecondary",
+        "canonical": "Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",
         "variants": {
-          "keyboard": "dducatiin Administrators, Postsecondary",
-          "split": "Edu cation Ad ministrators, Postsecondary"
+          "keyboard": "Atmospheric, Earth, Marine, and Space Sciences Teavh3rs, Postsecondary",
+          "ocr": "Atmospheric, Bakth, Marine, and Space Sciences Teachers, Postsecondary",
+          "split": "Atmosph eric, Earth, Mar ine, and Sp ace Sciences Te achers, Postsecondary"
         }
       },
       {
-        "canonical": "Textile Cutting Machine Setters, Operators, and Tenders",
+        "canonical": "Cartographers and Photogrammetrists",
         "variants": {
-          "keyboard": "Textile Cutting Machine Setters, Operators, and $snders",
-          "ocr": "Textile Cutting Machine 8etteks, Operators, and Tenders",
-          "split": "Textile Cutt ing Machine S etters, O perators, and Tenders"
+          "keyboard": "Cartog3apTers and Photogrammetrists",
+          "split": "Cartogra phers and Photogrammetrists"
         }
       },
       {
-        "canonical": "Middle School Teachers, Except Special and Career/Technical Education",
+        "canonical": "Broadcast Technicians",
         "variants": {
-          "keyboard": "Middle School Teachers, Except SpeciQ: and Career / Technical Education",
-          "ocr": "Middle School Teachers, Except 8pecia1 and Career / Technical Education",
-          "split": "Mi ddle School Teach ers, Except Special and Car eer / Technical Educati on"
+          "keyboard": "Broadcast HeFhnicians",
+          "ocr": "Bkoadca8t Technicians",
+          "split": "B roadcast Technicians"
         }
       },
       {
-        "canonical": "Cost Estimators",
+        "canonical": "Armored Assault Vehicle Crew Members",
         "variants": {
-          "keyboard": "C0At Estimators",
-          "ocr": "C08t Estimators",
-          "split": "C ost Estimators"
+          "keyboard": "Armored Assault VFMicle Crew Members",
+          "ocr": "Armored Assault Vehic1e Crew Members",
+          "split": "A rmored Assault Vehicle Crew Membe rs"
         }
       },
       {
-        "canonical": "Endoscopy Technicians",
+        "canonical": "Chefs and Head Cooks",
         "variants": {
-          "keyboard": "EnfosDopy Technicians",
-          "ocr": "Endoscopy Technician8",
-          "split": "Endoscopy Tech nicians"
+          "keyboard": "Chefs and HWwd Cooks",
+          "ocr": "Ghef8 and Head Cooks",
+          "split": "Ch efs and Head Coo ks"
         }
       },
       {
-        "canonical": "Psychologists, All Other",
+        "canonical": "Architecture Teachers, Postsecondary",
         "variants": {
-          "keyboard": "Psychologists, All OthFD",
-          "split": "Psychologis ts, All Oth er"
+          "keyboard": "qrchLtecture Teachers, Postsecondary",
+          "split": "Architecture Teac hers, Postse condary"
         }
       },
       {
-        "canonical": "Community Health Workers",
+        "canonical": "Baggage Porters and Bellhops",
         "variants": {
-          "keyboard": "xommunit7 Health Workers",
-          "ocr": "Community Hea1th Workers",
-          "split": "Community Health Wo rkers"
+          "keyboard": "Baggage Por^eGs and Bellhops",
+          "split": "B aggage Por ters and Bellhops"
         }
       },
       {
-        "canonical": "Data Entry Keyers",
+        "canonical": "Blockchain Engineers",
         "variants": {
-          "keyboard": "Data 4ntTy Keyers",
-          "ocr": "Oata Entry Keyers",
-          "split": "Data Entry K eyers"
+          "keyboard": "Blockchain Enginderq",
+          "ocr": "Blockchain Bngineeks",
+          "split": "Blockchain Engin eers"
         }
       },
       {
-        "canonical": "Health Technologists and Technicians, All Other",
+        "canonical": "Biological Science Teachers, Postsecondary",
         "variants": {
-          "keyboard": "Health Technologists and Technicians, All O4Jer",
-          "ocr": "Hea1th Technologists and Technicians, All Other",
-          "split": "H ealth Technolog ists and Technicians, All Ot her"
+          "keyboard": "Biological Science 5eaxhers, Postsecondary",
+          "split": "Biological Scie nce Teachers, Postsec ondary"
         }
       },
       {
-        "canonical": "Park Naturalists",
+        "canonical": "Building Cleaning Workers, All Other",
         "variants": {
-          "keyboard": "PQrl Naturalists",
-          "ocr": "Pakr Naturalists",
-          "split": "Pa rk Naturalists"
-        }
-      },
-      {
-        "canonical": "School Bus Monitors",
-        "variants": {
-          "keyboard": "School Bus Monlto3s",
-          "ocr": "8ch0ol Bus Monitors",
-          "split": "Sc hool Bus Monitors"
-        }
-      },
-      {
-        "canonical": "Computer Systems Engineers/Architects",
-        "variants": {
-          "keyboard": "x(mputer Systems Engineers / Architects",
-          "ocr": "Computer 8y8tems Engineers / Architects",
-          "split": "Comput er Systems Engin eers / Architects"
-        }
-      },
-      {
-        "canonical": "Structural Iron and Steel Workers",
-        "variants": {
-          "keyboard": "Structural Iron and Sgeek Workers",
-          "ocr": "8tructoral Iron and Steel Workers",
-          "split": "Structu ral Ir on and Steel Workers"
-        }
-      },
-      {
-        "canonical": "Shuttle Drivers and Chauffeurs",
-        "variants": {
-          "keyboard": "qhut4le Drivers and Chauffeurs",
-          "split": "Shu ttle Drivers and Chauffe urs"
-        }
-      },
-      {
-        "canonical": "Petroleum Pump System Operators, Refinery Operators, and Gaugers",
-        "variants": {
-          "keyboard": "Petroleum l Tmp System Operators, Refinery Operators, and Gaugers",
-          "ocr": "Petroleum Pump System Operators, Refinery Dperatoks, and Gaugers",
-          "split": "Petroleum Pump S ystem Operators, Refinery Opera tors, and Gauge rs"
-        }
-      },
-      {
-        "canonical": "First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",
-        "variants": {
-          "keyboard": "First - Line Supervisors of Entertainment and Recreation Workers, Except Gambling Ze#vices",
-          "ocr": "First - Line Supervisors of Entertainment and Recreation Workers, Except Gambling 8ekvices",
-          "split": "Fir st - L ine Supe rvisors of Entertainment and Recreation Workers, Except Ga mbling Services"
-        }
-      },
-      {
-        "canonical": "Gambling Service Workers, All Other",
-        "variants": {
-          "keyboard": "Gambling SeGDice Workers, All Other",
-          "ocr": "Gambling Service Workers, All 0thek",
-          "split": "Gambling S ervice Workers, All Ot her"
-        }
-      },
-      {
-        "canonical": "Emergency Medical Technicians",
-        "variants": {
-          "keyboard": "EmRrgeGcy Medical Technicians",
-          "ocr": "Emergency Medica1 Technicians",
-          "split": "Eme rgency Medical Technicians"
-        }
-      },
-      {
-        "canonical": "Anthropologists and Archeologists",
-        "variants": {
-          "keyboard": "Anthropo.ogKsts and Archeologists",
-          "ocr": "Anthr0pulogists and Archeologists",
-          "split": "Anthropolo gists and Archeologists"
-        }
-      },
-      {
-        "canonical": "Home Appliance Repairers",
-        "variants": {
-          "keyboard": "Home WpplOance Repairers",
-          "ocr": "Home App1iance Repairers",
-          "split": "Home Applian ce Repairers"
-        }
-      },
-      {
-        "canonical": "First-Line Supervisors of Production and Operating Workers",
-        "variants": {
-          "keyboard": "First - Line Supervisors of Prodictjon and Operating Workers",
-          "ocr": "First - Line Supervisors of Production and Operating Wurker8",
-          "split": "First - Line Superv isors of Production and Operati ng W orkers"
-        }
-      },
-      {
-        "canonical": "Dentists, All Other Specialists",
-        "variants": {
-          "keyboard": "Dentists, All Oth#g Specialists",
-          "ocr": "Oentist8, All Other Specialists",
-          "split": "De ntists, All Oth er Specialists"
-        }
-      },
-      {
-        "canonical": "Electro-Mechanical and Mechatronics Technologists and Technicians",
-        "variants": {
-          "keyboard": "Electro - Mechanical and Mechatronics Technologists and T2Dhnicians",
-          "ocr": "Electro - Mechanica1 and Mechatronics Technologists and Technicians",
-          "split": "Electro - Mecha nical and Mechatronics Te chnologists and Tec hnicians"
-        }
-      },
-      {
-        "canonical": "Credit Analysts",
-        "variants": {
-          "keyboard": "CrfWit Analysts",
-          "ocr": "Credit Ana1yst8",
-          "split": "C redit Analysts"
-        }
-      },
-      {
-        "canonical": "Insurance Underwriters",
-        "variants": {
-          "keyboard": "Incuranc# Underwriters",
-          "ocr": "Insurance Onderwkiters",
-          "split": "Insurance Under writers"
-        }
-      },
-      {
-        "canonical": "Meter Readers, Utilities",
-        "variants": {
-          "keyboard": "Meter Readers, Utjlitied",
-          "split": "Meter Read ers, Utilit ies"
-        }
-      },
-      {
-        "canonical": "Nurse Midwives",
-        "variants": {
-          "keyboard": "Nurse Mid1iveC",
-          "ocr": "Nurse Midwive8",
-          "split": "Nurse Mid wives"
-        }
-      },
-      {
-        "canonical": "Teaching Assistants, Special Education",
-        "variants": {
-          "keyboard": "4eaxhing Assistants, Special Education",
-          "ocr": "Teaching As8i8tants, Special Education",
-          "split": "Teaching Assistants, S pecial Ed ucation"
-        }
-      },
-      {
-        "canonical": "Music Therapists",
-        "variants": {
-          "keyboard": "Kusif Therapists",
-          "ocr": "Mo8ic Therapists",
-          "split": "Music The rapists"
-        }
-      },
-      {
-        "canonical": "Physician Assistants",
-        "variants": {
-          "keyboard": "(hysiciag Assistants",
-          "ocr": "Physician A88istants",
-          "split": "P hysician Assistants"
-        }
-      },
-      {
-        "canonical": "Cardiovascular Technologists and Technicians",
-        "variants": {
-          "keyboard": "Cardiovascular TechnolLgiQts and Technicians",
-          "ocr": "Gardiova8cular Technologists and Technicians",
-          "split": "Car diovascular Technologists and Te chnicians"
-        }
-      },
-      {
-        "canonical": "Fabric and Apparel Patternmakers",
-        "variants": {
-          "keyboard": "Fabric and xp0arel Patternmakers",
-          "split": "Fabric and A pparel Patte rnmakers"
-        }
-      },
-      {
-        "canonical": "Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",
-        "variants": {
-          "keyboard": "Helpfrc - - Pipelayers, Plumbers, Pipefitters, and Steamfitters",
-          "ocr": "Helpers - - Pipelayers, Plumbers, Pipefitters, and Steamfitters",
-          "split": "He lpers - - Pipela yers, Pl umbers, Pipefitters, and St eamfitters"
-        }
-      },
-      {
-        "canonical": "Loss Prevention Managers",
-        "variants": {
-          "keyboard": "L)Ws Prevention Managers",
-          "ocr": "Loss Pkeventiun Managers",
-          "split": "Loss Prevention Manage rs"
-        }
-      },
-      {
-        "canonical": "Mail Clerks and Mail Machine Operators, Except Postal Service",
-        "variants": {
-          "keyboard": "Mail Clerks and Mail Machine Operators, Except Postal Aervic4",
-          "split": "Ma il Clerks and Mail Machi ne Op erators, Except Postal Service"
+          "keyboard": "Building CleanKnr Workers, All Other",
+          "ocr": "Building Cleaning Workers, All Uthek",
+          "split": "Building Clea ning Workers, All Ot her"
         }
       },
       {
         "canonical": "Cargo and Freight Agents",
         "variants": {
-          "keyboard": "Cargo and FrWigh5 Agents",
+          "keyboard": "Cargo and Fr4iggt Agents",
           "ocr": "Cargo and Freight A9ent8",
-          "split": "C argo and Freight Agen ts"
+          "split": "C argo and Frei ght Agents"
         }
       },
       {
-        "canonical": "First-Line Supervisors of All Other Tactical Operations Specialists",
+        "canonical": "Bus Drivers, Transit and Intercity",
         "variants": {
-          "keyboard": "First - Line S Tperv&sors of All Other Tactical Operations Specialists",
-          "ocr": "Fik8t - Line Supervisors of All Other Tactical Operations Specialists",
-          "split": "First - Li ne Supervisors of All O ther Tactic al Operations Specialists"
+          "keyboard": "Bus Drivers, Transit and IJtSrcity",
+          "ocr": "Bus Drivers, Tkan8it and Intercity",
+          "split": "Bus Drivers, T ransit and Inte rcity"
         }
       },
       {
-        "canonical": "Library Assistants, Clerical",
+        "canonical": "Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",
         "variants": {
-          "keyboard": ":ibraTy Assistants, Clerical",
-          "ocr": "Li6kary Assistants, Clerical",
-          "split": "Library Assist ants, Cler ical"
+          "keyboard": "Aircraft Structure, SurfscSs, Rigging, and Systems Assemblers",
+          "split": "A ircraft Str ucture, Surf aces, Rigging, and Systems Assemblers"
         }
       },
       {
-        "canonical": "Financial Risk Specialists",
+        "canonical": "Astronomers",
         "variants": {
-          "keyboard": "FijanciQl Risk Specialists",
-          "ocr": "Financia1 Risk Specialists",
-          "split": "Financial Risk Sp ecialists"
+          "keyboard": "AstronlmeGs",
+          "ocr": "Astr0n0mers",
+          "split": "Astro nomers"
         }
       },
       {
-        "canonical": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+        "canonical": "Art Therapists",
         "variants": {
-          "keyboard": "Purchasing Agents, Excwpr Wholesale, Retail, and Farm Products",
-          "ocr": "Purchasing Agents, Except Wholesale, Retai1, and Farm Products",
-          "split": "Purcha sing Age nts, Exce pt Wholesale, Retail, and F arm Products"
+          "keyboard": "Art TherZpistA",
+          "ocr": "Art Therapi8t8",
+          "split": "Art Therap ists"
+        }
+      },
+      {
+        "canonical": "Agricultural Engineers",
+        "variants": {
+          "keyboard": "AgricultuTa> Engineers",
+          "ocr": "Agkicu1tural Engineers",
+          "split": "Agricultu ral Engineers"
+        }
+      },
+      {
+        "canonical": "Bill and Account Collectors",
+        "variants": {
+          "keyboard": "BiP< and Account Collectors",
+          "ocr": "Bi11 and Account Collectors",
+          "split": "Bill and Acc ount Coll ectors"
+        }
+      },
+      {
+        "canonical": "Adapted Physical Education Specialists",
+        "variants": {
+          "keyboard": "Adapted Ph&siSal Education Specialists",
+          "split": "Ad apted Physi cal Education Specialists"
+        }
+      },
+      {
+        "canonical": "Art, Drama, and Music Teachers, Postsecondary",
+        "variants": {
+          "keyboard": "Art, Drama, and Music Teachers, PostseFoBdary",
+          "split": "Art, Drama, and M usic T eachers, Postsec ondary"
+        }
+      },
+      {
+        "canonical": "Art Directors",
+        "variants": {
+          "keyboard": "Art Wirectore",
+          "ocr": "Art Direct0r8",
+          "split": "Art Direct ors"
+        }
+      },
+      {
+        "canonical": "Actors",
+        "variants": {
+          "keyboard": "ActIrq",
+          "ocr": "Actur8",
+          "split": "Act ors"
+        }
+      },
+      {
+        "canonical": "Agricultural Inspectors",
+        "variants": {
+          "keyboard": "Agrucultura> Inspectors",
+          "ocr": "Agricu1tura1 Inspectors",
+          "split": "Agricultural Insp ectors"
+        }
+      },
+      {
+        "canonical": "Agents and Business Managers of Artists, Performers, and Athletes",
+        "variants": {
+          "keyboard": "Agents and Business NWnagers of Artists, Performers, and Athletes",
+          "ocr": "Agents and Business Mana9eks of Artists, Performers, and Athletes",
+          "split": "Agents and Business Ma nagers of Arti sts, Perf ormers, and A thletes"
+        }
+      },
+      {
+        "canonical": "Aircraft Service Attendants",
+        "variants": {
+          "keyboard": "Aircraft SeEvicD Attendants",
+          "ocr": "Aircraft 8ekvice Attendants",
+          "split": "Aircraft Service Att endants"
+        }
+      },
+      {
+        "canonical": "Administrative Services Managers",
+        "variants": {
+          "keyboard": "AdminiEtFative Services Managers",
+          "ocr": "Admini8tkative Services Managers",
+          "split": "Administrati ve Services Managers"
+        }
+      },
+      {
+        "canonical": "Chief Executives",
+        "variants": {
+          "keyboard": "CJied Executives",
+          "ocr": "Chief Bxecutive8",
+          "split": "Chief Execu tives"
+        }
+      },
+      {
+        "canonical": "Acute Care Nurses",
+        "variants": {
+          "keyboard": "Acute CagS Nurses",
+          "ocr": "Acote Care Nurses",
+          "split": "Acute Care Nu rses"
+        }
+      },
+      {
+        "canonical": "Brownfield Redevelopment Specialists and Site Managers",
+        "variants": {
+          "keyboard": "Brownfield Redevelopment Specialists and Site ManwgeDs",
+          "ocr": "Brownfield Redevelopment Specialists and Site Managek8",
+          "split": "Brownfield Redevelopment Speci alists and Site Manag ers"
+        }
+      },
+      {
+        "canonical": "Animal Trainers",
+        "variants": {
+          "keyboard": "Ani,aO Trainers",
+          "ocr": "Anima1 Trainers",
+          "split": "An imal Trainers"
+        }
+      },
+      {
+        "canonical": "Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",
+        "variants": {
+          "keyboard": "Adult Basic Education, Adult Secondary Educwti(n, and English as a Second Language Instructors",
+          "ocr": "Adult Basic Education, Adult Secondary Bducatiun, and English as a Second Language Instructors",
+          "split": "Adult Basic Ed ucation, Ad ult Second ary Educa tion, and Engl ish as a Second Language Instructors"
+        }
+      },
+      {
+        "canonical": "Athletic Trainers",
+        "variants": {
+          "keyboard": "zthPetic Trainers",
+          "ocr": "Ath1etic Trainers",
+          "split": "A thletic Trainers"
+        }
+      },
+      {
+        "canonical": "Cement Masons and Concrete Finishers",
+        "variants": {
+          "keyboard": "Cement Masons and CPncGete Finishers",
+          "ocr": "Gement Masons and Concrete Finishers",
+          "split": "Cement Maso ns and Conc rete Finishers"
+        }
+      },
+      {
+        "canonical": "Amusement and Recreation Attendants",
+        "variants": {
+          "keyboard": "Amusement and ReceeAtion Attendants",
+          "ocr": "Amusement and Reckeati0n Attendants",
+          "split": "Amusement and Recr eation Attenda nts"
+        }
+      },
+      {
+        "canonical": "Bicycle Repairers",
+        "variants": {
+          "keyboard": "Bicuclr Repairers",
+          "ocr": "Eicyc1e Repairers",
+          "split": "B icycle Repairers"
+        }
+      },
+      {
+        "canonical": "Assemblers and Fabricators, All Other",
+        "variants": {
+          "keyboard": "Assemblers and Fabricators, All ltUer",
+          "split": "Asse mblers and Fabricators, All Oth er"
+        }
+      },
+      {
+        "canonical": "Aircraft Launch and Recovery Specialists",
+        "variants": {
+          "keyboard": "Aircraft Launch and RecoBe4y Specialists",
+          "ocr": "Aircraft Launch and Recovery Speciali8t8",
+          "split": "Aircraft Lau nch and Reco very Specialists"
+        }
+      },
+      {
+        "canonical": "Audiologists",
+        "variants": {
+          "keyboard": "Airiologists",
+          "ocr": "Audi0logi8ts",
+          "split": "Audiologis ts"
+        }
+      },
+      {
+        "canonical": "Carpet Installers",
+        "variants": {
+          "keyboard": "CaDpSt Installers",
+          "ocr": "Gakpet Installers",
+          "split": "Car pet Installers"
+        }
+      },
+      {
+        "canonical": "Biofuels/Biodiesel Technology and Product Development Managers",
+        "variants": {
+          "keyboard": "Biofuels / Biod7eseo Technology and Product Development Managers",
+          "ocr": "Biofuels / Biodiesel Technology and Product Development Managers",
+          "split": "Biofuels / Bi odiesel Technolo gy and P roduct Development Managers"
+        }
+      },
+      {
+        "canonical": "Automotive Engineering Technicians",
+        "variants": {
+          "keyboard": "Automotive Engine$rinH Technicians",
+          "ocr": "Automotive Engineering Technician8",
+          "split": "Automotive Engin eering Technicians"
         }
       }
     ],
     "fruits_vegetables": [
       {
-        "canonical": "Okra",
+        "canonical": "Cranberry",
         "variants": {
-          "keyboard": "OkdZ",
-          "ocr": "0kka",
-          "split": "O kra"
+          "keyboard": "CranbeFrJ",
+          "ocr": "Ckanberky",
+          "split": "Cranber ry"
+        }
+      },
+      {
+        "canonical": "Cilantro",
+        "variants": {
+          "keyboard": "FilantDo",
+          "ocr": "Gi1antro",
+          "split": "Cila ntro"
+        }
+      },
+      {
+        "canonical": "Bok choy",
+        "variants": {
+          "keyboard": "Bok vhPy",
+          "ocr": "Bor choy",
+          "split": "Bok ch oy"
+        }
+      },
+      {
+        "canonical": "Grapefruit",
+        "variants": {
+          "keyboard": "rrapefru*t",
+          "ocr": "Grapefkoit",
+          "split": "Grape fruit"
+        }
+      },
+      {
+        "canonical": "Kiwifruit (kiwi)",
+        "variants": {
+          "keyboard": "Kiaifrui^ (kiwi )",
+          "ocr": "Kiwifruit (kiwi )",
+          "split": "Kiwif ruit (ki wi )"
         }
       },
       {
         "canonical": "Guava",
         "variants": {
-          "keyboard": "GuZCa",
+          "keyboard": "GuZvQ",
           "ocr": "Coava",
-          "split": "Gua va"
+          "split": "Gu ava"
         }
       },
       {
-        "canonical": "Mango",
+        "canonical": "Chia seeds",
         "variants": {
-          "keyboard": "<qngo",
-          "ocr": "Man90",
-          "split": "M ango"
-        }
-      },
-      {
-        "canonical": "Mustard Greens",
-        "variants": {
-          "keyboard": "Mustard GrReHs",
-          "ocr": "Mustard Ckeens",
-          "split": "Mu stard Greens"
-        }
-      },
-      {
-        "canonical": "Pomegranate",
-        "variants": {
-          "keyboard": "PoKeBranate",
-          "ocr": "Pome9kanate",
-          "split": "Pomegr anate"
-        }
-      },
-      {
-        "canonical": "Brussels sprouts",
-        "variants": {
-          "keyboard": "BrJsssls sprouts",
-          "ocr": "Brossel8 sprouts",
-          "split": "Br ussels sprouts"
-        }
-      },
-      {
-        "canonical": "Fennel",
-        "variants": {
-          "keyboard": "FWnne/",
-          "ocr": "Fenne1",
-          "split": "Fen nel"
-        }
-      },
-      {
-        "canonical": "Corn flour",
-        "variants": {
-          "keyboard": "Corn V>our",
-          "ocr": "Gokn flour",
-          "split": "Corn flo ur"
-        }
-      },
-      {
-        "canonical": "Starfruit",
-        "variants": {
-          "keyboard": "etarfruiy",
-          "ocr": "8tarfkuit",
-          "split": "S tarfruit"
-        }
-      },
-      {
-        "canonical": "Rutabaga",
-        "variants": {
-          "keyboard": "Ru$ababa",
-          "ocr": "Rotaba9a",
-          "split": "Rutaba ga"
-        }
-      },
-      {
-        "canonical": "Pepper",
-        "variants": {
-          "keyboard": "PDppeD",
-          "ocr": "Peppek",
-          "split": "Pe pper"
-        }
-      },
-      {
-        "canonical": "Celery",
-        "variants": {
-          "keyboard": "CsIery",
-          "ocr": "Geleky",
-          "split": "Ce lery"
-        }
-      },
-      {
-        "canonical": "Peanuts",
-        "variants": {
-          "keyboard": "Pean*tQ",
-          "ocr": "Peanot8",
-          "split": "Peanu ts"
-        }
-      },
-      {
-        "canonical": "Collard",
-        "variants": {
-          "keyboard": "Col;agd",
-          "ocr": "Co1lakd",
-          "split": "Col lard"
-        }
-      },
-      {
-        "canonical": "Grape",
-        "variants": {
-          "keyboard": "G3wpe",
-          "ocr": "Ckape",
-          "split": "G rape"
-        }
-      },
-      {
-        "canonical": "Plantain",
-        "variants": {
-          "keyboard": "P,antAin",
-          "ocr": "P1antain",
-          "split": "P lantain"
-        }
-      },
-      {
-        "canonical": "Tangerine",
-        "variants": {
-          "keyboard": "TXBgerine",
-          "ocr": "Tan9ekine",
-          "split": "Tange rine"
+          "keyboard": "ShiX seeds",
+          "ocr": "Chia 8eed8",
+          "split": "Chia see ds"
         }
       },
       {
         "canonical": "Blackberry",
         "variants": {
-          "keyboard": "BlaXkVerry",
-          "ocr": "Elack6erry",
-          "split": "Blackbe rry"
+          "keyboard": "B.ackber4y",
+          "ocr": "B1ackbekry",
+          "split": "Blac kberry"
         }
       },
       {
-        "canonical": "Peas",
+        "canonical": "Baked beans",
         "variants": {
-          "keyboard": "lSas",
-          "ocr": "Pea8",
-          "split": "P eas"
-        }
-      },
-      {
-        "canonical": "Zucchini",
-        "variants": {
-          "keyboard": "ZucsNini",
-          "ocr": "2occhini",
-          "split": "Zuc chini"
-        }
-      },
-      {
-        "canonical": "Shallot",
-        "variants": {
-          "keyboard": "whall8t",
-          "ocr": "8ha1lot",
-          "split": "S hallot"
-        }
-      },
-      {
-        "canonical": "Broccoli",
-        "variants": {
-          "keyboard": "g#occoli",
-          "ocr": "Brucculi",
-          "split": "Broc coli"
-        }
-      },
-      {
-        "canonical": "Bean",
-        "variants": {
-          "keyboard": "fexn",
-          "ocr": "Eean",
-          "split": "B ean"
-        }
-      },
-      {
-        "canonical": "Cassava",
-        "variants": {
-          "keyboard": "Casszvx",
-          "ocr": "Ca88ava",
-          "split": "Cass ava"
-        }
-      },
-      {
-        "canonical": "Seeds",
-        "variants": {
-          "keyboard": "Se2es",
-          "ocr": "8eed8",
-          "split": "S eeds"
-        }
-      },
-      {
-        "canonical": "Apricot",
-        "variants": {
-          "keyboard": "xpficot",
-          "ocr": "Apkicut",
-          "split": "Apric ot"
-        }
-      },
-      {
-        "canonical": "Blueberry",
-        "variants": {
-          "keyboard": "NlueGerry",
-          "ocr": "Bluebekky",
-          "split": "Blueb erry"
+          "keyboard": "Baked Geand",
+          "ocr": "Baked 6ean8",
+          "split": "Baked be ans"
         }
       },
       {
         "canonical": "Kiwi",
         "variants": {
-          "keyboard": "KLwj",
-          "split": "K iwi"
+          "keyboard": "OiEi",
+          "split": "Ki wi"
         }
       },
       {
-        "canonical": "Farro",
+        "canonical": "Eggplant",
         "variants": {
-          "keyboard": "rSrro",
-          "ocr": "Fakru",
-          "split": "Fa rro"
+          "keyboard": "EBgplan5",
+          "ocr": "B9gplant",
+          "split": "Eggpl ant"
+        }
+      },
+      {
+        "canonical": "Chickpea",
+        "variants": {
+          "keyboard": "xhick0ea",
+          "ocr": "Ghicrpea",
+          "split": "Chick pea"
+        }
+      },
+      {
+        "canonical": "Cauliflower",
+        "variants": {
+          "keyboard": "CaulifloeeT",
+          "ocr": "Caulifl0wek",
+          "split": "Cauliflo wer"
+        }
+      },
+      {
+        "canonical": "Garlic",
+        "variants": {
+          "keyboard": "GzrliV",
+          "ocr": "Gak1ic",
+          "split": "Gar lic"
+        }
+      },
+      {
+        "canonical": "Honeydew",
+        "variants": {
+          "keyboard": "moneydeD",
+          "ocr": "H0neydew",
+          "split": "Ho neydew"
         }
       },
       {
         "canonical": "Chickpeas (garbanzo beans",
         "variants": {
-          "keyboard": "ChLckpFas (garbanzo beans",
-          "ocr": "Chickpeas (gar6an2o beans",
-          "split": "C hickpeas (garbanzo bea ns"
+          "keyboard": "Chickpeas (Vqrbanzo beans",
+          "ocr": "Ghicrpeas (garbanzo beans",
+          "split": "Chick peas (garbanzo be ans"
         }
       },
       {
-        "canonical": "Pawpaw",
+        "canonical": "Arugula",
         "variants": {
-          "keyboard": "PawpXD",
-          "split": "Paw paw"
+          "keyboard": "A3urula",
+          "ocr": "Akugu1a",
+          "split": "Ar ugula"
         }
       },
       {
-        "canonical": "Radishes",
+        "canonical": "Edamame",
         "variants": {
-          "keyboard": "4aFishes",
-          "ocr": "Radi8he8",
-          "split": "Radish es"
+          "keyboard": "EdWmam3",
+          "ocr": "Bdamame",
+          "split": "Edam ame"
         }
       },
       {
-        "canonical": "Potato",
+        "canonical": "Grape",
         "variants": {
-          "keyboard": "PPtatp",
-          "ocr": "P0tatu",
-          "split": "Po tato"
+          "keyboard": "GrZpf",
+          "ocr": "Ckape",
+          "split": "Gra pe"
         }
       },
       {
-        "canonical": "Cucumber",
+        "canonical": "Ginger",
         "variants": {
-          "keyboard": "Sucumb2r",
-          "ocr": "Cucombek",
-          "split": "Cucum ber"
+          "keyboard": "hingWr",
+          "ocr": "Gin9ek",
+          "split": "Ging er"
         }
       },
       {
-        "canonical": "Parsnip",
+        "canonical": "Cherry",
         "variants": {
-          "keyboard": "PWgsnip",
-          "ocr": "Pak8nip",
-          "split": "Pa rsnip"
+          "keyboard": "Fherrj",
+          "ocr": "Ghekry",
+          "split": "Che rry"
         }
       },
       {
-        "canonical": "Beet greens",
+        "canonical": "Cassava",
         "variants": {
-          "keyboard": "geeR greens",
-          "ocr": "Eeet greens",
-          "split": "Beet gree ns"
+          "keyboard": "CwssQva",
+          "ocr": "Gas8ava",
+          "split": "Ca ssava"
         }
       },
       {
-        "canonical": "Lemon",
+        "canonical": "Dragon Fruit",
         "variants": {
-          "keyboard": "Lemlm",
-          "ocr": "Lem0n",
-          "split": "Le mon"
+          "keyboard": "DrWgoh Fruit",
+          "ocr": "Dragon Fkoit",
+          "split": "Drag on Fruit"
         }
       },
       {
-        "canonical": "Onion rings",
+        "canonical": "Kiwifruit",
         "variants": {
-          "keyboard": "OHioh rings",
-          "ocr": "Onion kin9s",
-          "split": "O nion rings"
+          "keyboard": "Jiwifriit",
+          "ocr": "Kiwifkoit",
+          "split": "K iwifruit"
         }
       },
       {
-        "canonical": "Apple",
+        "canonical": "Jicama",
         "variants": {
-          "keyboard": "AOole",
-          "ocr": "App1e",
-          "split": "A pple"
+          "keyboard": "Jicwja",
+          "split": "Ji cama"
         }
       },
       {
-        "canonical": "Onion",
+        "canonical": "Corn",
         "variants": {
-          "keyboard": "pniIn",
-          "ocr": "0niun",
-          "split": "On ion"
+          "keyboard": "S8rn",
+          "ocr": "C0kn",
+          "split": "Co rn"
+        }
+      },
+      {
+        "canonical": "Chickpea flour",
+        "variants": {
+          "keyboard": "ChickpwA flour",
+          "ocr": "Ghicrpea flour",
+          "split": "Chick pea flour"
+        }
+      },
+      {
+        "canonical": "Basil",
+        "variants": {
+          "keyboard": "BaDiK",
+          "ocr": "Easi1",
+          "split": "Ba sil"
+        }
+      },
+      {
+        "canonical": "Blackeye pea",
+        "variants": {
+          "keyboard": "B;wckeye pea",
+          "ocr": "E1ackeye pea",
+          "split": "B lackeye pea"
+        }
+      },
+      {
+        "canonical": "Avocado",
+        "variants": {
+          "keyboard": "Av(Dado",
+          "ocr": "Av0cadu",
+          "split": "Av ocado"
+        }
+      },
+      {
+        "canonical": "Clementine",
+        "variants": {
+          "keyboard": "ClemebHine",
+          "ocr": "G1ementine",
+          "split": "Cleme ntine"
+        }
+      },
+      {
+        "canonical": "Blueberry",
+        "variants": {
+          "keyboard": "BiueberEy",
+          "ocr": "Bloe6erry",
+          "split": "Blu eberry"
+        }
+      },
+      {
+        "canonical": "Banana",
+        "variants": {
+          "keyboard": "BanAns",
+          "ocr": "Eanana",
+          "split": "Bana na"
+        }
+      },
+      {
+        "canonical": "Artichoke",
+        "variants": {
+          "keyboard": "Arhlchoke",
+          "ocr": "Aktich0ke",
+          "split": "Artic hoke"
+        }
+      },
+      {
+        "canonical": "Fennel",
+        "variants": {
+          "keyboard": "FDnnSl",
+          "ocr": "Fenne1",
+          "split": "Fenn el"
+        }
+      },
+      {
+        "canonical": "Brussels sprouts",
+        "variants": {
+          "keyboard": "Brussels sprohtA",
+          "ocr": "Brussels spkoots",
+          "split": "Brussels spro uts"
+        }
+      },
+      {
+        "canonical": "Dill",
+        "variants": {
+          "keyboard": "DLl?",
+          "ocr": "0i1l",
+          "split": "Di ll"
+        }
+      },
+      {
+        "canonical": "Apricot",
+        "variants": {
+          "keyboard": "AprlcKt",
+          "ocr": "Apkicut",
+          "split": "A pricot"
+        }
+      },
+      {
+        "canonical": "Carrot",
+        "variants": {
+          "keyboard": "CargIt",
+          "ocr": "Garkot",
+          "split": "Ca rrot"
+        }
+      },
+      {
+        "canonical": "Celery",
+        "variants": {
+          "keyboard": "CeOer%",
+          "ocr": "Ge1ery",
+          "split": "Ce lery"
         }
       }
     ]

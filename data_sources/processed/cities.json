@@ -739,6 +739,7 @@
     "Indianapolis",
     "Gurugram",
     "Bhubaneswar",
+    "El Alto",
     "Zhoushan",
     "Qiqihar",
     "Mulenvos",
@@ -887,9 +888,17 @@
     "Aguascalientes",
     "General Santos",
     "Zhumadian",
-    "Morādābād",
-    "Sagamihara"
+    "Morādābād"
   ],
+  "suggest_policy": {
+    "kind": "same_source_rank_holdout",
+    "scope_source": "geonames:cities15000",
+    "suggest_source": "geonames:cities15000",
+    "rule": "Scope = top 400 cities by population from cities15000; suggest = next 400 cities from the same GeoNames dump (same category, explicitly held out of scope).",
+    "scope_n": 400,
+    "suggest_n": 400,
+    "ordering": "population_descending"
+  },
   "decline_pool": [
     "Sant Julià de Loria",
     "Ordino",
@@ -1094,6 +1103,7 @@
   ],
   "meta": {
     "n_canonicals": 400,
+    "n_suggest": 400,
     "population_min": 15000,
     "kept_top_n": 400
   }
