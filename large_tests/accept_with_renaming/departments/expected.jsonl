@@ -1,40 +1,40 @@
-{"raw_value": "Human Rseources", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Human Resources"]}}]}
-{"raw_value": "Information Technoology", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Information Technology"]}}]}
-{"raw_value": "Research and Development!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Research and Development"]}}]}
-{"raw_value": "QA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quality Assurance"]}}]}
-{"raw_value": "Public Relations##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Public Relations"]}}]}
-{"raw_value": "Operatiions", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Operations"]}}]}
-{"raw_value": "Markting", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Marketing"]}}]}
-{"raw_value": "aSles", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sales"]}}]}
-{"raw_value": "Fiannce", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Finance"]}}]}
-{"raw_value": "ACCOUNTING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Accounting"]}}]}
-{"raw_value": "Leegal", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Legal"]}}]}
-{"raw_value": "Procurement##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Procurement"]}}]}
-{"raw_value": "Cuustomer Support", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Customer Support"]}}]}
-{"raw_value": "customer success", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Customer Success"]}}]}
-{"raw_value": "Engineering??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Engineering"]}}]}
-{"raw_value": "product management", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Product Management"]}}]}
-{"raw_value": "Dseign", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Design"]}}]}
-{"raw_value": "data analytics", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Data Analytics"]}}]}
-{"raw_value": "Business Development***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Development"]}}]}
-{"raw_value": "Spuply Chain", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Supply Chain"]}}]}
-{"raw_value": "Logitsics", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Logistics"]}}]}
-{"raw_value": "Manuufacturing", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manufacturing"]}}]}
-{"raw_value": "facilities", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Facilities"]}}]}
-{"raw_value": "Secuity", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Security"]}}]}
-{"raw_value": "Compliance??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Compliance"]}}]}
-{"raw_value": "internal audit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Internal Audit"]}}]}
-{"raw_value": "treasury", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Treasury"]}}]}
-{"raw_value": "Payoll", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Payroll"]}}]}
-{"raw_value": "RECRUITING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Recruiting"]}}]}
-{"raw_value": "Leaning and Development", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Learning and Development"]}}]}
-{"raw_value": "Coroprate Communications", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Corporate Communications"]}}]}
+{"raw_value": "Human Resources***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Human Resources"]}}]}
+{"raw_value": "IT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Information Technology"]}}]}
+{"raw_value": "R&D", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Research and Development"]}}]}
+{"raw_value": "quality assurance", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quality Assurance"]}}]}
+{"raw_value": "Public Reations", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Public Relations"]}}]}
+{"raw_value": "Operations!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Operations"]}}]}
+{"raw_value": "marketing", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Marketing"]}}]}
+{"raw_value": "Salles", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sales"]}}]}
+{"raw_value": "Finnance", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Finance"]}}]}
+{"raw_value": "accounting", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Accounting"]}}]}
+{"raw_value": "Legla", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Legal"]}}]}
+{"raw_value": "Procurement!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Procurement"]}}]}
+{"raw_value": "Custoemr Support", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Customer Support"]}}]}
+{"raw_value": "CUSTOMER SUCCESS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Customer Success"]}}]}
+{"raw_value": "Engineerign", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Engineering"]}}]}
+{"raw_value": "Product Management##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Product Management"]}}]}
+{"raw_value": "Desin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Design"]}}]}
+{"raw_value": "Data Annalytics", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Data Analytics"]}}]}
+{"raw_value": "Biz Dev", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Development"]}}]}
+{"raw_value": "Supply CChain", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Supply Chain"]}}]}
+{"raw_value": "LOGISTICS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Logistics"]}}]}
+{"raw_value": "manufacturing", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manufacturing"]}}]}
+{"raw_value": "Faciilities", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Facilities"]}}]}
+{"raw_value": "Securiy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Security"]}}]}
+{"raw_value": "Complaince", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Compliance"]}}]}
+{"raw_value": "Internla Audit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Internal Audit"]}}]}
+{"raw_value": "TREASURY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Treasury"]}}]}
+{"raw_value": "Payorll", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Payroll"]}}]}
+{"raw_value": "Recuiting", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Recruiting"]}}]}
+{"raw_value": "eLarning and Development", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Learning and Development"]}}]}
+{"raw_value": "Corporate Communicatons", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Corporate Communications"]}}]}
 {"raw_value": "investor relations", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Investor Relations"]}}]}
 {"raw_value": "strategy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Strategy"]}}]}
-{"raw_value": "Risk Manageent", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Risk Management"]}}]}
-{"raw_value": "Healt and Safety", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Health and Safety"]}}]}
-{"raw_value": "ADMINISTRATION", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Administration"]}}]}
+{"raw_value": "Risk Managemnt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Risk Management"]}}]}
+{"raw_value": "Healtth and Safety", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Health and Safety"]}}]}
+{"raw_value": "administration", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Administration"]}}]}
 {"raw_value": "FIELD SERVICES", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Field Services"]}}]}
-{"raw_value": "Partnerships!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Partnerships"]}}]}
-{"raw_value": "Merchandisinng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Merchandising"]}}]}
-{"raw_value": "category management", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Category Management"]}}]}
+{"raw_value": "Partnersships", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Partnerships"]}}]}
+{"raw_value": "Mercchandising", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Merchandising"]}}]}
+{"raw_value": "Category Management??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Category Management"]}}]}

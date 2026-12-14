@@ -195,13 +195,14 @@ These do **not** define scope; they only feed rename/decline rows.
 ## How this plugs into generation
 
 ```bash
-python generate_data.py                 # default path
-python generate_data.py --legacy-curated  # old hard-coded pools only
+python generate_data.py
 ```
 
 `generate_data.py` loads `canonicals` as scope and **`suggest_pool` from the
 processed JSON** (the same lists materialized into `labels/*/suggestion.jsonl`).
 The generator must not invent suggest entities for these eight domains.
+Animals and departments stay curated inside `generate_data.py` (no adopted
+source among the 12).
 
 Check a domain quickly:
 

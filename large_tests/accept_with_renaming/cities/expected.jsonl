@@ -1,400 +1,400 @@
-{"raw_value": "SHANGHAI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shanghai"]}}]}
-{"raw_value": "Chongqin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chongqing"]}}]}
-{"raw_value": "Cheengdu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chengdu"]}}]}
-{"raw_value": "Beijin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beijing"]}}]}
-{"raw_value": "guangzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guangzhou"]}}]}
-{"raw_value": "SHENZHEN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shenzhen"]}}]}
-{"raw_value": "Kinhasa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kinshasa"]}}]}
-{"raw_value": "istanbul", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Istanbul"]}}]}
-{"raw_value": "Lago", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lagos"]}}]}
-{"raw_value": "Ho Chi Minh City##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ho Chi Minh City"]}}]}
+{"raw_value": "Shnghai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shanghai"]}}]}
+{"raw_value": "CHONGQING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chongqing"]}}]}
+{"raw_value": "Chendgu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chengdu"]}}]}
+{"raw_value": "Beijjing", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beijing"]}}]}
+{"raw_value": "GUANGZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guangzhou"]}}]}
+{"raw_value": "Shenzhen***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shenzhen"]}}]}
+{"raw_value": "Kinshsaa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kinshasa"]}}]}
+{"raw_value": "ISTANBUL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Istanbul"]}}]}
+{"raw_value": "Lagso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lagos"]}}]}
+{"raw_value": "Ho hCi Minh City", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ho Chi Minh City"]}}]}
 {"raw_value": "TIANJIN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tianjin"]}}]}
-{"raw_value": "Wuha", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuhan"]}}]}
-{"raw_value": "Lahore!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lahore"]}}]}
-{"raw_value": "Xi\u2019an***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xi\u2019an"]}}]}
-{"raw_value": "MUMBAI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mumbai"]}}]}
-{"raw_value": "Sao Paulo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["S\u00e3o Paulo"]}}]}
-{"raw_value": "Mexico Ci ty", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mexico City"]}}]}
-{"raw_value": "Hangzhou!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hangzhou"]}}]}
-{"raw_value": "aKrachi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Karachi"]}}]}
+{"raw_value": "WUHAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuhan"]}}]}
+{"raw_value": "Lahoer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lahore"]}}]}
+{"raw_value": "xi\u2019an", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xi\u2019an"]}}]}
+{"raw_value": "mumbai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mumbai"]}}]}
+{"raw_value": "S\u00e3o Pauloo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["S\u00e3o Paulo"]}}]}
+{"raw_value": "Mexico Gity", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mexico City"]}}]}
+{"raw_value": "Hangzhou!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hangzhou"]}}]}
+{"raw_value": "KARACHI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Karachi"]}}]}
 {"raw_value": "delhi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Delhi"]}}]}
-{"raw_value": "Mosscow", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Moscow"]}}]}
-{"raw_value": "Dhaaka", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dhaka"]}}]}
-{"raw_value": "seoul", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Seoul"]}}]}
-{"raw_value": "Haribn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Harbin"]}}]}
-{"raw_value": "Tokyo!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tokyo"]}}]}
-{"raw_value": "Dognguan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dongguan"]}}]}
-{"raw_value": "CAIRO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cairo"]}}]}
-{"raw_value": "Hefie", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hefei"]}}]}
-{"raw_value": "JohanbesburF", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Johannesburg"]}}]}
-{"raw_value": "Weifanng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Weifang"]}}]}
-{"raw_value": "Nanjnig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanjing"]}}]}
-{"raw_value": "SHENYANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shenyang"]}}]}
-{"raw_value": "Foshhan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Foshan"]}}]}
-{"raw_value": "Londod", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["London"]}}]}
-{"raw_value": "New YYork City", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["New York City"]}}]}
-{"raw_value": "Jakart", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jakarta"]}}]}
-{"raw_value": "Bengaulru", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bengaluru"]}}]}
-{"raw_value": "Jinna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinan"]}}]}
-{"raw_value": "HANOI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hanoi"]}}]}
-{"raw_value": "Taiepi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taipei"]}}]}
-{"raw_value": "Lma", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lima"]}}]}
-{"raw_value": "oBgot\u00e1", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bogot\u00e1"]}}]}
-{"raw_value": "Dailan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dalian"]}}]}
-{"raw_value": "hong kong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hong Kong"]}}]}
+{"raw_value": "MOSCOW", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Moscow"]}}]}
+{"raw_value": "Dhaka!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dhaka"]}}]}
+{"raw_value": "SEOUL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Seoul"]}}]}
+{"raw_value": "Habrin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Harbin"]}}]}
+{"raw_value": "TOKYO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tokyo"]}}]}
+{"raw_value": "Doongguan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dongguan"]}}]}
+{"raw_value": "Cairo!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cairo"]}}]}
+{"raw_value": "HEFEI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hefei"]}}]}
+{"raw_value": "JOHANNESBURG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Johannesburg"]}}]}
+{"raw_value": "Weifng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Weifang"]}}]}
+{"raw_value": "NANJING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanjing"]}}]}
+{"raw_value": "Sehnyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shenyang"]}}]}
+{"raw_value": "FOSHAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Foshan"]}}]}
+{"raw_value": "Londo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["London"]}}]}
+{"raw_value": "new york city", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["New York City"]}}]}
+{"raw_value": "Jkaarta", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jakarta"]}}]}
+{"raw_value": "bengaluru", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bengaluru"]}}]}
+{"raw_value": "Jinan!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinan"]}}]}
+{"raw_value": "Hanoi***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hanoi"]}}]}
+{"raw_value": "TTaipei", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taipei"]}}]}
+{"raw_value": "Lima??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lima"]}}]}
+{"raw_value": "bogot\u00e1", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bogot\u00e1"]}}]}
+{"raw_value": "dalian", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dalian"]}}]}
+{"raw_value": "HONG KONG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hong Kong"]}}]}
 {"raw_value": "baghdad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baghdad"]}}]}
-{"raw_value": "Wuzhon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuzhong"]}}]}
-{"raw_value": "Qinngdao", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qingdao"]}}]}
-{"raw_value": "tehran", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tehran"]}}]}
-{"raw_value": "YANTAI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yantai"]}}]}
-{"raw_value": "Hyderabaad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hyderabad"]}}]}
-{"raw_value": "Rio dde Janeiro", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rio de Janeiro"]}}]}
-{"raw_value": "Suzhou??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Suzhou"]}}]}
-{"raw_value": "uPxi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puxi"]}}]}
-{"raw_value": "zhengzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhengzhou"]}}]}
-{"raw_value": "Ahmedabad##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ahmedabad"]}}]}
-{"raw_value": "Abidajn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abidjan"]}}]}
-{"raw_value": "Naning", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanning"]}}]}
-{"raw_value": "Kunmin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kunming"]}}]}
-{"raw_value": "Shijiazhuang***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shijiazhuang"]}}]}
-{"raw_value": "Chaangchun", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changchun"]}}]}
-{"raw_value": "pudong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pudong"]}}]}
-{"raw_value": "sydney", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sydney"]}}]}
-{"raw_value": "Singaporee", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Singapore"]}}]}
-{"raw_value": "Melbourrne", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Melbourne"]}}]}
-{"raw_value": "Da es Salaam", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dar es Salaam"]}}]}
-{"raw_value": "Saint ePtersburg", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Saint Petersburg"]}}]}
+{"raw_value": "Wuzhog", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuzhong"]}}]}
+{"raw_value": "Qingdao!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qingdao"]}}]}
+{"raw_value": "TEHRAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tehran"]}}]}
+{"raw_value": "Yantai??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yantai"]}}]}
+{"raw_value": "yHderabad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hyderabad"]}}]}
+{"raw_value": "Rio de Janiro", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rio de Janeiro"]}}]}
+{"raw_value": "Suzohu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Suzhou"]}}]}
+{"raw_value": "Puxxi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puxi"]}}]}
+{"raw_value": "ZHENGZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhengzhou"]}}]}
+{"raw_value": "Ahmedaabd", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ahmedabad"]}}]}
+{"raw_value": "abidjan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abidjan"]}}]}
+{"raw_value": "Nanning!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanning"]}}]}
+{"raw_value": "Kunnming", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kunming"]}}]}
+{"raw_value": "Shijizhuang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shijiazhuang"]}}]}
+{"raw_value": "Changchun!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changchun"]}}]}
+{"raw_value": "Pudong??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pudong"]}}]}
+{"raw_value": "ySdney", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sydney"]}}]}
+{"raw_value": "iSngapore", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Singapore"]}}]}
+{"raw_value": "Melbourne??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Melbourne"]}}]}
+{"raw_value": "Dar es Salama", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dar es Salaam"]}}]}
+{"raw_value": "Saint Petersburg***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Saint Petersburg"]}}]}
 {"raw_value": "TAIYUAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taiyuan"]}}]}
-{"raw_value": "alexandria", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Alexandria"]}}]}
-{"raw_value": "BANGKOK", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bangkok"]}}]}
-{"raw_value": "KANO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kano"]}}]}
-{"raw_value": "Santiao", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santiago"]}}]}
-{"raw_value": "aCpe Town", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cape Town"]}}]}
-{"raw_value": "peshawar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Peshawar"]}}]}
+{"raw_value": "ALEXANDRIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Alexandria"]}}]}
+{"raw_value": "Bangkok??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bangkok"]}}]}
+{"raw_value": "kano", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kano"]}}]}
+{"raw_value": "Satniago", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santiago"]}}]}
+{"raw_value": "Cs(e Town", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cape Town"]}}]}
+{"raw_value": "Peshawwar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Peshawar"]}}]}
 {"raw_value": "Ziob", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zibo"]}}]}
-{"raw_value": "Jeddha", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jeddah"]}}]}
-{"raw_value": "CHENNAI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chennai"]}}]}
-{"raw_value": "Klkata", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kolkata"]}}]}
-{"raw_value": "Xiameen", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xiamen"]}}]}
-{"raw_value": "Surt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Surat"]}}]}
-{"raw_value": "yangzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yangzhou"]}}]}
-{"raw_value": "huai'an", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Huai'an"]}}]}
-{"raw_value": "Guiyyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guiyang"]}}]}
-{"raw_value": "YANGON", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yangon"]}}]}
-{"raw_value": "BAO'AN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bao'an"]}}]}
-{"raw_value": "Kabbul", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kabul"]}}]}
-{"raw_value": "NAIROBI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nairobi"]}}]}
-{"raw_value": "Wuxxi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuxi"]}}]}
-{"raw_value": "tOza", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Giza"]}}]}
-{"raw_value": "Lnzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lanzhou"]}}]}
-{"raw_value": "Bamko", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bamako"]}}]}
-{"raw_value": "Ryiadh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Riyadh"]}}]}
-{"raw_value": "FUZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fuzhou"]}}]}
-{"raw_value": "\u00fcr\u00fcmqi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["\u00dcr\u00fcmqi"]}}]}
-{"raw_value": "New Taipei Citty", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["New Taipei City"]}}]}
-{"raw_value": "Nw Territories", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["New Territories"]}}]}
-{"raw_value": "CHATTOGRAM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chattogram"]}}]}
-{"raw_value": "Addis Ababa***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Addis Ababa"]}}]}
-{"raw_value": "Zaozhuuang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zaozhuang"]}}]}
-{"raw_value": "Zhognshan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhongshan"]}}]}
-{"raw_value": "Sahntou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shantou"]}}]}
-{"raw_value": "Lso Angeles", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Los Angeles"]}}]}
-{"raw_value": "FAISALABAD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Faisalabad"]}}]}
-{"raw_value": "DUBAI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dubai"]}}]}
+{"raw_value": "Jeddah##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jeddah"]}}]}
+{"raw_value": "Cennai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chennai"]}}]}
+{"raw_value": "Kolkata***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kolkata"]}}]}
+{"raw_value": "XIAMEN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xiamen"]}}]}
+{"raw_value": "surat", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Surat"]}}]}
+{"raw_value": "Yangzhuo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yangzhou"]}}]}
+{"raw_value": "Huuai'an", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Huai'an"]}}]}
+{"raw_value": "GUIYANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guiyang"]}}]}
+{"raw_value": "Yango", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yangon"]}}]}
+{"raw_value": "Bao'na", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bao'an"]}}]}
+{"raw_value": "Kablu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kabul"]}}]}
+{"raw_value": "nairobi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nairobi"]}}]}
+{"raw_value": "Wuix", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuxi"]}}]}
+{"raw_value": "Gizza", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Giza"]}}]}
+{"raw_value": "lanzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lanzhou"]}}]}
+{"raw_value": "Bamakoo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bamako"]}}]}
+{"raw_value": "riyadh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Riyadh"]}}]}
+{"raw_value": "Fuzhouu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fuzhou"]}}]}
+{"raw_value": "\u00dcR\u00dcMQI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["\u00dcr\u00fcmqi"]}}]}
+{"raw_value": "New Taipei Cityy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["New Taipei City"]}}]}
+{"raw_value": "New Trritories", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["New Territories"]}}]}
+{"raw_value": "Chattogramm", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chattogram"]}}]}
+{"raw_value": "Addi Ababa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Addis Ababa"]}}]}
+{"raw_value": "Zaozhuang!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zaozhuang"]}}]}
+{"raw_value": "ZHONGSHAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhongshan"]}}]}
+{"raw_value": "Shnatou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shantou"]}}]}
+{"raw_value": "Los Angeels", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Los Angeles"]}}]}
+{"raw_value": "faisalabad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Faisalabad"]}}]}
+{"raw_value": "Dubia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dubai"]}}]}
 {"raw_value": "Yokohaa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yokohama"]}}]}
-{"raw_value": "Ninbo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ningbo"]}}]}
-{"raw_value": "Nanhai??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanhai"]}}]}
-{"raw_value": "Casablanca!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Casablanca"]}}]}
-{"raw_value": "IBADAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ibadan"]}}]}
-{"raw_value": "Poyan9", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puyang"]}}]}
-{"raw_value": "Ankara!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ankara"]}}]}
-{"raw_value": "SHIYAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shiyan"]}}]}
-{"raw_value": "Hohhott", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hohhot"]}}]}
-{"raw_value": "Berlinn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Berlin"]}}]}
-{"raw_value": "Tangshan***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tangshan"]}}]}
-{"raw_value": "RAWALPINDI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rawalpindi"]}}]}
-{"raw_value": "L\u00fclian", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["L\u00fcliang"]}}]}
-{"raw_value": "Durbna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Durban"]}}]}
-{"raw_value": "Anhan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anshan"]}}]}
-{"raw_value": "Changzhou!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changzhou"]}}]}
-{"raw_value": "Bsuan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Busan"]}}]}
-{"raw_value": "Madridd", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Madrid"]}}]}
-{"raw_value": "Pyongyang??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pyongyang"]}}]}
-{"raw_value": "PUNE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pune"]}}]}
-{"raw_value": "Datng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Datong"]}}]}
-{"raw_value": "BURSA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bursa"]}}]}
-{"raw_value": "Ghan9sha", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changsha"]}}]}
-{"raw_value": "Qoez0n City", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quezon City"]}}]}
-{"raw_value": "Jaipur##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jaipur"]}}]}
-{"raw_value": "Huuainan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Huainan"]}}]}
-{"raw_value": "Suraaya", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Surabaya"]}}]}
-{"raw_value": "Inccheon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Incheon"]}}]}
-{"raw_value": "Hiakou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Haikou"]}}]}
-{"raw_value": "Caracass", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Caracas"]}}]}
-{"raw_value": "kyiv", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kyiv"]}}]}
-{"raw_value": "\u01302mik", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["\u0130zmir"]}}]}
-{"raw_value": "Huizhou!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Huizhou"]}}]}
+{"raw_value": "NINGBO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ningbo"]}}]}
+{"raw_value": "NANHAI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanhai"]}}]}
+{"raw_value": "Casablanca??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Casablanca"]}}]}
+{"raw_value": "Ibaan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ibadan"]}}]}
+{"raw_value": "Puyang??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puyang"]}}]}
+{"raw_value": "Ankkara", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ankara"]}}]}
+{"raw_value": "shiyan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shiyan"]}}]}
+{"raw_value": "HOHHOT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hohhot"]}}]}
+{"raw_value": "Bsrlib", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Berlin"]}}]}
+{"raw_value": "tangshan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tangshan"]}}]}
+{"raw_value": "Rawalpidni", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rawalpindi"]}}]}
+{"raw_value": "L\u00fcliangg", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["L\u00fcliang"]}}]}
+{"raw_value": "DURBAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Durban"]}}]}
+{"raw_value": "A nshan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anshan"]}}]}
+{"raw_value": "CHANGZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changzhou"]}}]}
+{"raw_value": "busan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Busan"]}}]}
+{"raw_value": "Madri", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Madrid"]}}]}
+{"raw_value": "Pongyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pyongyang"]}}]}
+{"raw_value": "Pnue", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pune"]}}]}
+{"raw_value": "datong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Datong"]}}]}
+{"raw_value": "Burssa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bursa"]}}]}
+{"raw_value": "Vhangshq", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changsha"]}}]}
+{"raw_value": "Quezon Ciyt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quezon City"]}}]}
+{"raw_value": "jaipur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jaipur"]}}]}
+{"raw_value": "huainan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Huainan"]}}]}
+{"raw_value": "Suarbaya", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Surabaya"]}}]}
+{"raw_value": "Incheon##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Incheon"]}}]}
+{"raw_value": "Haikkou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Haikou"]}}]}
+{"raw_value": "CARACAS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Caracas"]}}]}
+{"raw_value": "Kyyiv", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kyiv"]}}]}
+{"raw_value": "\u0130zmi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["\u0130zmir"]}}]}
+{"raw_value": "tuizh)u", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Huizhou"]}}]}
 {"raw_value": "buenos aires", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Buenos Aires"]}}]}
-{"raw_value": "Ynichuan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yinchuan"]}}]}
-{"raw_value": "TAICHUNG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taichung"]}}]}
-{"raw_value": "Kanur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kanpur"]}}]}
-{"raw_value": "Torotno", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Toronto"]}}]}
-{"raw_value": "Quio", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quito"]}}]}
+{"raw_value": "Yinchuaan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yinchuan"]}}]}
+{"raw_value": "Taichng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taichung"]}}]}
+{"raw_value": "Kannpur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kanpur"]}}]}
+{"raw_value": "Toronto!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Toronto"]}}]}
+{"raw_value": "QUITO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quito"]}}]}
 {"raw_value": "BRISBANE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brisbane"]}}]}
-{"raw_value": "Luanda!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Luanda"]}}]}
-{"raw_value": "Baoou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baotou"]}}]}
-{"raw_value": "OSAKA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Osaka"]}}]}
-{"raw_value": "Lnyi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Linyi"]}}]}
-{"raw_value": "Baoidng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baoding"]}}]}
-{"raw_value": "Kaohsiung!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kaohsiung"]}}]}
-{"raw_value": "BROOKLYN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brooklyn"]}}]}
-{"raw_value": "Guayaquil***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guayaquil"]}}]}
-{"raw_value": "Belo Horizone", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belo Horizonte"]}}]}
+{"raw_value": "Lunda", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Luanda"]}}]}
+{"raw_value": "Boatou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baotou"]}}]}
+{"raw_value": "osaka", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Osaka"]}}]}
+{"raw_value": "Linyii", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Linyi"]}}]}
+{"raw_value": "Baoding##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baoding"]}}]}
+{"raw_value": "Kahsiung", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kaohsiung"]}}]}
+{"raw_value": "Brooklyn***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brooklyn"]}}]}
+{"raw_value": "Guayquil", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guayaquil"]}}]}
+{"raw_value": "Belo Horizote", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belo Horizonte"]}}]}
 {"raw_value": "MINHANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Minhang"]}}]}
-{"raw_value": "Bazhon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bazhong"]}}]}
-{"raw_value": "Saalvador", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Salvador"]}}]}
-{"raw_value": "abuja", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abuja"]}}]}
-{"raw_value": "Gzipur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gazipur"]}}]}
-{"raw_value": "Chicgao", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chicago"]}}]}
+{"raw_value": "bazhong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bazhong"]}}]}
+{"raw_value": "Salvador##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Salvador"]}}]}
+{"raw_value": "Abuaj", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abuja"]}}]}
+{"raw_value": "GAZIPUR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gazipur"]}}]}
+{"raw_value": "chicago", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chicago"]}}]}
 {"raw_value": "WENZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wenzhou"]}}]}
-{"raw_value": "Bekaasi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bekasi"]}}]}
-{"raw_value": "Dkaar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dakar"]}}]}
-{"raw_value": "Haiphong##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Haiphong"]}}]}
-{"raw_value": "yunfu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yunfu"]}}]}
-{"raw_value": "Navi Mumbai!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Navi Mumbai"]}}]}
-{"raw_value": "mogadishu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mogadishu"]}}]}
-{"raw_value": "Kmuasi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kumasi"]}}]}
-{"raw_value": "B andung", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bandung"]}}]}
-{"raw_value": "Gjuranwala", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gujranwala"]}}]}
-{"raw_value": "Medann", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Medan"]}}]}
+{"raw_value": "bekasi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bekasi"]}}]}
+{"raw_value": "Dkar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dakar"]}}]}
+{"raw_value": "HaJLhong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Haiphong"]}}]}
+{"raw_value": "YUNFU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yunfu"]}}]}
+{"raw_value": "NNavi Mumbai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Navi Mumbai"]}}]}
+{"raw_value": "Mogadishu!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mogadishu"]}}]}
+{"raw_value": "uKmasi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kumasi"]}}]}
+{"raw_value": "BANDUNG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bandung"]}}]}
+{"raw_value": "Guranwala", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gujranwala"]}}]}
+{"raw_value": "Mean", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Medan"]}}]}
 {"raw_value": "Lucknow!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lucknow"]}}]}
-{"raw_value": "xining", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xining"]}}]}
-{"raw_value": "Ouagaadougou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ouagadougou"]}}]}
-{"raw_value": "Nagur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nagpur"]}}]}
-{"raw_value": "Fortalezaa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fortaleza"]}}]}
-{"raw_value": "Cal", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cali"]}}]}
-{"raw_value": "Perth***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Perth"]}}]}
-{"raw_value": "Daegu##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Daegu"]}}]}
-{"raw_value": "Algierrs", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Algiers"]}}]}
-{"raw_value": "NANCHANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanchang"]}}]}
-{"raw_value": "baku", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baku"]}}]}
-{"raw_value": "NAGOYA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nagoya"]}}]}
-{"raw_value": "ROME", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rome"]}}]}
-{"raw_value": "Queen", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Queens"]}}]}
-{"raw_value": "oHuston", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Houston"]}}]}
-{"raw_value": "Mshhad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mashhad"]}}]}
-{"raw_value": "shaoxing", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shaoxing"]}}]}
+{"raw_value": "Xinig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xining"]}}]}
+{"raw_value": "Ouagdaougou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ouagadougou"]}}]}
+{"raw_value": "Ngpur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nagpur"]}}]}
+{"raw_value": "fortaleza", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fortaleza"]}}]}
+{"raw_value": "Calii", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cali"]}}]}
+{"raw_value": "Peerth", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Perth"]}}]}
+{"raw_value": "Daeegu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Daegu"]}}]}
+{"raw_value": "Aliers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Algiers"]}}]}
+{"raw_value": "nanchang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanchang"]}}]}
+{"raw_value": "Bauk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baku"]}}]}
+{"raw_value": "Nagoa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nagoya"]}}]}
+{"raw_value": "Rom", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rome"]}}]}
+{"raw_value": "Queesn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Queens"]}}]}
+{"raw_value": "Huston", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Houston"]}}]}
+{"raw_value": "Mashhad!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mashhad"]}}]}
+{"raw_value": "Shaoxinng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shaoxing"]}}]}
 {"raw_value": "nantong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nantong"]}}]}
-{"raw_value": "BAOSHAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baoshan"]}}]}
-{"raw_value": "Koowloon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kowloon"]}}]}
-{"raw_value": "Gaziaantep", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gaziantep"]}}]}
-{"raw_value": "Lubumbashi!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lubumbashi"]}}]}
-{"raw_value": "MANAUS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manaus"]}}]}
-{"raw_value": "Lusak", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lusaka"]}}]}
-{"raw_value": "Bras\u00edlia***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bras\u00edlia"]}}]}
-{"raw_value": "2hohai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhuhai"]}}]}
-{"raw_value": "SANTO DOMINGO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santo Domingo"]}}]}
+{"raw_value": "baoshan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baoshan"]}}]}
+{"raw_value": "Kolwoon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kowloon"]}}]}
+{"raw_value": "Gaiantep", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gaziantep"]}}]}
+{"raw_value": "lubumbashi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lubumbashi"]}}]}
+{"raw_value": "Mnaus", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manaus"]}}]}
+{"raw_value": "LUSAKA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lusaka"]}}]}
+{"raw_value": "Bras\u00edlai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bras\u00edlia"]}}]}
+{"raw_value": "zhuhai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhuhai"]}}]}
+{"raw_value": "Santo Domino", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santo Domingo"]}}]}
 {"raw_value": "oLm\u00e9", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lom\u00e9"]}}]}
-{"raw_value": "Muultan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Multan"]}}]}
-{"raw_value": "HAVANA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Havana"]}}]}
-{"raw_value": "DEPOK", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Depok"]}}]}
-{"raw_value": "ORDOS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ordos"]}}]}
-{"raw_value": "Pariis", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Paris"]}}]}
-{"raw_value": "Coimbatore***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Coimbatore"]}}]}
-{"raw_value": "Qngyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qingyang"]}}]}
-{"raw_value": "Port Harcourt??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Port Harcourt"]}}]}
-{"raw_value": "orftoria", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pretoria"]}}]}
-{"raw_value": "C\u00f3rdoba***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C\u00f3rdoba"]}}]}
-{"raw_value": "Mbuji-Mayyi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mbuji-Mayi"]}}]}
-{"raw_value": "ALEPPO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aleppo"]}}]}
-{"raw_value": "Kunshan***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kunshan"]}}]}
-{"raw_value": "Al Maw\u015fil al Jad\u012bda", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Al Maw\u015fil al Jad\u012bdah"]}}]}
+{"raw_value": "multan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Multan"]}}]}
+{"raw_value": "Haana", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Havana"]}}]}
+{"raw_value": "Depok##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Depok"]}}]}
+{"raw_value": "OOrdos", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ordos"]}}]}
+{"raw_value": "Parsi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Paris"]}}]}
+{"raw_value": "COIMBATORE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Coimbatore"]}}]}
+{"raw_value": "Qinggyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qingyang"]}}]}
+{"raw_value": "port harcourt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Port Harcourt"]}}]}
+{"raw_value": "pretoria", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pretoria"]}}]}
+{"raw_value": "C\u00d3RDOBA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C\u00f3rdoba"]}}]}
+{"raw_value": "Mbuji-Mayi##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mbuji-Mayi"]}}]}
+{"raw_value": "aleppo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aleppo"]}}]}
+{"raw_value": "Kunshhan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kunshan"]}}]}
+{"raw_value": "Al Maw\u015fil al Jad\u012bah", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Al Maw\u015fil al Jad\u012bdah"]}}]}
 {"raw_value": "ZUNYI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zunyi"]}}]}
-{"raw_value": "La az", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["La Paz"]}}]}
-{"raw_value": "lianyungang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lianyungang"]}}]}
-{"raw_value": "MEDELL\u00cdN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Medell\u00edn"]}}]}
-{"raw_value": "puning", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puning"]}}]}
-{"raw_value": "Indoer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Indore"]}}]}
-{"raw_value": "Brazzaville??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazzaville"]}}]}
-{"raw_value": "tashkent", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tashkent"]}}]}
-{"raw_value": "Ganzzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ganzhou"]}}]}
-{"raw_value": "ALMATY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Almaty"]}}]}
-{"raw_value": "khartoum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Khartoum"]}}]}
-{"raw_value": "Hamburg!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hamburg"]}}]}
-{"raw_value": "SAPPORO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sapporo"]}}]}
-{"raw_value": "songjiang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Songjiang"]}}]}
-{"raw_value": "ACCRA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Accra"]}}]}
-{"raw_value": "Curitiba!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Curitiba"]}}]}
+{"raw_value": "LA PAZ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["La Paz"]}}]}
+{"raw_value": "Lianyungan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lianyungang"]}}]}
+{"raw_value": "Meedll\u00edn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Medell\u00edn"]}}]}
+{"raw_value": "Punning", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puning"]}}]}
+{"raw_value": "indore", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Indore"]}}]}
+{"raw_value": "Brazaville", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazzaville"]}}]}
+{"raw_value": "Tashknet", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tashkent"]}}]}
+{"raw_value": "Ganzou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ganzhou"]}}]}
+{"raw_value": "Almaty!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Almaty"]}}]}
+{"raw_value": "Khaartoum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Khartoum"]}}]}
+{"raw_value": "Hambuurg", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hamburg"]}}]}
+{"raw_value": "sapporo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sapporo"]}}]}
+{"raw_value": "Songjiang!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Songjiang"]}}]}
+{"raw_value": "Accra!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Accra"]}}]}
+{"raw_value": "Cuitiba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Curitiba"]}}]}
 {"raw_value": "SANAA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sanaa"]}}]}
-{"raw_value": "Coankry", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Conakry"]}}]}
+{"raw_value": "Conakr", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Conakry"]}}]}
 {"raw_value": "TANGERANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tangerang"]}}]}
-{"raw_value": "Tijuanna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tijuana"]}}]}
-{"raw_value": "Beeirut", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beirut"]}}]}
-{"raw_value": "Jieang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jieyang"]}}]}
-{"raw_value": "Jliin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jilin"]}}]}
-{"raw_value": "Jiadinng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jiading"]}}]}
-{"raw_value": "bucharest", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bucharest"]}}]}
-{"raw_value": "CaHZyenne", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Camayenne"]}}]}
-{"raw_value": "Kakaemga", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kakamega"]}}]}
-{"raw_value": "shangqiu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shangqiu"]}}]}
-{"raw_value": "Nnachong", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanchong"]}}]}
-{"raw_value": "tainan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tainan"]}}]}
-{"raw_value": "Kaduna!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kaduna"]}}]}
-{"raw_value": "Omdurman***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Omdurman"]}}]}
-{"raw_value": "DDavao", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Davao"]}}]}
-{"raw_value": "th\u0101ne", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Th\u0101ne"]}}]}
-{"raw_value": "IIztapalapa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Iztapalapa"]}}]}
+{"raw_value": "Tijauna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tijuana"]}}]}
+{"raw_value": "Beiurt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beirut"]}}]}
+{"raw_value": "JIEYANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jieyang"]}}]}
+{"raw_value": "JILIN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jilin"]}}]}
+{"raw_value": "Jiaidng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jiading"]}}]}
+{"raw_value": "Bucahrest", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bucharest"]}}]}
+{"raw_value": "Camaynene", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Camayenne"]}}]}
+{"raw_value": "KAKAMEGA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kakamega"]}}]}
+{"raw_value": "Shanqgiu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Shangqiu"]}}]}
+{"raw_value": "NANCHONG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanchong"]}}]}
+{"raw_value": "Taainan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tainan"]}}]}
+{"raw_value": "aKduna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kaduna"]}}]}
+{"raw_value": "Omddurman", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Omdurman"]}}]}
+{"raw_value": "davao", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Davao"]}}]}
+{"raw_value": "Th\u0101ne!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Th\u0101ne"]}}]}
+{"raw_value": "Izttapalapa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Iztapalapa"]}}]}
 {"raw_value": "Diyarbakir", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Diyarbak\u0131r"]}}]}
-{"raw_value": "SANTA CRUZ DE LA SIERRA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santa Cruz de la Sierra"]}}]}
-{"raw_value": "Vaadodara", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Vadodara"]}}]}
-{"raw_value": "Addana", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adana"]}}]}
-{"raw_value": "Nanyag", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanyang"]}}]}
-{"raw_value": "ABU DHABI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abu Dhabi"]}}]}
-{"raw_value": "aPlembang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Palembang"]}}]}
-{"raw_value": "sharjah", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sharjah"]}}]}
-{"raw_value": "Bhopal##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bhopal"]}}]}
-{"raw_value": "Jiangen", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jiangmen"]}}]}
-{"raw_value": "BENIN CITY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Benin City"]}}]}
-{"raw_value": "Jiagnyin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jiangyin"]}}]}
-{"raw_value": "fuyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fuyang"]}}]}
-{"raw_value": "montr\u00e9al", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Montr\u00e9al"]}}]}
-{"raw_value": "BAYAN NUR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bayan Nur"]}}]}
-{"raw_value": "Chengtanggcun", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chengtangcun"]}}]}
-{"raw_value": "Maracaibo!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Maracaibo"]}}]}
-{"raw_value": "Chaozhou!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chaozhou"]}}]}
-{"raw_value": "Mins", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Minsk"]}}]}
-{"raw_value": "Budapesst", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Budapest"]}}]}
-{"raw_value": "qingyuan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qingyuan"]}}]}
-{"raw_value": "tai\u2019an", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tai\u2019an"]}}]}
-{"raw_value": "RASAP\u016aDIPALEM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rasap\u016bdipalem"]}}]}
-{"raw_value": "pimpri-chinchwad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pimpri-Chinchwad"]}}]}
-{"raw_value": "CALOOCAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Caloocan"]}}]}
-{"raw_value": "WARSAW", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Warsaw"]}}]}
-{"raw_value": "Sowetoo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Soweto"]}}]}
-{"raw_value": "Semarnag", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Semarang"]}}]}
-{"raw_value": "Puela", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puebla"]}}]}
-{"raw_value": "Vienna!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Vienna"]}}]}
-{"raw_value": "BARCELONA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barcelona"]}}]}
-{"raw_value": "Patn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Patna"]}}]}
-{"raw_value": "MMosul", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mosul"]}}]}
-{"raw_value": "Kallakurichi##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kallakurichi"]}}]}
-{"raw_value": "Kampala??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kampala"]}}]}
-{"raw_value": "CChangshu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changshu"]}}]}
-{"raw_value": "rabat", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rabat"]}}]}
-{"raw_value": "Rceife", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Recife"]}}]}
-{"raw_value": "Phoeinx", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Phoenix"]}}]}
-{"raw_value": "Ecatepec de Morrelos", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ecatepec de Morelos"]}}]}
-{"raw_value": "lu\u2019an", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lu\u2019an"]}}]}
-{"raw_value": "Valenca", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Valencia"]}}]}
-{"raw_value": "Ludhina", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ludhiana"]}}]}
+{"raw_value": "Santa Cruz de laa Sierra", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santa Cruz de la Sierra"]}}]}
+{"raw_value": "Vadodraa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Vadodara"]}}]}
+{"raw_value": "Adana***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adana"]}}]}
+{"raw_value": "Nanyang??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nanyang"]}}]}
+{"raw_value": "Ab Dhabi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abu Dhabi"]}}]}
+{"raw_value": "Palebmang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Palembang"]}}]}
+{"raw_value": "hSarjah", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Sharjah"]}}]}
+{"raw_value": "Bhoapl", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bhopal"]}}]}
+{"raw_value": "jiangmen", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jiangmen"]}}]}
+{"raw_value": "Benin City!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Benin City"]}}]}
+{"raw_value": "iJangyin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jiangyin"]}}]}
+{"raw_value": "Fuyan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fuyang"]}}]}
+{"raw_value": "MONTR\u00c9AL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Montr\u00e9al"]}}]}
+{"raw_value": "Byan Nur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bayan Nur"]}}]}
+{"raw_value": "CHENGTANGCUN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chengtangcun"]}}]}
+{"raw_value": "maracaibo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Maracaibo"]}}]}
+{"raw_value": "chaozhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chaozhou"]}}]}
+{"raw_value": "Minskk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Minsk"]}}]}
+{"raw_value": "Buapest", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Budapest"]}}]}
+{"raw_value": "Qinyuan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qingyuan"]}}]}
+{"raw_value": "Tai'an", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tai\u2019an"]}}]}
+{"raw_value": "rasap\u016bdipalem", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rasap\u016bdipalem"]}}]}
+{"raw_value": "Pimpr-Chinchwad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pimpri-Chinchwad"]}}]}
+{"raw_value": "Calooan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Caloocan"]}}]}
+{"raw_value": "Warsaw***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Warsaw"]}}]}
+{"raw_value": "Soweeto", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Soweto"]}}]}
+{"raw_value": "SFmaranY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Semarang"]}}]}
+{"raw_value": "puebla", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Puebla"]}}]}
+{"raw_value": "Veinna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Vienna"]}}]}
+{"raw_value": "Barclona", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barcelona"]}}]}
+{"raw_value": "aPtna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Patna"]}}]}
+{"raw_value": "MOSUL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mosul"]}}]}
+{"raw_value": "Kaallakurichi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kallakurichi"]}}]}
+{"raw_value": "KKampala", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kampala"]}}]}
+{"raw_value": "Changshhu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changshu"]}}]}
+{"raw_value": "RABAT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rabat"]}}]}
+{"raw_value": "Recief", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Recife"]}}]}
+{"raw_value": "Phoeniix", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Phoenix"]}}]}
+{"raw_value": "Ecatepec de Morelos??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ecatepec de Morelos"]}}]}
+{"raw_value": "Lu\u2019an##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lu\u2019an"]}}]}
+{"raw_value": "ValenVix", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Valencia"]}}]}
+{"raw_value": "Ludhiana!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ludhiana"]}}]}
 {"raw_value": "yancheng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yancheng"]}}]}
-{"raw_value": "NNovosibirsk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Novosibirsk"]}}]}
-{"raw_value": "ERBIL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Erbil"]}}]}
-{"raw_value": "Fukukoa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fukuoka"]}}]}
-{"raw_value": "Taizhouu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taizhou"]}}]}
-{"raw_value": "daqing", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Daqing"]}}]}
-{"raw_value": "Kisanggani", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kisangani"]}}]}
+{"raw_value": "Noovsibirsk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Novosibirsk"]}}]}
+{"raw_value": "Erbi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Erbil"]}}]}
+{"raw_value": "Fukuokaa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fukuoka"]}}]}
+{"raw_value": "taizhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taizhou"]}}]}
+{"raw_value": "Daqin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Daqing"]}}]}
+{"raw_value": "KISANGANI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kisangani"]}}]}
 {"raw_value": "Manla", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manila"]}}]}
-{"raw_value": "Wuhu!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuhu"]}}]}
-{"raw_value": "Santiago de Quer\u00e9taro!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santiago de Quer\u00e9taro"]}}]}
-{"raw_value": "Dazhu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dazhou"]}}]}
-{"raw_value": "Le\u00f3n de lo Aldama", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Le\u00f3n de los Aldama"]}}]}
-{"raw_value": "makkah", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Makkah"]}}]}
+{"raw_value": "wuhu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wuhu"]}}]}
+{"raw_value": "Santiago de Queretaro", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Santiago de Quer\u00e9taro"]}}]}
+{"raw_value": "Dazhou##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dazhou"]}}]}
+{"raw_value": "Le\u00f3n de los Aldma", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Le\u00f3n de los Aldama"]}}]}
+{"raw_value": "MAKKAH", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Makkah"]}}]}
 {"raw_value": "PHILADELPHIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Philadelphia"]}}]}
-{"raw_value": "Phnom Penh***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Phnom Penh"]}}]}
-{"raw_value": "Guillin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guilin"]}}]}
-{"raw_value": "Damascuus", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Damascus"]}}]}
+{"raw_value": "phnom penh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Phnom Penh"]}}]}
+{"raw_value": "Guiilin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guilin"]}}]}
+{"raw_value": "Damascus??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Damascus"]}}]}
 {"raw_value": "QUETTA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quetta"]}}]}
 {"raw_value": "Zhaoqing??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhaoqing"]}}]}
-{"raw_value": "Onisha", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Onitsha"]}}]}
-{"raw_value": "Mianyang##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mianyang"]}}]}
-{"raw_value": "Aucklan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Auckland"]}}]}
-{"raw_value": "Isfhan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Isfahan"]}}]}
-{"raw_value": "WANZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wanzhou"]}}]}
-{"raw_value": "ASTANA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Astana"]}}]}
+{"raw_value": "Ontisha", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Onitsha"]}}]}
+{"raw_value": "Miannyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mianyang"]}}]}
+{"raw_value": "AUCKLAND", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Auckland"]}}]}
+{"raw_value": "Isafhan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Isfahan"]}}]}
+{"raw_value": "Wanzhoou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Wanzhou"]}}]}
+{"raw_value": "Asstana", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Astana"]}}]}
 {"raw_value": "HARARE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Harare"]}}]}
-{"raw_value": "monrovia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Monrovia"]}}]}
-{"raw_value": "Putain", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Putian"]}}]}
-{"raw_value": "Kawasaki!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kawasaki"]}}]}
-{"raw_value": "Goi\u00e2niia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Goi\u00e2nia"]}}]}
-{"raw_value": "San Antonio***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["San Antonio"]}}]}
-{"raw_value": "KOBE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kobe"]}}]}
-{"raw_value": "jinzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinzhou"]}}]}
-{"raw_value": "Stockhom", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Stockholm"]}}]}
+{"raw_value": "Monorvia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Monrovia"]}}]}
+{"raw_value": "Putian***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Putian"]}}]}
+{"raw_value": "Kawasak", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kawasaki"]}}]}
+{"raw_value": "Goiania", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Goi\u00e2nia"]}}]}
+{"raw_value": "San Antonio!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["San Antonio"]}}]}
+{"raw_value": "Kbe", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kobe"]}}]}
+{"raw_value": "Jinzzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinzhou"]}}]}
+{"raw_value": "Stockhoolm", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Stockholm"]}}]}
 {"raw_value": "CIUDAD JU\u00c1REZ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ciudad Ju\u00e1rez"]}}]}
-{"raw_value": "Can Tho", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C\u1ea7n Th\u01a1"]}}]}
-{"raw_value": "M unich", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Munich"]}}]}
-{"raw_value": "KKhulna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Khulna"]}}]}
-{"raw_value": "Belem", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bel\u00e9m"]}}]}
-{"raw_value": "Yekaterinburg??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yekaterinburg"]}}]}
+{"raw_value": "C\u1ea6N TH\u01a0", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C\u1ea7n Th\u01a1"]}}]}
+{"raw_value": "Munch", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Munich"]}}]}
+{"raw_value": "Khlna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Khulna"]}}]}
+{"raw_value": "bel\u00e9m", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bel\u00e9m"]}}]}
+{"raw_value": "yekaterinburg", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yekaterinburg"]}}]}
 {"raw_value": "PORTO ALEGRE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Porto Alegre"]}}]}
-{"raw_value": "MANHATTAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manhattan"]}}]}
-{"raw_value": "Nahik", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nashik"]}}]}
+{"raw_value": "Manhattan!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Manhattan"]}}]}
+{"raw_value": "nashik", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nashik"]}}]}
 {"raw_value": "ASUNCI\u00d3N", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Asunci\u00f3n"]}}]}
-{"raw_value": "Yiwu##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yiwu"]}}]}
-{"raw_value": "Zapopann", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zapopan"]}}]}
-{"raw_value": "Makassar!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Makassar"]}}]}
-{"raw_value": "ADELAIDE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adelaide"]}}]}
-{"raw_value": "Quaanzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quanzhou"]}}]}
-{"raw_value": "madurai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Madurai"]}}]}
-{"raw_value": "Jiinhua", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinhua"]}}]}
-{"raw_value": "Kyotoo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kyoto"]}}]}
-{"raw_value": "Cixi***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cixi"]}}]}
-{"raw_value": "Chaangde", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changde"]}}]}
-{"raw_value": "Kuala Lumpur!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kuala Lumpur"]}}]}
-{"raw_value": "KAYSERI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kayseri"]}}]}
-{"raw_value": "KAIFENG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kaifeng"]}}]}
-{"raw_value": "Kaaj", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Karaj"]}}]}
-{"raw_value": "Kahtmandu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kathmandu"]}}]}
-{"raw_value": "daejeon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Daejeon"]}}]}
-{"raw_value": "Baojii", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baoji"]}}]}
-{"raw_value": "Suqian??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Suqian"]}}]}
-{"raw_value": "Liuzou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Liuzhou"]}}]}
-{"raw_value": "Tirunelv3lk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tirunelveli"]}}]}
-{"raw_value": "oKnya", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Konya"]}}]}
-{"raw_value": "zhangjiagang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhangjiagang"]}}]}
-{"raw_value": "AGRA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agra"]}}]}
-{"raw_value": "South Tangerang??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["South Tangerang"]}}]}
-{"raw_value": "Tarbiz", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tabriz"]}}]}
-{"raw_value": "Kharkiv!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kharkiv"]}}]}
-{"raw_value": "xinyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xinyang"]}}]}
-{"raw_value": "JINJIANG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinjiang"]}}]}
-{"raw_value": "faridabad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Faridabad"]}}]}
-{"raw_value": "Bzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bozhou"]}}]}
-{"raw_value": "Qujing!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qujing"]}}]}
-{"raw_value": "San Digeo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["San Diego"]}}]}
+{"raw_value": "Yiwu!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yiwu"]}}]}
+{"raw_value": "Zaoppan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zapopan"]}}]}
+{"raw_value": "Maakassar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Makassar"]}}]}
+{"raw_value": "Adellaide", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adelaide"]}}]}
+{"raw_value": "QUANZHOU", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Quanzhou"]}}]}
+{"raw_value": "Mdaurai", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Madurai"]}}]}
+{"raw_value": "jinhua", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinhua"]}}]}
+{"raw_value": "Koyto", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kyoto"]}}]}
+{"raw_value": "cixi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cixi"]}}]}
+{"raw_value": "CHANGDE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Changde"]}}]}
+{"raw_value": "kuala lumpur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kuala Lumpur"]}}]}
+{"raw_value": "aKyseri", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kayseri"]}}]}
+{"raw_value": "Kafieng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kaifeng"]}}]}
+{"raw_value": "karaj", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Karaj"]}}]}
+{"raw_value": "Kathmanu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kathmandu"]}}]}
+{"raw_value": "DAEJEON", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Daejeon"]}}]}
+{"raw_value": "Baji", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baoji"]}}]}
+{"raw_value": "Su qian", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Suqian"]}}]}
+{"raw_value": "liuzhou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Liuzhou"]}}]}
+{"raw_value": "Tirunelve li", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tirunelveli"]}}]}
+{"raw_value": "konya", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Konya"]}}]}
+{"raw_value": "Zhangjiaang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhangjiagang"]}}]}
+{"raw_value": "Ara", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agra"]}}]}
+{"raw_value": "South Tangerang!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["South Tangerang"]}}]}
+{"raw_value": "TABRIZ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tabriz"]}}]}
+{"raw_value": "Kharrkiv", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kharkiv"]}}]}
+{"raw_value": "Xnyang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Xinyang"]}}]}
+{"raw_value": "Jinjiag", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jinjiang"]}}]}
+{"raw_value": "aFridabad", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Faridabad"]}}]}
+{"raw_value": "Bozhou***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bozhou"]}}]}
+{"raw_value": "QUJING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Qujing"]}}]}
+{"raw_value": "San Dieego", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["San Diego"]}}]}
 {"raw_value": "gwangju", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gwangju"]}}]}
-{"raw_value": "zhanjiang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhanjiang"]}}]}
-{"raw_value": "Fsuhun", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fushun"]}}]}
-{"raw_value": "R\u0101jkot??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["R\u0101jkot"]}}]}
-{"raw_value": "Luoyagn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Luoyang"]}}]}
-{"raw_value": "Gudalajara", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guadalajara"]}}]}
-{"raw_value": "The Brnx", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["The Bronx"]}}]}
-{"raw_value": "Guankoou", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guankou"]}}]}
-{"raw_value": "HHu\u1ebf", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hu\u1ebf"]}}]}
-{"raw_value": "milan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Milan"]}}]}
-{"raw_value": "Naafgarh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Najafgarh"]}}]}
+{"raw_value": "Zhanjiangg", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zhanjiang"]}}]}
+{"raw_value": "F ushun", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fushun"]}}]}
+{"raw_value": "r\u0101jkot", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["R\u0101jkot"]}}]}
+{"raw_value": "Luoyang##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Luoyang"]}}]}
+{"raw_value": "Guadalajar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guadalajara"]}}]}
+{"raw_value": "the bronx", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["The Bronx"]}}]}
+{"raw_value": "Guankouu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guankou"]}}]}
+{"raw_value": "Hue", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hu\u1ebf"]}}]}
+{"raw_value": "MiPaM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Milan"]}}]}
+{"raw_value": "NAJAFGARH", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Najafgarh"]}}]}
 {"raw_value": "lianjiang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lianjiang"]}}]}
-{"raw_value": "N'Djamenna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["N'Djamena"]}}]}
-{"raw_value": "Haandan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Handan"]}}]}
-{"raw_value": "Bannnu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bannu"]}}]}
-{"raw_value": "Yihang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yichang"]}}]}
-{"raw_value": "antananarivo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antananarivo"]}}]}
-{"raw_value": "H2Xe", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Heze"]}}]}
-{"raw_value": "Gurulhos", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guarulhos"]}}]}
-{"raw_value": "Aboobo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abobo"]}}]}
-{"raw_value": "JAMSHEDPUR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jamshedpur"]}}]}
-{"raw_value": "DDouala", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Douala"]}}]}
-{"raw_value": "Antalya!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antalya"]}}]}
-{"raw_value": "Tbillisi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tbilisi"]}}]}
-{"raw_value": "basrah", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Basrah"]}}]}
-{"raw_value": "dallas", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dallas"]}}]}
-{"raw_value": "Satiama", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Saitama"]}}]}
-{"raw_value": "Namey", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Niamey"]}}]}
-{"raw_value": "liupanshui", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Liupanshui"]}}]}
-{"raw_value": "Tagig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taguig"]}}]}
-{"raw_value": "Moaming", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Maoming"]}}]}
-{"raw_value": "Calgry", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Calgary"]}}]}
-{"raw_value": "Trippoli", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tripoli"]}}]}
-{"raw_value": "M adinah", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Madinah"]}}]}
-{"raw_value": "Yaund\u00e9", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yaound\u00e9"]}}]}
+{"raw_value": "N'DJAMENA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["N'Djamena"]}}]}
+{"raw_value": "Handna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Handan"]}}]}
+{"raw_value": "bannu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bannu"]}}]}
+{"raw_value": "Yicang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yichang"]}}]}
+{"raw_value": "ANTANANARIVO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antananarivo"]}}]}
+{"raw_value": "He2e", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Heze"]}}]}
+{"raw_value": "Guarulhos??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guarulhos"]}}]}
+{"raw_value": "Abbo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Abobo"]}}]}
+{"raw_value": "Jamshedpru", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jamshedpur"]}}]}
+{"raw_value": "Douala!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Douala"]}}]}
+{"raw_value": "ANTALYA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antalya"]}}]}
+{"raw_value": "Tiblisi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tbilisi"]}}]}
+{"raw_value": "BASRAH", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Basrah"]}}]}
+{"raw_value": "DALLAS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dallas"]}}]}
+{"raw_value": "Saitam", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Saitama"]}}]}
+{"raw_value": "Niamey??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Niamey"]}}]}
+{"raw_value": "LLiupanshui", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Liupanshui"]}}]}
+{"raw_value": "T aguig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Taguig"]}}]}
+{"raw_value": "MAOMING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Maoming"]}}]}
+{"raw_value": "Calgray", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Calgary"]}}]}
+{"raw_value": "Tripoli##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tripoli"]}}]}
+{"raw_value": "Madinahh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Madinah"]}}]}
+{"raw_value": "yaound\u00e9", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Yaound\u00e9"]}}]}

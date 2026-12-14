@@ -1,80 +1,80 @@
-{"raw_value": "AFGHANISTAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Afghanistan"]}}]}
-{"raw_value": "albania", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Albania"]}}]}
-{"raw_value": "Algieria", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Algeria"]}}]}
-{"raw_value": "american samoa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["American Samoa"]}}]}
-{"raw_value": "andorra", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Andorra"]}}]}
+{"raw_value": "Afghanistann", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Afghanistan"]}}]}
+{"raw_value": "Albanien", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Albania"]}}]}
+{"raw_value": "ALGERIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Algeria"]}}]}
+{"raw_value": "Amercian Samoa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["American Samoa"]}}]}
+{"raw_value": "Andora", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Andorra"]}}]}
 {"raw_value": "Angloa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angola"]}}]}
-{"raw_value": "Angguilla", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anguilla"]}}]}
+{"raw_value": "Angoil1a", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anguilla"]}}]}
 {"raw_value": "AQ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antarctica"]}}]}
-{"raw_value": "Antigua and Baruda", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antigua and Barbuda"]}}]}
-{"raw_value": "ARGENTINA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentina"]}}]}
-{"raw_value": "Arm\u00e9nie", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Armenia"]}}]}
-{"raw_value": "aruba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aruba"]}}]}
-{"raw_value": "Australie", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Australia"]}}]}
-{"raw_value": "Austia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Austria"]}}]}
-{"raw_value": "A2er6aijan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Azerbaijan"]}}]}
-{"raw_value": "BHS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahamas"]}}]}
-{"raw_value": "Barhain", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahrain"]}}]}
-{"raw_value": "Bangldaesh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bangladesh"]}}]}
-{"raw_value": "barbados", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barbados"]}}]}
-{"raw_value": "Bia\u0142oru\u015b", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarus"]}}]}
-{"raw_value": "Kingdom of Belgium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgium"]}}]}
-{"raw_value": "Bel8Ae", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belize"]}}]}
-{"raw_value": "BEN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Benin"]}}]}
-{"raw_value": "Bremuda", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bermuda"]}}]}
-{"raw_value": "Bhtan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bhutan"]}}]}
-{"raw_value": "Bolivia, Plurinatioanl State of", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivia, Plurinational State of"]}}]}
-{"raw_value": "Bonaire, Sint Eu8tatiu8 and Saba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bonaire, Sint Eustatius and Saba"]}}]}
-{"raw_value": "Bosnia and Herzegovina##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia and Herzegovina"]}}]}
-{"raw_value": "BOTSWANA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Botswana"]}}]}
-{"raw_value": "B ouvet Island", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bouvet Island"]}}]}
-{"raw_value": "Brazli", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazil"]}}]}
-{"raw_value": "British Indian Ocean Tekkitory", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["British Indian Ocean Territory"]}}]}
-{"raw_value": "Brunei Darussallam", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brunei Darussalam"]}}]}
-{"raw_value": "BULGARIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgaria"]}}]}
+{"raw_value": "AG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antigua and Barbuda"]}}]}
+{"raw_value": "argentina", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentina"]}}]}
+{"raw_value": "Armneia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Armenia"]}}]}
+{"raw_value": "ABW", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aruba"]}}]}
+{"raw_value": "Austarlia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Australia"]}}]}
+{"raw_value": "AUSTRIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Austria"]}}]}
+{"raw_value": "Aezrbaijan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Azerbaijan"]}}]}
+{"raw_value": "Bahamy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahamas"]}}]}
+{"raw_value": "Bhrain", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahrain"]}}]}
+{"raw_value": "BangIadest", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bangladesh"]}}]}
+{"raw_value": "Brbados", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barbados"]}}]}
+{"raw_value": "Belaru", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarus"]}}]}
+{"raw_value": "Beglium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgium"]}}]}
+{"raw_value": "Belize!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belize"]}}]}
+{"raw_value": "benin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Benin"]}}]}
+{"raw_value": "Bermud", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bermuda"]}}]}
+{"raw_value": "Butan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bhutan"]}}]}
+{"raw_value": "Bolivien", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivia, Plurinational State of"]}}]}
+{"raw_value": "Bonaire, Sint Eustatius and dwba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bonaire, Sint Eustatius and Saba"]}}]}
+{"raw_value": "Republic of Bosnia and Herzegovina", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia and Herzegovina"]}}]}
+{"raw_value": "Botsuana", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Botswana"]}}]}
+{"raw_value": "Bouvet Islannd", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bouvet Island"]}}]}
+{"raw_value": "BRAZIL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazil"]}}]}
+{"raw_value": "British Indi an Oce an Territory", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["British Indian Ocean Territory"]}}]}
+{"raw_value": "BRUNEI DARUSSALAM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brunei Darussalam"]}}]}
+{"raw_value": "Bullgaria", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgaria"]}}]}
 {"raw_value": "Eukkina Faso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burkina Faso"]}}]}
-{"raw_value": "BURUNDI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burundi"]}}]}
-{"raw_value": "cabo verde", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cabo Verde"]}}]}
-{"raw_value": "Camboddia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cambodia"]}}]}
-{"raw_value": "Kamerun", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cameroon"]}}]}
-{"raw_value": "CAN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Canada"]}}]}
-{"raw_value": "\u00celes Ca\u00efmans", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cayman Islands"]}}]}
-{"raw_value": "CF", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Central African Republic"]}}]}
-{"raw_value": "Cahd", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chad"]}}]}
-{"raw_value": "CL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chile"]}}]}
-{"raw_value": "china", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["China"]}}]}
-{"raw_value": "FhristmQs Island", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Christmas Island"]}}]}
-{"raw_value": "COCOS (KEELING) ISLANDS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cocos (Keeling) Islands"]}}]}
-{"raw_value": "Colombia!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Colombia"]}}]}
-{"raw_value": "KM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Comoros"]}}]}
-{"raw_value": "Congo##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Congo"]}}]}
-{"raw_value": "Congo, The Democratic Repubblic of the", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Congo, The Democratic Republic of the"]}}]}
-{"raw_value": "Cookinseln", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cook Islands"]}}]}
-{"raw_value": "Costa ica", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Costa Rica"]}}]}
-{"raw_value": "Republic of Croatia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Croatia"]}}]}
-{"raw_value": "xKba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cuba"]}}]}
-{"raw_value": "CW", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cura\u00e7ao"]}}]}
-{"raw_value": "Republic of Cyprus", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cyprus"]}}]}
-{"raw_value": "czechia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Czechia"]}}]}
-{"raw_value": "c\u00f4te d'ivoire", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C\u00f4te d'Ivoire"]}}]}
-{"raw_value": "eDnmark", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Denmark"]}}]}
-{"raw_value": "Dj7bou5i", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Djibouti"]}}]}
-{"raw_value": "Dominika", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dominica"]}}]}
-{"raw_value": "DO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dominican Republic"]}}]}
-{"raw_value": "\u00c9quateur", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ecuador"]}}]}
-{"raw_value": "E gypt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Egypt"]}}]}
-{"raw_value": "Salvador", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["El Salvador"]}}]}
-{"raw_value": "equatorial guinea", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Equatorial Guinea"]}}]}
-{"raw_value": "ER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eritrea"]}}]}
-{"raw_value": "ESTONIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Estonia"]}}]}
-{"raw_value": "Esawtini", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eswatini"]}}]}
-{"raw_value": "ETHIOPIA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ethiopia"]}}]}
-{"raw_value": "\u00celes Malouines", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Falkland Islands (Malvinas)"]}}]}
-{"raw_value": "F\u00e4r\u00f6er", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Faroe Islands"]}}]}
-{"raw_value": "Fidji", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fiji"]}}]}
-{"raw_value": "Finla nd", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Finland"]}}]}
-{"raw_value": "FRA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["France"]}}]}
-{"raw_value": "Franz\u00f6sisch-Guayana", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["French Guiana"]}}]}
-{"raw_value": "Fkench Polynesia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["French Polynesia"]}}]}
+{"raw_value": "BI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burundi"]}}]}
+{"raw_value": "Cabo Vrde", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cabo Verde"]}}]}
+{"raw_value": "KHM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cambodia"]}}]}
+{"raw_value": "CMR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cameroon"]}}]}
+{"raw_value": "Canada##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Canada"]}}]}
+{"raw_value": "Caman Islands", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cayman Islands"]}}]}
+{"raw_value": "Central Afkican Republic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Central African Republic"]}}]}
+{"raw_value": "CHAD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chad"]}}]}
+{"raw_value": "Cile", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chile"]}}]}
+{"raw_value": "Chiny", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["China"]}}]}
+{"raw_value": "CChristmas Island", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Christmas Island"]}}]}
+{"raw_value": "Cocos (Keeling) Islands!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cocos (Keeling) Islands"]}}]}
+{"raw_value": "Colombia##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Colombia"]}}]}
+{"raw_value": "Comor os", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Comoros"]}}]}
+{"raw_value": "Conggo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Congo"]}}]}
+{"raw_value": "CD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Congo, The Democratic Republic of the"]}}]}
+{"raw_value": "COOK ISLANDS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cook Islands"]}}]}
+{"raw_value": "Costa Rcia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Costa Rica"]}}]}
+{"raw_value": "HRV", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Croatia"]}}]}
+{"raw_value": "Kuba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cuba"]}}]}
+{"raw_value": "Cura\u00e7o", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cura\u00e7ao"]}}]}
+{"raw_value": "Chypre", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cyprus"]}}]}
+{"raw_value": "CZ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Czechia"]}}]}
+{"raw_value": "D\u00f4ye d ' Ivoire", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C\u00f4te d'Ivoire"]}}]}
+{"raw_value": "denmark", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Denmark"]}}]}
+{"raw_value": "Djjibouti", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Djibouti"]}}]}
+{"raw_value": "Commonwealth of Dominica", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dominica"]}}]}
+{"raw_value": "R\u00e9publique dominicaine", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dominican Republic"]}}]}
+{"raw_value": "Eccuador", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ecuador"]}}]}
+{"raw_value": "gEypt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Egypt"]}}]}
+{"raw_value": "SLV", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["El Salvador"]}}]}
+{"raw_value": "Gwinea R\u00f3wnikowa", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Equatorial Guinea"]}}]}
+{"raw_value": "Eritre", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eritrea"]}}]}
+{"raw_value": "Estoniia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Estonia"]}}]}
+{"raw_value": "B8watini", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eswatini"]}}]}
+{"raw_value": "Ethioia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ethiopia"]}}]}
+{"raw_value": "Falkland slands (Malvinas)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Falkland Islands (Malvinas)"]}}]}
+{"raw_value": "Fraoe Islands", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Faroe Islands"]}}]}
+{"raw_value": "FIJI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fiji"]}}]}
+{"raw_value": "Filand", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Finland"]}}]}
+{"raw_value": "Fkance", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["France"]}}]}
+{"raw_value": "GF", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["French Guiana"]}}]}
+{"raw_value": "PYF", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["French Polynesia"]}}]}
 {"raw_value": "Terres australes fran\u00e7aises", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["French Southern Territories"]}}]}
-{"raw_value": "Gbon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gabon"]}}]}
+{"raw_value": "GaN0n", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gabon"]}}]}

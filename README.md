@@ -24,16 +24,12 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 │   ├── seed.py                 Walks CSV folders into test_cases rows
 │   ├── analyze.py              Metrics + plots
 │   └── experiments/            One file per experiment (exp01..exp08)
-├── not_mixed_tests/            Original test cases (with expected.csv)
-├── mixed_tests/                Original mixed tests (with expected.csv)
-├── tests_data/                 Curated extras
-│   ├── extra/                    typo_ladder, abbreviations, synonyms, ambiguous,
-│   │                             noise, edge_decline, edge_suggest, long_inputs
-│   ├── adversarial/              prompt_injection, homoglyphs, empty_and_emoji
-│   └── scope_scaling/            countries_100, countries_150, countries_200, countries_250
-├── large_tests/                Default large suite (representative pools → expected.jsonl)
+├── large_tests/                Sole evaluation corpus (representative pools → expected.jsonl)
+│   ├── accept_* / suggestion / decline / mixed
+│   └── scope_scaling/          cities_100..250 for exp06
 ├── data_sources/               12 representative external sources → processed pools
 │   ├── manifest.json
+│   ├── LABEL_MAPPING.md        Source → accept / suggest / decline contract
 │   ├── processed/              Compact domain JSON committed for reproducibility
 │   └── raw/                    Downloads (gitignored); refill via tools script
 ├── tools/representative_data/  fetch / normalize / load helpers
@@ -97,12 +93,12 @@ path (`tests/e2e/test_experiment_qa.py`); free-model QA is opt-in.
 
 ```powershell
 python harness.py list
-python harness.py run --experiment exp01_core_matrix --suite small --limit 5
+python harness.py run --experiment exp01_core_matrix --limit 5
 python harness.py analyze --experiment-id <uuid> --out reports/
 ```
 
-Full experiment list (drop `--suite` / `--limit` when you want the real thesis
-matrix — default suite is **large**):
+Full experiment list (drop `--limit` when you want the real thesis matrix —
+default suite is **large** / `large_tests/`):
 
 ```powershell
 python harness.py run --experiment exp01_core_matrix                  # RQ1 headline
@@ -122,38 +118,26 @@ Each `run` prints an `experiment_id` UUID at the end; pass it to
 The `--limit N` flag truncates the test set to N for development runs
 and applies to every experiment.
 
-### Suites: large vs small
+### Corpus: large_tests/ only
 
-By default experiments run on the **large** suite
-(`large_tests/` — rebuilt from `data_sources/processed/` representative
-pools; see `LABEL_MAPPING.md`) so headline numbers rest on a high sample
-count. Use `--suite small` for cheap curated/dev runs
-(`not_mixed_tests/`, `mixed_tests/`, `tests_data/`):
+All experiments read **`large_tests/`**, built from
+`data_sources/processed/` (see `LABEL_MAPPING.md`). Use `--limit N` for cheap
+smoke runs. `--suite small` / `all` still exist as aliases of the same tree;
+`small` keeps 3-rep defaults for variance smoke, `large`/`all` use 1 rep.
 
-```powershell
-python harness.py run --experiment exp01_core_matrix --suite small
-python harness.py run --experiment exp07_baselines --suite small --limit 50
-python harness.py run --experiment exp01_core_matrix --suite all --limit 20
-```
+Gold labels use predicate `expected.jsonl` (referent-based `one_of` / `empty` /
+`same_referent_as_input`). The seeder maps the **primary** allowed entry into
+`expected_state` / `expected_value` for the harness.
 
-`--suite` values: `large` (default), `small`, `all`.
-On `large`/`all`, `exp01_core_matrix` (and `exp03`) default to **1 repetition**
-(use `--repetitions 3` only if budget allows).
-
-Gold labels in `large_tests/` use predicate `expected.jsonl` (referent-based
-`one_of` / `empty` / `same_referent_as_input`). The seeder maps the **primary**
-allowed entry into `expected_state` / `expected_value` for the harness.
-
-### Rebuild large_tests/ (representative pools by default)
+### Rebuild large_tests/
 
 Eight domains load from `data_sources/processed/` (animals + departments stay
-curated). Suggest rows are **held out from the source inventories** — see
-`data_sources/LABEL_MAPPING.md`.
+curated in `generate_data.py`). Suggest rows are **held out from the source
+inventories** — see `data_sources/LABEL_MAPPING.md`.
 
 ```bash
 python -m tools.representative_data build   # fetch + normalize + labels (if needed)
-python generate_data.py                     # default: representative → large_tests/
-python generate_data.py --legacy-curated    # old hard-coded pools only
+python generate_data.py                     # rebuild large_tests/ (+ scope_scaling)
 ```
 
 See also `data_sources/README.md` and `data_sources/ATTRIBUTION.md`.
@@ -224,15 +208,15 @@ That's it.
 Create a folder under one of the data roots with:
 
 ```
-tests_data/extra/<group>/<case>/
+large_tests/<scenario>/<case>/
     scope.csv          # one column, header optional
     input_data.csv     # column 'raw_value'
-    expected.csv       # OR expected.jsonl (see large_tests/)
-                       # csv columns: expected_state, expected_value, notes
-                       # one row / line per input_data row
+    expected.jsonl     # predicate gold (preferred)
+                       # or expected.csv: expected_state, expected_value, notes
 ```
 
-Then re-run `python harness.py seed` (it upserts, so duplicates are safe).
+Prefer regenerating via `python generate_data.py`. Then re-run
+`python harness.py seed` (it upserts, so duplicates are safe).
 
 If the parent folder name is not in `SCENARIO_FROM_FOLDER` in
 `llm_cleaner/seed.py`, add it.
@@ -272,7 +256,7 @@ assuming ~900 input tokens and ~150 output (chat) / ~700 (reasoners) per call.
 | Plan | Calls (approx) | Blended est. | Worst (all as R1) |
 |------|----------------|--------------|-------------------|
 | Large `exp01`, 6 models × **1 rep** (default) | ~37k | **~$19** | ~$78 |
-| Small suite, all thesis experiments (`--suite small`) | ~6.7k | **~$3–4** | ~$14 |
+| Smoke (`--limit` / `--suite small` 3-rep alias) | depends on limit | low | — |
 | Large `exp01`, 6 models × 3 reps (opt-in `--repetitions 3`) | ~111k | ~$57 | ~$235 |
 
 **Recommended thesis budget under $100:**
@@ -283,8 +267,8 @@ python harness.py run --experiment exp01_core_matrix
 python harness.py run --experiment exp02_prompt_ablation
 # ... exp03..exp08
 
-# Cheap curated pass when iterating
-python harness.py run --experiment exp01_core_matrix --suite small
+# Cheap pass when iterating
+python harness.py run --experiment exp01_core_matrix --limit 50
 ```
 
 Expected total for the large default path depends on which follow-on
@@ -294,13 +278,10 @@ experiments you run; `exp01` alone is **~$19** blended. Stay under
 that is the ~$235 worst-case path. Use `--limit N` for dev;
 `--repetitions N` overrides the suite default.
 
-## Legacy mode
-
-The original CLI still works:
+## One-off folder smoke
 
 ```powershell
-python script.py not_mixed_tests/accept_with_renaming/2A
+python script.py large_tests/accept_with_renaming/colors
 ```
 
-It uses the new OpenRouter client under the hood but doesn't touch the
-database; useful for quick smoke checks on individual folders.
+Uses the OpenRouter client without touching the database.

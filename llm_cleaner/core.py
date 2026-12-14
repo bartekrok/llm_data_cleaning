@@ -48,17 +48,18 @@ BASELINE_FUZZY = "baseline/fuzzy"
 BASELINE_EMBED = "baseline/embedding"
 BASELINE_NAMES = (BASELINE_FUZZY, BASELINE_EMBED)
 
-# Path prefixes for --suite. Default "large" uses large_tests/ (representative
-# pools); pass --suite small for cheap curated/dev runs.
+# Path prefixes for --suite. Only large_tests/ remains (representative corpus).
+# "small" is kept as an alias so older CLI invocations still resolve; use
+# --limit for cheap smoke runs.
 SUITE_PREFIXES: dict[str, Optional[tuple[str, ...]]] = {
-    "small": ("not_mixed_tests/", "mixed_tests/", "tests_data/"),
+    "small": ("large_tests/",),
     "large": ("large_tests/",),
-    "all": None,
+    "all": ("large_tests/",),
 }
 
 
 def suite_repetitions(suite: str, *, small: int = 3, large: int = 1) -> int:
-    """Budget-safe defaults: full reps on small suite, single pass on large/all.
+    """Budget-safe defaults: 3 reps on ``small`` (smoke/variance), 1 on large/all.
 
     Large suite is ~9–10k cases; 3 reps x 6 models can blow a ~$100 thesis budget
     if the expensive reasoner dominates. Override via ``RunContext.repetitions``.
@@ -413,8 +414,8 @@ def load_cases(
     """Convenience: read test cases from the DB and apply ctx.limit.
 
     When `name_prefixes` is omitted, filters by `ctx.suite` so default runs
-    use `large_tests/`. Pass ``--suite small`` for the curated folders or
-    ``--suite all`` for every seeded path.
+    use `large_tests/` (representative corpus). ``small`` / ``all`` alias the
+    same tree; use ``--limit`` for cheap smoke runs.
     """
     prefixes: Optional[Sequence[str]] = name_prefixes
     if prefixes is None:

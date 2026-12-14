@@ -12,8 +12,7 @@ Examples:
     python harness.py seed
     python harness.py e2e                      # run before spending API budget
     python harness.py run --experiment exp01_core_matrix --limit 10
-    python harness.py run --experiment exp01_core_matrix --suite small
-    python harness.py run --experiment exp07_baselines --suite small --limit 20
+    python harness.py run --experiment exp07_baselines --limit 20
     python harness.py analyze --experiment-id <uuid> --out reports/
     python harness.py list
 """
@@ -175,7 +174,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--suite",
         choices=("small", "large", "all"),
         default="large",
-        help="Which test folders to include: large_tests/ (default), small curated, or all",
+        help="Suite filter (all values resolve to large_tests/; use --limit for smoke runs)",
     )
     p_run.add_argument("--dry-run", action="store_true", help="Compute but do not insert runs")
     p_run.add_argument(

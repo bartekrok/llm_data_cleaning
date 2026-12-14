@@ -1,29 +1,17 @@
-"""Seeded generator for the large-scale test dataset (large_tests/).
+"""Seeded generator for large_tests/ from representative pools.
 
-Produces >= 1000 input values PER SCENARIO (accept_without_renaming,
-accept_with_renaming, decline, suggestion) plus a large mixed scenario,
-each with an expanded scope and expected.jsonl predicate gold specs
-compatible with evaluate.py (open answer space for suggest via
-same_referent_as_input; closed one_of sets for acceptance).
+Builds the default harness suite from data_sources/processed/ (8 domains)
+plus curated animals/departments (no adopted representative source).
 
-Design principles (matching the referent-based decision rules in script.py):
-    - accept_without_renaming: input is byte-identical to a scope item.
-    - accept_with_renaming: input is a SURFACE VARIANT of a scope item
-      (typo, casing, doubled/dropped character, noise characters, or a
-      well-established alias/abbreviation). Same referent, different form.
-    - suggestion: input is a DISTINCT real entity of the same category as the
-      scope, deliberately held out of the scope (dataset-native for the
-      8 representative domains — see data_sources/LABEL_MAPPING.md).
-    - decline: input is gibberish, a placeholder (N/A, null, ...), a free-text
-      sentence, or a real entity from a DIFFERENT category than the scope.
+Outcomes match LABEL_MAPPING.md:
+    - accept_without_renaming / accept_with_renaming / suggestion / decline
+    - suggestion entities for the 8 domains are dataset-native holdouts
+    - scope_scaling/ cities_{100,150,200,250} for exp06 (GeoNames pool)
 
-Default pools come from data_sources/processed/ (representative sources).
-Everything is derived from a fixed random seed, so the dataset is fully
-reproducible:
-
-    python generate_data.py                 # representative pools → large_tests/
-    python generate_data.py --legacy-curated  # old hard-coded pools
+    python generate_data.py
 """
+
+from __future__ import annotations
 
 import argparse
 import csv
@@ -35,8 +23,9 @@ import sys
 
 SEED = 42
 OUT_ROOT = "large_tests"
+SCOPE_SIZES = (100, 150, 200, 250)
+SCOPE_SCALING_INPUTS = 100
 
-# Optional per-domain held-out suggest / decline lists from data_sources/processed.
 SUGGEST_POOLS: dict[str, list[str]] = {}
 DECLINE_EXTRA: list[str] = []
 
@@ -57,529 +46,7 @@ def _pool(block):
     return canonicals, aliases
 
 
-# ---------------------------------------------------------------------------
-# Entity pools
-# ---------------------------------------------------------------------------
-
-COUNTRIES, COUNTRY_ALIASES = _pool("""
-Afghanistan
-Albania
-Algeria
-Andorra
-Angola
-Antigua and Barbuda
-Argentina
-Armenia
-Australia
-Austria
-Azerbaijan
-Bahamas
-Bahrain
-Bangladesh
-Barbados
-Belarus
-Belgium
-Belize
-Benin
-Bhutan
-Bolivia
-Bosnia and Herzegovina
-Botswana
-Brazil
-Brunei
-Bulgaria
-Burkina Faso
-Burundi
-Cambodia
-Cameroon
-Canada
-Cape Verde
-Central African Republic
-Chad
-Chile
-China
-Colombia
-Comoros
-Costa Rica
-Croatia
-Cuba
-Cyprus
-Czech Republic|Czechia
-Democratic Republic of the Congo|DR Congo
-Denmark
-Djibouti
-Dominica
-Dominican Republic
-East Timor
-Ecuador
-Egypt
-El Salvador
-Equatorial Guinea
-Eritrea
-Estonia
-Eswatini
-Ethiopia
-Fiji
-Finland
-France
-Gabon
-Gambia
-Georgia
-Germany
-Ghana
-Greece
-Grenada
-Guatemala
-Guinea
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-Hungary
-Iceland
-India
-Indonesia
-Iran
-Iraq
-Ireland
-Israel
-Italy
-Ivory Coast
-Jamaica
-Japan
-Jordan
-Kazakhstan
-Kenya
-Kiribati
-Kuwait
-Kyrgyzstan
-Laos
-Latvia
-Lebanon
-Lesotho
-Liberia
-Libya
-Liechtenstein
-Lithuania
-Luxembourg
-Madagascar
-Malawi
-Malaysia
-Maldives
-Mali
-Malta
-Marshall Islands
-Mauritania
-Mauritius
-Mexico
-Micronesia
-Moldova
-Monaco
-Mongolia
-Montenegro
-Morocco
-Mozambique
-Myanmar|Burma
-Namibia
-Nauru
-Nepal
-Netherlands|Holland
-New Zealand|NZ
-Nicaragua
-Niger
-Nigeria
-North Korea
-North Macedonia
-Norway
-Oman
-Pakistan
-Palau
-Panama
-Papua New Guinea
-Paraguay
-Peru
-Philippines
-Poland
-Portugal
-Qatar
-Republic of the Congo
-Romania
-Russia
-Rwanda
-Saint Kitts and Nevis
-Saint Lucia
-Saint Vincent and the Grenadines
-Samoa
-San Marino
-Sao Tome and Principe
-Saudi Arabia
-Senegal
-Serbia
-Seychelles
-Sierra Leone
-Singapore
-Slovakia
-Slovenia
-Solomon Islands
-Somalia
-South Africa
-South Korea|Republic of Korea
-South Sudan
-Spain
-Sri Lanka
-Sudan
-Suriname
-Sweden
-Switzerland
-Syria
-Taiwan
-Tajikistan
-Tanzania
-Thailand
-Togo
-Tonga
-Trinidad and Tobago
-Tunisia
-Turkey
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-United Arab Emirates|UAE
-United Kingdom|UK
-United States|USA
-Uruguay
-Uzbekistan
-Vanuatu
-Vatican City
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
-""")
-
-CITIES, CITY_ALIASES = _pool("""
-Tokyo
-Delhi
-Shanghai
-Sao Paulo
-Mexico City
-Cairo
-Mumbai
-Beijing
-Dhaka
-Osaka
-New York City|NYC
-Karachi
-Buenos Aires
-Chongqing
-Istanbul
-Kolkata
-Manila
-Lagos
-Rio de Janeiro|Rio
-Tianjin
-Kinshasa
-Guangzhou
-Los Angeles|LA
-Moscow
-Shenzhen
-Lahore
-Bangalore
-Paris
-Bogota
-Jakarta
-Chennai
-Lima
-Bangkok
-Seoul
-Nagoya
-Hyderabad
-London
-Tehran
-Chicago
-Chengdu
-Nanjing
-Wuhan
-Ho Chi Minh City
-Luanda
-Ahmedabad
-Kuala Lumpur
-Hong Kong
-Riyadh
-Baghdad
-Santiago
-Surat
-Madrid
-Suzhou
-Pune
-Harbin
-Houston
-Dallas
-Toronto
-Dar es Salaam
-Miami
-Belo Horizonte
-Philadelphia|Philly
-Atlanta
-Fukuoka
-Khartoum
-Barcelona
-Johannesburg
-Saint Petersburg|St. Petersburg
-Qingdao
-Dalian
-Washington
-Yangon
-Alexandria
-Jinan
-Guadalajara
-Boston
-Phoenix
-San Francisco|SF
-Seattle
-Denver
-Detroit
-Minneapolis
-San Diego
-Austin
-San Antonio
-San Jose
-Columbus
-Charlotte
-Indianapolis
-Jacksonville
-Fort Worth
-El Paso
-Nashville
-Memphis
-Portland
-Oklahoma City
-Las Vegas|Vegas
-Louisville
-Baltimore
-Milwaukee
-Albuquerque
-Tucson
-Fresno
-Sacramento
-Kansas City
-Omaha
-Raleigh
-Cleveland
-Tampa
-Pittsburgh
-Cincinnati
-Orlando
-Vancouver
-Montreal
-Calgary
-Ottawa
-Edmonton
-Quebec City
-Winnipeg
-Hamilton
-Munich
-Berlin
-Hamburg
-Cologne
-Frankfurt
-Stuttgart
-Dusseldorf
-Leipzig
-Dortmund
-Essen
-Rome
-Milan
-Naples
-Turin
-Palermo
-Genoa
-Bologna
-Florence
-Venice
-Verona
-Amsterdam
-Rotterdam
-The Hague
-Utrecht
-Eindhoven
-Brussels
-Antwerp
-Ghent
-Vienna
-Graz
-Linz
-Salzburg
-Zurich
-Geneva
-Basel
-Bern
-Lausanne
-Stockholm
-Gothenburg
-Malmo
-Oslo
-Bergen
-Copenhagen
-Aarhus
-Helsinki
-Espoo
-Tampere
-Warsaw
-Krakow
-Lodz
-Wroclaw
-Poznan
-Gdansk
-Szczecin
-Katowice
-Lublin
-Bialystok
-Prague
-Brno
-Ostrava
-Budapest
-Debrecen
-Bucharest
-Cluj-Napoca
-Timisoara
-Sofia
-Plovdiv
-Athens
-Thessaloniki
-Lisbon
-Porto
-Dublin
-Cork
-Edinburgh
-Glasgow
-Manchester
-Birmingham
-Liverpool
-Leeds
-Sheffield
-Bristol
-Newcastle
-Nottingham
-Cardiff
-Belfast
-Lyon
-Marseille
-Toulouse
-Nice
-Nantes
-Strasbourg
-Montpellier
-Bordeaux
-Lille
-Rennes
-Kyiv
-Kharkiv
-Odesa
-Dnipro
-Lviv
-Minsk
-Riga
-Vilnius
-Tallinn
-Zagreb
-Belgrade
-Sarajevo
-Skopje
-Tirana
-Ljubljana
-Bratislava
-Chisinau
-Yerevan
-Tbilisi
-Baku
-Almaty
-Astana
-Tashkent
-Bishkek
-Dushanbe
-Ashgabat
-Kabul
-Islamabad
-Colombo
-Kathmandu
-Thimphu
-Dubai
-Abu Dhabi
-Doha
-Kuwait City
-Manama
-Muscat
-Amman
-Beirut
-Damascus
-Jerusalem
-Tel Aviv
-Ankara
-Izmir
-Casablanca
-Rabat
-Tunis
-Tripoli
-Algiers
-Accra
-Abidjan
-Dakar
-Bamako
-Nairobi
-Addis Ababa
-Kampala
-Kigali
-Lusaka
-Harare
-Gaborone
-Windhoek
-Maputo
-Antananarivo
-Cape Town
-Durban
-Pretoria
-Auckland
-Wellington
-Christchurch
-Sydney
-Melbourne
-Brisbane
-Perth
-Adelaide
-Canberra
-Hobart
-Darwin
-Honolulu
-Anchorage
-Havana
-Kingston
-Port-au-Prince
-Santo Domingo
-Panama City
-San Salvador
-Tegucigalpa
-Managua
-Caracas
-Quito
-Guayaquil
-Montevideo
-Asuncion
-La Paz
-Brasilia
-Salvador
-Fortaleza
-Curitiba
-Recife
-Porto Alegre
-Manaus
-Medellin
-Cali
-Cartagena
-""")
-
+# Domains without an adopted representative source (kept curated).
 ANIMALS, ANIMAL_ALIASES = _pool("""
 Aardvark
 Alligator
@@ -759,466 +226,6 @@ Yak
 Zebra
 """)
 
-LANGUAGES, LANGUAGE_ALIASES = _pool("""
-Python
-Java
-JavaScript|JS
-TypeScript|TS
-C
-C++|CPP
-C#|C Sharp
-Go|Golang
-Rust
-Ruby
-PHP
-Swift
-Kotlin
-Scala
-Perl
-Haskell
-Erlang
-Elixir
-Clojure
-F#
-OCaml
-R
-MATLAB
-Julia
-Fortran
-COBOL
-Ada
-Common Lisp
-Scheme
-Prolog
-Lua
-Dart
-Groovy
-Objective-C
-Visual Basic
-Delphi
-Pascal
-Assembly
-Bash
-PowerShell
-Zig
-Nim
-Crystal
-Elm
-PureScript
-Solidity
-Verilog
-VHDL
-ABAP
-Apex
-ActionScript
-CoffeeScript
-D
-Eiffel
-Forth
-Hack
-Racket
-Raku
-Smalltalk
-Tcl
-VBScript
-APL
-AWK
-Ballerina
-Chapel
-Haxe
-Idris
-Mojo
-Carbon
-Gleam
-Odin
-V
-Janet
-Fantom
-Gosu
-J
-Modula-2
-Oberon
-RPG
-Scratch
-Standard ML
-X10
-Q#
-""")
-
-COLORS, COLOR_ALIASES = _pool("""
-Alice Blue
-Antique White
-Aqua
-Aquamarine
-Azure
-Beige
-Bisque
-Black
-Blanched Almond
-Blue
-Blue Violet
-Brown
-Burlywood
-Cadet Blue
-Chartreuse
-Chocolate
-Coral
-Cornflower Blue
-Cornsilk
-Crimson
-Cyan
-Dark Blue
-Dark Cyan
-Dark Goldenrod
-Dark Gray
-Dark Green
-Dark Khaki
-Dark Magenta
-Dark Olive Green
-Dark Orange
-Dark Orchid
-Dark Red
-Dark Salmon
-Dark Sea Green
-Dark Slate Blue
-Dark Slate Gray
-Dark Turquoise
-Dark Violet
-Deep Pink
-Deep Sky Blue
-Dim Gray
-Dodger Blue
-Firebrick
-Floral White
-Forest Green
-Fuchsia
-Gainsboro
-Ghost White
-Gold
-Goldenrod
-Gray
-Green
-Green Yellow
-Honeydew
-Hot Pink
-Indian Red
-Indigo
-Ivory
-Khaki
-Lavender
-Lavender Blush
-Lawn Green
-Lemon Chiffon
-Light Blue
-Light Coral
-Light Cyan
-Light Goldenrod
-Light Gray
-Light Green
-Light Pink
-Light Salmon
-Light Sea Green
-Light Sky Blue
-Light Slate Gray
-Light Steel Blue
-Light Yellow
-Lime Green
-Linen
-Magenta
-Maroon
-Medium Aquamarine
-Medium Blue
-Medium Orchid
-Medium Purple
-Medium Sea Green
-Medium Slate Blue
-Medium Spring Green
-Medium Turquoise
-Medium Violet Red
-Midnight Blue
-Mint Cream
-Misty Rose
-Moccasin
-Navajo White
-Navy
-Old Lace
-Olive
-Olive Drab
-Orange
-Orange Red
-Orchid
-Pale Goldenrod
-Pale Green
-Pale Turquoise
-Pale Violet Red
-Papaya Whip
-Peach Puff
-Pink
-Plum
-Powder Blue
-Purple
-Rebecca Purple
-Red
-Rosy Brown
-Royal Blue
-Saddle Brown
-Salmon
-Sandy Brown
-Sea Green
-Seashell
-Sienna
-Silver
-Sky Blue
-Slate Blue
-Slate Gray
-Snow
-Spring Green
-Steel Blue
-Tan
-Teal
-Thistle
-Turquoise
-Violet
-Wheat
-White
-White Smoke
-Yellow
-Yellow Green
-""")
-
-ELEMENTS_RAW = """
-Hydrogen|H
-Helium|He
-Lithium|Li
-Beryllium|Be
-Boron|B
-Carbon|C
-Nitrogen|N
-Oxygen|O
-Fluorine|F
-Neon|Ne
-Sodium|Na
-Magnesium|Mg
-Aluminum|Al
-Silicon|Si
-Phosphorus|P
-Sulfur|S
-Chlorine|Cl
-Argon|Ar
-Potassium|K
-Calcium|Ca
-Scandium|Sc
-Titanium|Ti
-Vanadium|V
-Chromium|Cr
-Manganese|Mn
-Iron|Fe
-Cobalt|Co
-Nickel|Ni
-Copper|Cu
-Zinc|Zn
-Gallium|Ga
-Germanium|Ge
-Arsenic|As
-Selenium|Se
-Bromine|Br
-Krypton|Kr
-Rubidium|Rb
-Strontium|Sr
-Yttrium|Y
-Zirconium|Zr
-Niobium|Nb
-Molybdenum|Mo
-Technetium|Tc
-Ruthenium|Ru
-Rhodium|Rh
-Palladium|Pd
-Silver|Ag
-Cadmium|Cd
-Indium|In
-Tin|Sn
-Antimony|Sb
-Tellurium|Te
-Iodine|I
-Xenon|Xe
-Caesium|Cs
-Barium|Ba
-Lanthanum|La
-Cerium|Ce
-Praseodymium|Pr
-Neodymium|Nd
-Promethium|Pm
-Samarium|Sm
-Europium|Eu
-Gadolinium|Gd
-Terbium|Tb
-Dysprosium|Dy
-Holmium|Ho
-Erbium|Er
-Thulium|Tm
-Ytterbium|Yb
-Lutetium|Lu
-Hafnium|Hf
-Tantalum|Ta
-Tungsten|W
-Rhenium|Re
-Osmium|Os
-Iridium|Ir
-Platinum|Pt
-Gold|Au
-Mercury|Hg
-Thallium|Tl
-Lead|Pb
-Bismuth|Bi
-Polonium|Po
-Astatine|At
-Radon|Rn
-Francium|Fr
-Radium|Ra
-Actinium|Ac
-Thorium|Th
-Protactinium|Pa
-Uranium|U
-Neptunium|Np
-Plutonium|Pu
-Americium|Am
-Curium|Cm
-Berkelium|Bk
-Californium|Cf
-Einsteinium|Es
-Fermium|Fm
-Mendelevium|Md
-Nobelium|No
-Lawrencium|Lr
-Rutherfordium|Rf
-Dubnium|Db
-Seaborgium|Sg
-Bohrium|Bh
-Hassium|Hs
-Meitnerium|Mt
-Darmstadtium|Ds
-Roentgenium|Rg
-Copernicium|Cn
-Nihonium|Nh
-Flerovium|Fl
-Moscovium|Mc
-Livermorium|Lv
-Tennessine|Ts
-Oganesson|Og
-"""
-ELEMENTS, _ELEM_SYMBOLS = _pool(ELEMENTS_RAW)
-# Only keep symbols with >= 2 characters as usable aliases (single letters are
-# too ambiguous even for a human annotator).
-ELEMENT_ALIASES = {c: syms for c, syms in _ELEM_SYMBOLS.items() if len(syms[0]) >= 2}
-
-FRUITS_VEG, FRUIT_ALIASES = _pool("""
-Apple
-Apricot
-Avocado
-Banana
-Blackberry
-Blueberry
-Cantaloupe
-Cherry
-Clementine
-Coconut
-Cranberry
-Dragonfruit
-Durian
-Elderberry
-Fig
-Gooseberry
-Grape
-Grapefruit
-Guava
-Honeydew Melon
-Jackfruit
-Kumquat
-Lemon
-Lime
-Lychee
-Mango
-Mandarin
-Nectarine
-Papaya
-Passion Fruit
-Peach
-Pear
-Persimmon
-Pineapple
-Pomegranate
-Pomelo
-Quince
-Raspberry
-Starfruit
-Strawberry
-Tangerine
-Watermelon
-Mulberry
-Boysenberry
-Currant
-Artichoke
-Arugula
-Asparagus
-Beetroot
-Bell Pepper
-Bok Choy
-Broccoli
-Brussels Sprouts
-Cabbage
-Carrot
-Cauliflower
-Celery
-Chard
-Chickpea
-Corn
-Cucumber
-Eggplant
-Endive
-Fennel
-Garlic
-Ginger
-Green Bean
-Kale
-Kohlrabi
-Leek
-Lentil
-Lettuce
-Mushroom
-Okra
-Onion
-Parsnip
-Pea
-Potato
-Pumpkin
-Radicchio
-Radish
-Rhubarb
-Rutabaga
-Scallion
-Shallot
-Spinach
-Squash
-Sweet Potato
-Tomato
-Turnip
-Watercress
-Zucchini
-Yam
-Horseradish
-Jalapeno
-Habanero
-Cayenne Pepper
-Basil
-Cilantro
-Parsley
-Dill
-Oregano
-Thyme
-Rosemary
-Sage
-Mint
-""")
 
 DEPARTMENTS, DEPARTMENT_ALIASES = _pool("""
 Human Resources|HR
@@ -1263,139 +270,39 @@ Merchandising
 Category Management
 """)
 
-CURRENCIES, CURRENCY_ALIASES = _pool("""
-US Dollar|USD
-Euro|EUR
-Japanese Yen|JPY
-British Pound|GBP
-Swiss Franc|CHF
-Canadian Dollar|CAD
-Australian Dollar|AUD
-New Zealand Dollar|NZD
-Chinese Yuan|CNY
-Indian Rupee|INR
-Brazilian Real|BRL
-Mexican Peso|MXN
-Russian Ruble|RUB
-South Korean Won|KRW
-Singapore Dollar|SGD
-Hong Kong Dollar|HKD
-Norwegian Krone|NOK
-Swedish Krona|SEK
-Danish Krone|DKK
-Polish Zloty|PLN
-Czech Koruna|CZK
-Hungarian Forint|HUF
-Romanian Leu|RON
-Bulgarian Lev|BGN
-Turkish Lira|TRY
-Israeli Shekel|ILS
-Saudi Riyal|SAR
-UAE Dirham|AED
-Qatari Riyal|QAR
-Kuwaiti Dinar|KWD
-Egyptian Pound|EGP
-South African Rand|ZAR
-Nigerian Naira|NGN
-Kenyan Shilling|KES
-Moroccan Dirham|MAD
-Thai Baht|THB
-Vietnamese Dong|VND
-Indonesian Rupiah|IDR
-Malaysian Ringgit|MYR
-Philippine Peso
-Pakistani Rupee|PKR
-Bangladeshi Taka|BDT
-Sri Lankan Rupee|LKR
-Chilean Peso|CLP
-Colombian Peso|COP
-Peruvian Sol|PEN
-Argentine Peso|ARS
-Uruguayan Peso|UYU
-Ukrainian Hryvnia|UAH
-Kazakhstani Tenge|KZT
-Georgian Lari|GEL
-Armenian Dram|AMD
-Azerbaijani Manat|AZN
-Icelandic Krona|ISK
-Croatian Kuna|HRK
-Serbian Dinar|RSD
-Taiwanese Dollar|TWD
-Jordanian Dinar|JOD
-Bahraini Dinar|BHD
-Omani Rial|OMR
-""")
 
-_LEVELS = ["Junior", "Mid-Level", "Senior", "Staff", "Principal", "Lead"]
-_ENG_ROLES = [
-    "Software Engineer", "Data Engineer", "QA Engineer", "DevOps Engineer",
-    "Machine Learning Engineer", "Security Engineer", "Cloud Engineer",
-    "Frontend Engineer", "Backend Engineer", "Mobile Engineer",
-    "Platform Engineer", "Site Reliability Engineer",
+PLACEHOLDERS = [
+    "N/A", "NA", "N.A.", "null", "None", "nil", "-", "--", "?", "??", "???",
+    "Unknown", "TBD", "TBA", "missing", "undefined", "(empty)", "(blank)",
+    "NaN", "#N/A", "#REF!", "no data", "not applicable", "xxx", "12345", "0",
+    "true", "false", "...", "void",
 ]
-_STANDALONE = _pool("""
-Chief Executive Officer|CEO
-Chief Technology Officer|CTO
-Chief Financial Officer|CFO
-Chief Operating Officer|COO
-Chief Information Officer|CIO
-Chief Marketing Officer|CMO
-Product Manager
-Project Manager
-Program Manager
-Business Analyst
-Data Analyst
-Data Scientist
-UX Designer
-UI Designer
-Graphic Designer
-Scrum Master
-Solutions Architect
-Enterprise Architect
-Software Architect
-Engineering Manager
-Technical Writer
-Database Administrator|DBA
-System Administrator|SysAdmin
-Network Engineer
-Support Engineer
-Release Manager
-Product Owner
-VP of Engineering
-Director of Engineering
-Head of Product
-""")
 
-JOB_TITLES = [f"{lvl} {role}" for lvl in _LEVELS for role in _ENG_ROLES] + _STANDALONE[0]
-JOB_ALIASES = dict(_STANDALONE[1])
-for lvl, abbr in [("Junior", "Jr."), ("Senior", "Sr.")]:
-    for role in _ENG_ROLES:
-        JOB_ALIASES[f"{lvl} {role}"] = [f"{abbr} {role}"]
+_SENT_SUBJECTS = [
+    "I", "My neighbor", "The intern", "Nobody", "The customer",
+    "Our team", "The previous vendor", "Someone", "The manager", "A stranger",
+]
+_SENT_PREDICATES = [
+    "accidentally typed this into the wrong field",
+    "left this comment during testing",
+    "wrote a long note about their weekend plans",
+    "pasted the wrong clipboard content here",
+    "described their favorite movie in this cell",
+    "entered free text instead of a valid option",
+]
+SENTENCES = [f"{s} {p}" for s in _SENT_SUBJECTS for p in _SENT_PREDICATES]
 
-DOMAINS = {
-    "countries": (COUNTRIES, COUNTRY_ALIASES),
-    "cities": (CITIES, CITY_ALIASES),
+NOISE_SUFFIXES = ["!@#", "##", "??", "!!", "***"]
+
+DOMAINS: dict[str, tuple[list[str], dict[str, list[str]]]] = {
     "animals": (ANIMALS, ANIMAL_ALIASES),
-    "programming_languages": (LANGUAGES, LANGUAGE_ALIASES),
-    "colors": (COLORS, COLOR_ALIASES),
-    "chemical_elements": (ELEMENTS, ELEMENT_ALIASES),
-    "fruits_vegetables": (FRUITS_VEG, FRUIT_ALIASES),
     "departments": (DEPARTMENTS, DEPARTMENT_ALIASES),
-    "currencies": (CURRENCIES, CURRENCY_ALIASES),
-    "job_titles": (JOB_TITLES, JOB_ALIASES),
 }
 
 
 def apply_processed_pools() -> None:
-    """Replace curated pools with data_sources/processed for 8 domains.
-
-    animals + departments stay curated (no source among the adopted 12).
-    """
-    global DOMAINS, PLACEHOLDERS, SUGGEST_POOLS, DECLINE_EXTRA, JOB_TITLES
-    global COUNTRIES, COUNTRY_ALIASES, CITIES, CITY_ALIASES
-    global LANGUAGES, LANGUAGE_ALIASES, COLORS, COLOR_ALIASES
-    global ELEMENTS, ELEMENT_ALIASES, FRUITS_VEG, FRUIT_ALIASES
-    global CURRENCIES, CURRENCY_ALIASES, JOB_ALIASES
+    """Load data_sources/processed for the 8 representative domains."""
+    global DOMAINS, PLACEHOLDERS, SUGGEST_POOLS, DECLINE_EXTRA
 
     repo_root = os.path.dirname(os.path.abspath(__file__))
     if repo_root not in sys.path:
@@ -1429,24 +336,20 @@ def apply_processed_pools() -> None:
     for domain_key, file_key in mapping.items():
         cans, aliases, suggest, decline = load_domain_pool(file_key)
         aliases = enrich_aliases_with_noise(aliases, cans)
-        # Keep only aliases whose keys are in the canonical set
         can_set = {c.lower() for c in cans}
         aliases = {k: v for k, v in aliases.items() if k.lower() in can_set}
         new_domains[domain_key] = (cans, aliases)
-        # Suggest must come from the dataset holdout list (LABEL_MAPPING.md).
         suggest_pools[domain_key] = suggest
         decline_extra.extend(decline)
 
     DOMAINS = new_domains
     SUGGEST_POOLS = suggest_pools
-    DECLINE_EXTRA = decline_extra
+    DECLINE_EXTRA = list(dict.fromkeys(decline_extra))
 
     na_tokens = load_decline_baselines()
     if na_tokens:
-        # Prefer documented NA set; keep a few legacy placeholders.
-        merged = list(dict.fromkeys([*na_tokens, *PLACEHOLDERS]))
-        PLACEHOLDERS = merged
-    DECLINE_EXTRA = list(dict.fromkeys(DECLINE_EXTRA))
+        PLACEHOLDERS = list(dict.fromkeys([*na_tokens, *PLACEHOLDERS]))
+
     missing_suggest = [d for d, rows in SUGGEST_POOLS.items() if not rows]
     if missing_suggest:
         raise SystemExit(
@@ -1459,34 +362,6 @@ def apply_processed_pools() -> None:
         ", ".join(sorted(mapping)),
         f"(suggest from dataset holdouts; +{len(DECLINE_EXTRA)} decline strings)",
     )
-
-PLACEHOLDERS = [
-    "N/A", "NA", "N.A.", "null", "None", "nil", "-", "--", "?", "??", "???",
-    "Unknown", "TBD", "TBA", "missing", "undefined", "(empty)", "(blank)",
-    "NaN", "#N/A", "#REF!", "no data", "not applicable", "xxx", "12345", "0",
-    "true", "false", "...", "void",
-]
-
-_SENT_SUBJECTS = [
-    "I", "My neighbor", "The intern", "Nobody", "The customer",
-    "Our team", "The previous vendor", "Someone", "The manager", "A stranger",
-]
-_SENT_PREDICATES = [
-    "accidentally typed this into the wrong field",
-    "left this comment during testing",
-    "wrote a long note about their weekend plans",
-    "pasted the wrong clipboard content here",
-    "described their favorite movie in this cell",
-    "entered free text instead of a valid option",
-]
-SENTENCES = [f"{s} {p}" for s in _SENT_SUBJECTS for p in _SENT_PREDICATES]
-
-
-# ---------------------------------------------------------------------------
-# Variant generation (surface forms of the SAME referent)
-# ---------------------------------------------------------------------------
-
-NOISE_SUFFIXES = ["!@#", "##", "??", "!!", "***"]
 
 
 def _typo_swap(s, rng):
@@ -1501,7 +376,7 @@ def _typo_drop(s, rng):
     idxs = [i for i in range(len(s)) if s[i].isalpha()]
     if len(idxs) < 4:
         return None
-    i = rng.choice(idxs[1:])  # never drop the first letter
+    i = rng.choice(idxs[1:])
     return s[:i] + s[i + 1:]
 
 
@@ -1514,7 +389,6 @@ def _typo_double(s, rng):
 
 
 def make_variants(canonical, aliases, rng, scope_lower, taken_lower, count=1):
-    """Generate up to `count` distinct surface variants of `canonical`."""
     strategies = []
     for alias in aliases.get(canonical, []):
         strategies.append(("alias", alias))
@@ -1544,7 +418,6 @@ def make_variants(canonical, aliases, rng, scope_lower, taken_lower, count=1):
         if not candidate or candidate == canonical:
             continue
         low = candidate.lower()
-        # must not collide with any scope item or an already-used input
         if kind not in ("upper", "lower") and low in scope_lower:
             continue
         if low in taken_lower:
@@ -1565,21 +438,15 @@ def make_gibberish(rng, n, taken_lower):
     return out
 
 
-# ---------------------------------------------------------------------------
-# Folder writing
-# ---------------------------------------------------------------------------
-
 def write_case(path, scope, rows):
     """rows: list of (raw_value, state, value, alt_state, alt_value)."""
     os.makedirs(path, exist_ok=True)
-    # dedupe scope (case-insensitive, order-preserving)
     seen_scope, scope_unique = set(), []
     for s in scope:
         if s.lower() not in seen_scope:
             seen_scope.add(s.lower())
             scope_unique.append(s)
     scope = scope_unique
-    # per-folder gold keys must be unique (evaluate.py keys on lowercased raw)
     seen = set()
     unique_rows = []
     for r in rows:
@@ -1602,15 +469,13 @@ def write_case(path, scope, rows):
     with open(os.path.join(path, "expected.jsonl"), "w", encoding="utf-8") as f:
         for r in unique_rows:
             allowed = [_gold_entry(r[1], r[2])]
-            if r[3]:  # optional alternative answer
+            if r[3]:
                 allowed.append(_gold_entry(r[3], r[4]))
             f.write(json.dumps({"raw_value": r[0], "allowed": allowed}) + "\n")
     return len(unique_rows)
 
 
 def _gold_entry(state, value):
-    """Predicate gold spec (see evaluate.py): closed set for acceptance,
-    empty for decline, open answer space for suggest."""
     if state == "decline":
         return {"state": "decline", "value": {"mode": "empty"}}
     if state == "suggest":
@@ -1618,23 +483,34 @@ def _gold_entry(state, value):
     return {"state": "acceptance", "value": {"mode": "one_of", "items": [value]}}
 
 
+def write_scope_scaling(rng: random.Random) -> int:
+    """Nested city scopes for exp06 (GeoNames representative pool, size ≥ 250)."""
+    cities = DOMAINS["cities"][0]
+    if len(cities) < max(SCOPE_SIZES):
+        raise SystemExit(
+            f"Need >= {max(SCOPE_SIZES)} cities for scope_scaling; got {len(cities)}"
+        )
+    ordered = cities[:]
+    rng.shuffle(ordered)
+    max_scope = ordered[: max(SCOPE_SIZES)]
+    # Shared inputs: first SCOPE_SCALING_INPUTS of the largest nested scope
+    # so acceptance gold stays valid as scope grows.
+    shared_inputs = max_scope[:SCOPE_SCALING_INPUTS]
+    total = 0
+    for n in SCOPE_SIZES:
+        scope = max_scope[:n]
+        rows = [(item, "acceptance", item, "", "") for item in shared_inputs]
+        total += write_case(
+            os.path.join(OUT_ROOT, "scope_scaling", f"cities_{n}"),
+            scope,
+            rows,
+        )
+    return total
+
+
 def main(argv: list[str] | None = None):
     global OUT_ROOT
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--from-processed",
-        action=argparse.BooleanOptionalAction,
-        default=True,
-        help=(
-            "Load domain pools from data_sources/processed (default: on). "
-            "Use --no-from-processed or --legacy-curated for the old hard-coded pools."
-        ),
-    )
-    parser.add_argument(
-        "--legacy-curated",
-        action="store_true",
-        help="Alias for --no-from-processed (hard-coded pools in this file).",
-    )
     parser.add_argument(
         "--out",
         default=None,
@@ -1645,26 +521,26 @@ def main(argv: list[str] | None = None):
     if args.out:
         OUT_ROOT = args.out
 
-    use_processed = args.from_processed and not args.legacy_curated
-    if use_processed:
-        apply_processed_pools()
-    else:
-        print("Using legacy hard-coded curated pools")
+    apply_processed_pools()
 
     rng = random.Random(SEED)
     if os.path.isdir(OUT_ROOT):
         shutil.rmtree(OUT_ROOT)
 
-    counts = {"accept_without_renaming": 0, "accept_with_renaming": 0,
-              "suggestion": 0, "decline": 0, "mixed": 0}
+    counts = {
+        "accept_without_renaming": 0,
+        "accept_with_renaming": 0,
+        "suggestion": 0,
+        "decline": 0,
+        "mixed": 0,
+        "scope_scaling": 0,
+    }
 
-    # --- 1. accept_without_renaming: input == scope item -------------------
     for name, (pool, _aliases) in DOMAINS.items():
         rows = [(item, "acceptance", item, "", "") for item in pool]
         counts["accept_without_renaming"] += write_case(
             os.path.join(OUT_ROOT, "accept_without_renaming", name), pool, rows)
 
-    # --- 2. accept_with_renaming: surface variants of scope items ----------
     for name, (pool, aliases) in DOMAINS.items():
         scope_lower = {s.lower() for s in pool}
         taken = set()
@@ -1675,18 +551,14 @@ def main(argv: list[str] | None = None):
         counts["accept_with_renaming"] += write_case(
             os.path.join(OUT_ROOT, "accept_with_renaming", name), pool, rows)
 
-    # --- 3. suggestion: dataset-native holdouts (or curated split fallback) -
-    holdouts = {}  # domain -> (scope_subset, heldout_items)
+    holdouts = {}
     for name, (pool, _aliases) in DOMAINS.items():
         external = SUGGEST_POOLS.get(name) or []
         if external:
-            # Processed domains: suggest list already held out of scope in normalize.
             scope_lower = {s.lower() for s in pool}
             heldout = [x for x in external if x.lower() not in scope_lower]
-            scope_subset = sorted(pool)
-            holdouts[name] = (scope_subset, sorted(heldout))
+            holdouts[name] = (sorted(pool), sorted(heldout))
         else:
-            # Curated-only domains (animals, departments): legacy random split.
             shuffled = pool[:]
             rng.shuffle(shuffled)
             n_scope = max(5, len(pool) // 6)
@@ -1696,22 +568,22 @@ def main(argv: list[str] | None = None):
         counts["suggestion"] += write_case(
             os.path.join(OUT_ROOT, "suggestion", name), holdouts[name][0], rows)
 
-    # --- 4. decline: garbage / placeholders / sentences / wrong category ---
     decline_pairs = [
-        ("colors_scope", COLORS, ANIMALS),
-        ("chemical_elements_scope", ELEMENTS, CITIES),
-        ("departments_scope", DEPARTMENTS, FRUITS_VEG),
-        ("programming_languages_scope", LANGUAGES, COUNTRIES),
-        ("currencies_scope", CURRENCIES, JOB_TITLES),
+        ("colors_scope", "colors", "animals"),
+        ("chemical_elements_scope", "chemical_elements", "cities"),
+        ("departments_scope", "departments", "fruits_vegetables"),
+        ("programming_languages_scope", "programming_languages", "countries"),
+        ("currencies_scope", "currencies", "job_titles"),
     ]
     gib_taken = set()
     gibberish = make_gibberish(rng, 250, gib_taken)
     gib_chunks = [gibberish[i::5] for i in range(5)]
     ph_chunks = [PLACEHOLDERS[i::5] for i in range(5)]
     sent_chunks = [SENTENCES[i::5] for i in range(5)]
-
     extra_chunks = [DECLINE_EXTRA[i::5] for i in range(5)] if DECLINE_EXTRA else [[] for _ in range(5)]
-    for i, (name, scope, wrong_category) in enumerate(decline_pairs):
+    for i, (name, scope_key, wrong_key) in enumerate(decline_pairs):
+        scope = DOMAINS[scope_key][0]
+        wrong_category = DOMAINS[wrong_key][0]
         scope_lower = {s.lower() for s in scope}
         inputs = [w for w in wrong_category if w.lower() not in scope_lower]
         inputs += gib_chunks[i] + ph_chunks[i] + sent_chunks[i] + extra_chunks[i]
@@ -1719,7 +591,6 @@ def main(argv: list[str] | None = None):
         counts["decline"] += write_case(
             os.path.join(OUT_ROOT, "decline", name), scope, rows)
 
-    # --- 5. mixed: all four outcomes against one combined scope ------------
     mixed_domains = ["colors", "programming_languages", "countries",
                      "animals", "chemical_elements"]
     mixed_scope, mixed_heldout = [], []
@@ -1730,31 +601,30 @@ def main(argv: list[str] | None = None):
     scope_lower = {s.lower() for s in mixed_scope}
     taken = set()
     rows = []
-    # exact accepts
     for item in mixed_scope:
         rows.append((item, "acceptance", item, "", ""))
         taken.add(item.lower())
-    # renaming accepts (3 variants per scope item)
     alias_union = {}
     for name in mixed_domains:
         alias_union.update(DOMAINS[name][1])
     for item in mixed_scope:
         for v in make_variants(item, alias_union, rng, scope_lower, taken, count=3):
             rows.append((v, "acceptance", item, "", ""))
-    # suggestions (held-out same-category entities)
-    for item in rng.sample(mixed_heldout, 350):
+    for item in rng.sample(mixed_heldout, min(350, len(mixed_heldout))):
         if item.lower() in taken:
             continue
         taken.add(item.lower())
         rows.append((item, "suggest", item, "", ""))
-    # declines
     mixed_pools_lower = set()
     for name in mixed_domains:
         mixed_pools_lower |= {s.lower() for s in DOMAINS[name][0]}
     decline_inputs = make_gibberish(rng, 200, gib_taken)
     decline_inputs += PLACEHOLDERS + SENTENCES
-    decline_inputs += [c for c in rng.sample(CITIES, 60)
-                       if c.lower() not in mixed_pools_lower]
+    city_pool = DOMAINS["cities"][0]
+    decline_inputs += [
+        c for c in rng.sample(city_pool, min(60, len(city_pool)))
+        if c.lower() not in mixed_pools_lower
+    ]
     for v in decline_inputs:
         if v.lower() in taken:
             continue
@@ -1763,14 +633,17 @@ def main(argv: list[str] | None = None):
     rng.shuffle(rows)
     counts["mixed"] += write_case(os.path.join(OUT_ROOT, "mixed"), mixed_scope, rows)
 
-    # --- report + guarantees ------------------------------------------------
+    counts["scope_scaling"] += write_scope_scaling(rng)
+
     print(f"Seed: {SEED}")
     total = 0
     for scenario, n in counts.items():
         total += n
-        flag = "OK " if n >= 1000 else "LOW"
+        # scope_scaling is intentionally smaller (shared 100 inputs × 4 sizes)
+        min_n = 100 if scenario == "scope_scaling" else 1000
+        flag = "OK " if n >= min_n else "LOW"
         print(f"  [{flag}] {scenario:<28} {n:>5} inputs")
-        assert n >= 1000, f"{scenario} has only {n} inputs (< 1000)"
+        assert n >= min_n, f"{scenario} has only {n} inputs (< {min_n})"
     print(f"  Total: {total} inputs")
 
 
