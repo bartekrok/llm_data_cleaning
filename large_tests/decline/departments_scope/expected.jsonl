@@ -1,164 +1,121 @@
 {"raw_value": "Apple", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Apricot", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Avocado", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Banana", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Blackberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Blueberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Cantaloupe", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Cherry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Clementine", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Coconut", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Cranberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Dragonfruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Durian", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Elderberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Fig", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Gooseberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Grape", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Grapefruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Guava", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Honeydew Melon", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Jackfruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Kumquat", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lemon", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lime", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lychee", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mango", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mandarin", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Nectarine", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Papaya", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Passion Fruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Peach", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Pear", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Persimmon", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Pineapple", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Pomegranate", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Pomelo", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Quince", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Raspberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Starfruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Strawberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Tangerine", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Watermelon", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mulberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Boysenberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Currant", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Artichoke", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Arugula", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Asparagus", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Beetroot", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Bell Pepper", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Bok Choy", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Avocado", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Baked beans", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Banana", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Basil", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bean", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beet", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beet greens", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Blackberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Blackeye pea", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Blueberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bok choy", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Broccoli", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Brussels Sprouts", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Brussels sprouts", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Cabbage", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cantaloupe", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Carrot", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cassava", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Cauliflower", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Celery", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Chard", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cherry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chia seeds", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Chickpea", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chickpea flour", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chickpeas (garbanzo beans", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cilantro", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Clementine", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Coconut", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Collard", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Corn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Corn flour", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cranberry", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cress", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Cucumber", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Dill", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Dragon Fruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Edamame", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Eggplant", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Endive", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Farro", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Fennel", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fig", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flaxseed", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Garlic", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Ginger", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Green Bean", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Grape", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Grapefruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Guava", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Honeydew", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Jicama", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Kale", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kiwi", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kiwifruit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kiwifruit (kiwi)", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "Kohlrabi", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Leek", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lentil", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lettuce", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mushroom", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Okra", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Onion", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Parsnip", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Pea", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Potato", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Pumpkin", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Radicchio", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Radish", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Rhubarb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Rutabaga", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Scallion", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Shallot", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Spinach", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Squash", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Sweet Potato", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Tomato", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Turnip", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Watercress", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Zucchini", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Yam", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Horseradish", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Jalapeno", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Habanero", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Cayenne Pepper", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Basil", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Cilantro", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Parsley", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Dill", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Oregano", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Thyme", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Rosemary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Sage", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mint", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "svnxjf", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jjdnjtszn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "hnwkhjbhlf", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "hvqvptv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "nlqbhskldpdmv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "swbpgxgmbtpnk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "pvbhnr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "hzrsqhxfq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wksgtlh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "brbbnjd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "znqgnhn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "bknnkjwckk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gtbqrdmzwgwh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "rkktcpbglzsg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "rmrhhphgjthvfs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "vbqzvlttn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "mzjgvxvcgtdm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gnqxbmcxwjq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "nrtpqqdvmmjw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "qdsqlspb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "cgxjhdw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gzrdwllqhq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "ffhvmxtfvpxm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "hxcdmwt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "mljbxqjmvcszt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wlfsshgp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "rtmmtd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "prknchcbcn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wgcgjrwlw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "vlmkmlwfhkcwkm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jsknljxqgskrpg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wndjgtx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "znfpdcz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "zngkqrwtwwtw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "kdbxrgh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jlffdpznbkmh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "txcmhgsddkjg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "sltlsgfx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "sfdhfqrjqndnnz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "lhcdrnmhj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "zqjpjjxb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "fsvxcmrjkswqfj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "vhrkfgvfxql", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "pjqftbrdtdjrq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "dpwmstrvq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "zvpqbfhnrh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "mbxbsm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "bclcfcmdlnzqlh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jxvvnmsgvfg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "cslpfcqrjmj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "N.A.", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "gjqzckqhwzds", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "gfnrvfvgbxq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "hsltlsg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "fqrjqndn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "rnmhjpr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "jpjjxbppbmmv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "mrjksw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "hqnvhrkfgvfx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "szffgml", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "wbvvgj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "zqrjxpp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "jfwlzdxrrnnjjc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "mstfpzfbkcbg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "dpwkjddtcj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "shlbtv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "kzqqqfkltj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "mnstpwl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "qxrlmjcxvnz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "lgpmvw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "whqrfgvsnvpsp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "cjvgwtgkgmmbtz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "mfxtplqqfs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "dcbhkffttnkk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "cgbprxwdn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "zcwfxtlbcnrl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "bwtcqqgrrwgf", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "pksmpwmkvlnwv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "lzqtbq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "kwmnxqc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "chvsxnc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "vvxpjqxcgqd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "dptzksrkxgwkrx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "cdpsrsr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "pmhfmlt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "kdnhvnl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ptvhmkmtt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ncmsrkxhw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "kkclfq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "fskxbqksptxfmn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "wtwtnknst", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "sjnghvtbnrhgt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "hlxfgvxqnx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "stlfwrphbpsprj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "fcscnfwljzbn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "hbjpsd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "wldvjljslcfvht", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "frrlxqxbhvhmzv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "rzqwdptxbk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "gxvqsbtqrcm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "czfpcwqkhd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "#N/A N/A", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "--", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "-nan", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "?", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "NA", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "TBD", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "(blank)", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "not applicable", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "no data", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Unknown", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "false", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "I wrote a long note about their weekend plans", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "My neighbor left this comment during testing", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
@@ -172,3 +129,113 @@
 {"raw_value": "Someone entered free text instead of a valid option", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "The manager described their favorite movie in this cell", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "A stranger pasted the wrong clipboard content here", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "La Massana", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Umm Al Quwain", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Maidan Wardak Province", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Paktika", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Logar", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kandahar", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ghazni", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Baghlan", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Daykundi", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Saint Mary Parish", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Blowing Point", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "North Hill", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Island Harbour", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Dib\u00ebr County", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Durr\u00ebs County", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Vlor\u00eb County", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aragatsotn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Shirak", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Zaire", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bengo", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kwanza Sul", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Moxico Leste Province", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Entre Rios", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Santa Fe", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Rio Negro", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Jujuy", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Western District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Vorarlberg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lower Austria", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Northern Territory", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Australian Capital Territory", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Zangilan District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Saatl\u0131", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lerik District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fuzuli District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "A\u011fcab\u01dddi", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Tartar District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Yevlax", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Shaki", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Quba", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Almond milk, unsweetened, plain, refrigerated", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Apple juice, with added vitamin C, from concentrate, shelf stable", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beef, ground, 80% lean meat / 20% fat, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8\" fat, choice, cooked, grilled", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bologna, classic", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Brown rice, puffed", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Butter, stick, salted", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, cheddar", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, monterey jack, solid", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, pasteurized process cheese food or product, American, singles", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, swiss", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chicken, drumstick, meat and skin, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cod, Pacific or Alaskan, frozen, wild caught", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cream, heavy", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Egg, white, dried", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Egg, yolk, raw, frozen, pasteurized", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fish, catfish, farm raised, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fish, salmon, sockeye, wild caught, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, amaranth", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, chestnut", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, potato", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, rye", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, soy, full-fat", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, whole wheat, unenriched", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Grapefruit juice, red, not fortified, not from concentrate, refrigerated", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ham, sliced, restaurant", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kamut, puffed, organic", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lamb, ground, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lunchmeat, turkey, oven roasted, sliced", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "API Blueprint", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ant Build System", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Astro", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bikeshed", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "BuildStream", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "CSON", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Checksums", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cpp-ObjDump", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "D2", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "DirectX 3D File", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Eagle", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "EditorConfig", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "GEDCOM", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Gerber Image", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Git Revision List", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Go Workspace", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "GraphQL", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "HTML", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "HTML+Razor", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Hosts File", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Indent Profile", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "JSONLD", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "KDL", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kit", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Less", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "MTML", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Mermaid", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Muse", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Nginx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "OASv3-json", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "OpenAPI Specification v3", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Pic", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Pod 6", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Protocol Buffer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Python traceback", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "RMarkdown", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Raw token data", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Rich Text Format", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "SCSS", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "SSH Config", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}

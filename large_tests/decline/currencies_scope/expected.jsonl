@@ -1,161 +1,211 @@
-{"raw_value": "Junior Software Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Data Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior QA Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior DevOps Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Machine Learning Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Security Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Cloud Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Frontend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Backend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Mobile Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Platform Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Junior Site Reliability Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Software Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Data Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level QA Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level DevOps Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Machine Learning Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Security Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Cloud Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Frontend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Backend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Mobile Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Platform Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Mid-Level Site Reliability Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Software Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Data Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior QA Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior DevOps Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Machine Learning Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Security Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Cloud Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Frontend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Backend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Mobile Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Platform Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Senior Site Reliability Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Software Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Data Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff QA Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff DevOps Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Machine Learning Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Security Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Cloud Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Frontend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Backend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Mobile Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Platform Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Staff Site Reliability Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Software Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Data Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal QA Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal DevOps Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Machine Learning Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Security Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Cloud Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Frontend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Backend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Mobile Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Platform Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Principal Site Reliability Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Software Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Data Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead QA Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead DevOps Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Machine Learning Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Security Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Cloud Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Frontend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Backend Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Mobile Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Platform Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Lead Site Reliability Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Chief Executive Officer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Chief Technology Officer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Chief Financial Officer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Chief Operating Officer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Chief Information Officer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Chief Marketing Officer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Product Manager", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Project Manager", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Program Manager", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Business Analyst", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Data Analyst", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Data Scientist", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "UX Designer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "UI Designer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Graphic Designer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Scrum Master", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Solutions Architect", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Enterprise Architect", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Software Architect", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Engineering Manager", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Technical Writer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Database Administrator", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "System Administrator", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Network Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Support Engineer", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Release Manager", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Product Owner", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "VP of Engineering", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Director of Engineering", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "Head of Product", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "lprtzshkgccgmx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "kszjktnqj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "kpphvzrdfggjj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jskqjmrqx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "mljzgwlbmm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "qjqdwqjtfnxs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "thzxmxjvsljb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "trwfpdfvn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "dblgsphj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jzjwqrfkjfpnhb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "zfmkrk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "dhxwjkvd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gtjgjbbvptq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "vjrhrlm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "hdmdqfl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "bsqgbzf", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "nqlkltfg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gmktsgzmgcz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gjjjbpxfgq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "lfxhqtrmxgfnd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "mcvmwsgxt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "rgnrqbzk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "lbvgggqx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "fqbzjbrwpkvzcz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "fbphqpbfrtj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jtlfrtwt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "fvzhjxgkfgqcl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "nmffbwgnppx", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "gmcxcjqtwv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wfbpzpndw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "hqzjdgdr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wmfvrgb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "zmpfltpldb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wtgfcppgmsg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "vhbqrswl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "xtccnd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "pzrcqkjzzd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "rvslczc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "zqcprt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "dxzgnnbgs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "wrvnfhsrphw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "kbrcbbgpvznn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "bgsphkkmjwkq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "tzzwbhvlfjz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jtrsrzln", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "jsxnkwdqmzj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "frmlnpqdwntzc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "fvvkxttlntkdl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "rhmxfgsffk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "fccxlkdwf", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "None", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "??", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "missing", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "#N/A", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Accountants and Auditors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Actors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Actuaries", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Acupuncturists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Acute Care Nurses", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Adapted Physical Education Specialists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Adhesive Bonding Machine Operators and Tenders", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Administrative Law Judges, Adjudicators, and Hearing Officers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Administrative Services Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Advanced Practice Psychiatric Nurses", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Advertising and Promotions Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Advertising Sales Agents", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aerospace Engineering and Operations Technologists and Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aerospace Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agents and Business Managers of Artists, Performers, and Athletes", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agricultural Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agricultural Equipment Operators", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agricultural Inspectors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agricultural Sciences Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agricultural Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Agricultural Workers, All Other", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Air Crew Members", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Air Crew Officers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Air Traffic Controllers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aircraft Cargo Handling Supervisors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aircraft Launch and Recovery Officers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aircraft Launch and Recovery Specialists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aircraft Mechanics and Service Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aircraft Service Attendants", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aircraft Structure, Surfaces, Rigging, and Systems Assemblers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Airfield Operations Specialists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Airline Pilots, Copilots, and Flight Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Allergists and Immunologists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ambulance Drivers and Attendants, Except Emergency Medical Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Amusement and Recreation Attendants", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Anesthesiologist Assistants", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Anesthesiologists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Animal Breeders", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Animal Caretakers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Animal Control Workers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Animal Scientists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Animal Trainers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Anthropologists and Archeologists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Anthropology and Archeology Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Appraisers and Assessors of Real Estate", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Appraisers of Personal and Business Property", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Arbitrators, Mediators, and Conciliators", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Architects, Except Landscape and Naval", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Architectural and Civil Drafters", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Architectural and Engineering Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Architecture Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Archivists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Area, Ethnic, and Cultural Studies Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Armored Assault Vehicle Crew Members", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Armored Assault Vehicle Officers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Art Directors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Art Therapists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Art, Drama, and Music Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Artillery and Missile Crew Members", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Artillery and Missile Officers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Artists and Related Workers, All Other", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Assemblers and Fabricators, All Other", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Astronomers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Athletes and Sports Competitors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Athletic Trainers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Atmospheric and Space Scientists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Audio and Video Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Audiologists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Audiovisual Equipment Installers and Repairers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Automotive and Watercraft Service Attendants", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Automotive Body and Related Repairers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Automotive Engineering Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Automotive Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Automotive Glass Installers and Repairers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Automotive Service Technicians and Mechanics", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Aviation Inspectors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Avionics Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Baggage Porters and Bellhops", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bailiffs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bakers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Barbers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Baristas", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bartenders", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bicycle Repairers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bill and Account Collectors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Billing and Posting Clerks", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biochemists and Biophysicists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bioengineers and Biomedical Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biofuels Processing Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biofuels Production Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biofuels/Biodiesel Technology and Product Development Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bioinformatics Scientists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bioinformatics Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biological Science Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biological Scientists, All Other", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biological Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biologists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biomass Plant Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biomass Power Plant Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Biostatisticians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Blockchain Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Boilermakers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bookkeeping, Accounting, and Auditing Clerks", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Brickmasons and Blockmasons", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bridge and Lock Tenders", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Broadcast Announcers and Radio Disc Jockeys", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Broadcast Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Brokerage Clerks", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Brownfield Redevelopment Specialists and Site Managers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Budget Analysts", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Building Cleaning Workers, All Other", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bus and Truck Mechanics and Diesel Engine Specialists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bus Drivers, School", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bus Drivers, Transit and Intercity", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Business Continuity Planners", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Business Intelligence Analysts", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Business Operations Specialists, All Other", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Business Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Butchers and Meat Cutters", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Buyers and Purchasing Agents, Farm Products", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cabinetmakers and Bench Carpenters", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Calibration Technologists and Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Camera and Photographic Equipment Repairers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Camera Operators, Television, Video, and Film", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Captains, Mates, and Pilots of Water Vessels", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cardiologists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cardiovascular Technologists and Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Career/Technical Education Teachers, Middle School", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Career/Technical Education Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Career/Technical Education Teachers, Secondary School", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cargo and Freight Agents", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Carpenters", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Carpet Installers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cartographers and Photogrammetrists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cashiers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cement Masons and Concrete Finishers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chefs and Head Cooks", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chemical Engineers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chemical Equipment Operators and Tenders", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chemical Plant and System Operators", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chemical Technicians", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chemistry Teachers, Postsecondary", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chemists", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chief Executives", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chief Sustainability Officers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Child, Family, and School Social Workers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Childcare Workers", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chiropractors", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "bkmhwfdjzbm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "zvnsgnmpzrcqkj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "spvznpdr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "jnxczqcp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "nnbgsgtn", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "vnfhsrphwzhw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "llmrkbrcbb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "zwdxqb", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "rdtdjr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "dpwmstrvq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "zvpqbfhnrh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "mbxbsm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "bclcfcmdlnzqlh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "jxvvnmsgvfg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "cslpfcqrjmj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ztmkhndhhnsgbt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "grkgpt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "gsgvmzwhmtmdm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ctpkqrqfl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "xvpgzwxmc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ftbvsqcfm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "cpgsslbhpvvjp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "cdspzbh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "zwgdsrqdxdg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "xzcpdrz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "rwxcbkcdc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "gvkmwjfpg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "bznlxjbnzrr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ssbsbscp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "fvdkjnxprdrmg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "vcztvvs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "vgxtjhsbhfrl", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "sqnshvxlfkm", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "bzcwwjbt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "xqkjltgt", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "rfhsnfpqg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "dnpwdcvjpwjh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "xqjzmnr", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "gqztvxk", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "crthvtg", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "fczszhdpwkp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "htbndcgv", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "plvbzlc", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ldhsclzj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "xnrkjljh", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "fpbhrtnnfhp", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "qhsbgjhmmdhkj", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "dkgtjcjmrdnq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "wqdgbnxljvzs", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "npcgzfq", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "(blank)", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "-1.#QNAN", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "1.#IND", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "???", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "NaN", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "n/a", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "null", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "12345", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
-{"raw_value": "void", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "I described their favorite movie in this cell", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "My neighbor pasted the wrong clipboard content here", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "The intern wrote a long note about their weekend plans", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
@@ -168,3 +218,113 @@
 {"raw_value": "The manager left this comment during testing", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "A stranger accidentally typed this into the wrong field", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
 {"raw_value": "A stranger entered free text instead of a valid option", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Canillo", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fujairah", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Sar-e Pol Province", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Oruzgan", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kunduz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Herat", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Farah", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Badakhshan", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Saint Philip Parish", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Saint George Parish", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Sandy Hill", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "South Hill", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Stoney Ground", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Gjirokast\u00ebr County", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lezh\u00eb County", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Syunik", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Gegharkunik", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lunda Sul", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Malanje", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Hu\u00edla", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Benguela", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Misiones", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Tucuman", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "San Luis", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Mendoza", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chubut", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Eastern District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Styria", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Burgenland", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Tasmania", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "\u00c5lands landsbygd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Shusha", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Neft\u00e7ala", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lachin Rayon", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Jalilabad", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Shirvan", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Khojavend", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ucar", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Kurdamir District", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Xa\u00e7maz", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Amaranth, flour, pre-gelatinized, organic", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Arugula, baby, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0\" fat, select, cooked, roasted", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beef, round, top round, boneless, choice, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Beef,\u00a0tenderloin steak, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Bread, mulitgrain, commercial", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Buckwheat, puffed, organic", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Buttermilk, low fat", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, cottage, lowfat, 2% milkfat", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, oaxaca, solid", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cheese, provolone, sliced", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chicken, breast, meat and skin, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Chicken, thigh, boneless, skinless, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cottage cheese, full fat, large or small curd", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Egg, whole, dried", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Eggs, Grade A, Large, egg whole", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fish, haddock, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Fish, tuna, light, canned in water, drained solids", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, bread, white, enriched, unbleached", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, corn, yellow, fine meal, enriched", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, rice, brown", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, semolina, fine", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Flour, wheat, all-purpose, enriched, bleached", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Frankfurter, beef, unheated", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Green onion, (scallion), bulb and greens, root removed, raw", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Juice, pomegranate, from concentrate, shelf-stable", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ketchup, restaurant", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Lunchmeat, chicken breast, sliced", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Mayonnaise, Regular", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Adblock Filter List", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ApacheConf", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "BBCode", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Blueprint", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "CIL", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "CSV", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cloud Firestore Security Rules", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Cue Sheet", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Darcs Patch", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "E-mail", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Ecere Projects", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "FIGlet Font", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Gemfile.lock", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Git Attributes", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Go Checksums", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Gradle", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "GtkRC", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "HTML+EEX", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "HXML", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "INI", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "JSON", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Jest Snapshot", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "KiCad Legacy Layout", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "LTspice Symbol", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Liquid", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Marko", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Microsoft Visual Studio Solution", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "NEON", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Nunjucks", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ObjDump", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "OpenType Feature File", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Pip Requirements", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "PostScript", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Public Key", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "RAML", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "ROS Interface", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Record Jar", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "Robots Exclusion Rules", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "SPARQL", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
+{"raw_value": "STEP", "allowed": [{"state": "decline", "value": {"mode": "empty"}}]}
