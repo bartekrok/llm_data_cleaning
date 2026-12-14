@@ -7,20 +7,22 @@ compatible with evaluate.py (open answer space for suggest via
 same_referent_as_input; closed one_of sets for acceptance).
 
 Design principles (matching the referent-based decision rules in script.py):
-- accept_without_renaming: input is byte-identical to a scope item.
-- accept_with_renaming: input is a SURFACE VARIANT of a scope item
-  (typo, casing, doubled/dropped character, noise characters, or a
-  well-established alias/abbreviation). Same referent, different form.
-- suggestion: input is a DISTINCT real entity of the same category as the
-  scope, deliberately held out of the scope.
-- decline: input is gibberish, a placeholder (N/A, null, ...), a free-text
-  sentence, or a real entity from a DIFFERENT category than the scope.
+    - accept_without_renaming: input is byte-identical to a scope item.
+    - accept_with_renaming: input is a SURFACE VARIANT of a scope item
+      (typo, casing, doubled/dropped character, noise characters, or a
+      well-established alias/abbreviation). Same referent, different form.
+    - suggestion: input is a DISTINCT real entity of the same category as the
+      scope, deliberately held out of the scope (dataset-native for the
+      8 representative domains — see data_sources/LABEL_MAPPING.md).
+    - decline: input is gibberish, a placeholder (N/A, null, ...), a free-text
+      sentence, or a real entity from a DIFFERENT category than the scope.
 
+Default pools come from data_sources/processed/ (representative sources).
 Everything is derived from a fixed random seed, so the dataset is fully
-reproducible: python generate_data.py
+reproducible:
 
-Use representative external pools (see data_sources/):
-    python generate_data.py --from-processed
+    python generate_data.py                 # representative pools → large_tests/
+    python generate_data.py --legacy-curated  # old hard-coded pools
 """
 
 import argparse
@@ -1621,8 +1623,17 @@ def main(argv: list[str] | None = None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--from-processed",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help=(
+            "Load domain pools from data_sources/processed (default: on). "
+            "Use --no-from-processed or --legacy-curated for the old hard-coded pools."
+        ),
+    )
+    parser.add_argument(
+        "--legacy-curated",
         action="store_true",
-        help="Load domain pools from data_sources/processed (12 representative sources).",
+        help="Alias for --no-from-processed (hard-coded pools in this file).",
     )
     parser.add_argument(
         "--out",
@@ -1634,8 +1645,11 @@ def main(argv: list[str] | None = None):
     if args.out:
         OUT_ROOT = args.out
 
-    if args.from_processed:
+    use_processed = args.from_processed and not args.legacy_curated
+    if use_processed:
         apply_processed_pools()
+    else:
+        print("Using legacy hard-coded curated pools")
 
     rng = random.Random(SEED)
     if os.path.isdir(OUT_ROOT):

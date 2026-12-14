@@ -48,8 +48,8 @@ BASELINE_FUZZY = "baseline/fuzzy"
 BASELINE_EMBED = "baseline/embedding"
 BASELINE_NAMES = (BASELINE_FUZZY, BASELINE_EMBED)
 
-# Path prefixes for --suite. Default "large" prefers the ~6k-row corpus for
-# reliable estimates; pass --suite small for cheap curated/dev runs.
+# Path prefixes for --suite. Default "large" uses large_tests/ (representative
+# pools); pass --suite small for cheap curated/dev runs.
 SUITE_PREFIXES: dict[str, Optional[tuple[str, ...]]] = {
     "small": ("not_mixed_tests/", "mixed_tests/", "tests_data/"),
     "large": ("large_tests/",),
@@ -60,7 +60,7 @@ SUITE_PREFIXES: dict[str, Optional[tuple[str, ...]]] = {
 def suite_repetitions(suite: str, *, small: int = 3, large: int = 1) -> int:
     """Budget-safe defaults: full reps on small suite, single pass on large/all.
 
-    Large suite is ~6k cases; 3 reps x 6 models can blow a ~$100 thesis budget
+    Large suite is ~9–10k cases; 3 reps x 6 models can blow a ~$100 thesis budget
     if the expensive reasoner dominates. Override via ``RunContext.repetitions``.
     """
     if suite in ("large", "all"):

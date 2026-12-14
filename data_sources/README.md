@@ -48,11 +48,9 @@ python -m tools.representative_data materialize   # labels only
 ## Use in gold generation
 
 ```bash
-python generate_data.py --from-processed
+python generate_data.py                 # default: representative pools → large_tests/
+python generate_data.py --legacy-curated  # old hard-coded pools
 ```
-
-Without the flag, `generate_data.py` keeps the legacy hard-coded pools
-(bit-identical to prior runs at `SEED=42`).
 
 ## Attribution
 

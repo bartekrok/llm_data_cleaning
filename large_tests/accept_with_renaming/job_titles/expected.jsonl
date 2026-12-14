@@ -1,102 +1,150 @@
-{"raw_value": "junior software engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Software Engineer"]}}]}
-{"raw_value": "Junior Daat Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Data Engineer"]}}]}
-{"raw_value": "Junior QA Engineerr", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior QA Engineer"]}}]}
-{"raw_value": "junior devops engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior DevOps Engineer"]}}]}
-{"raw_value": "junior machine learning engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Machine Learning Engineer"]}}]}
-{"raw_value": "Junior Security Engineer??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Security Engineer"]}}]}
-{"raw_value": "Junior Cloud Engineeer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Cloud Engineer"]}}]}
-{"raw_value": "Junior Fronted Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Frontend Engineer"]}}]}
-{"raw_value": "Jr. Backend Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Backend Engineer"]}}]}
-{"raw_value": "Junior Mobile Engineeer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Mobile Engineer"]}}]}
-{"raw_value": "Juniorr Platform Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Platform Engineer"]}}]}
-{"raw_value": "JUNIOR SITE RELIABILITY ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Junior Site Reliability Engineer"]}}]}
-{"raw_value": "MID-LEVEL SOFTWARE ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Software Engineer"]}}]}
-{"raw_value": "mid-level data engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Data Engineer"]}}]}
-{"raw_value": "Mid-Leel QA Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level QA Engineer"]}}]}
-{"raw_value": "MID-LEVEL DEVOPS ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level DevOps Engineer"]}}]}
-{"raw_value": "Mid-Levell Machine Learning Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Machine Learning Engineer"]}}]}
-{"raw_value": "Mid-Level Security Enginer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Security Engineer"]}}]}
-{"raw_value": "Mid-Level Cloud Egineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Cloud Engineer"]}}]}
-{"raw_value": "Mid-Level Fontend Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Frontend Engineer"]}}]}
-{"raw_value": "Mid-Level Backend Engieer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Backend Engineer"]}}]}
-{"raw_value": "mid-level mobile engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Mobile Engineer"]}}]}
-{"raw_value": "Mid-Level Platform Enggineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Platform Engineer"]}}]}
-{"raw_value": "Mid-Level Site Reilability Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mid-Level Site Reliability Engineer"]}}]}
-{"raw_value": "Seior Software Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Software Engineer"]}}]}
-{"raw_value": "SENIOR DATA ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Data Engineer"]}}]}
-{"raw_value": "Senior QA Enigneer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior QA Engineer"]}}]}
-{"raw_value": "Sr. DevOps Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior DevOps Engineer"]}}]}
-{"raw_value": "SENIOR MACHINE LEARNING ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Machine Learning Engineer"]}}]}
-{"raw_value": "Sr. Security Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Security Engineer"]}}]}
-{"raw_value": "Senior Cloud Engineer##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Cloud Engineer"]}}]}
-{"raw_value": "Senior Frontend Engineer!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Frontend Engineer"]}}]}
-{"raw_value": "Senior Backend nEgineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Backend Engineer"]}}]}
-{"raw_value": "Snior Mobile Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Mobile Engineer"]}}]}
-{"raw_value": "Senior Platform Engineer##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Platform Engineer"]}}]}
-{"raw_value": "Senior Site Reliability Enngineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Senior Site Reliability Engineer"]}}]}
-{"raw_value": "Satff Software Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Software Engineer"]}}]}
-{"raw_value": "Staff Data Engineeer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Data Engineer"]}}]}
-{"raw_value": "Staff QA Engieer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff QA Engineer"]}}]}
-{"raw_value": "staff devops engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff DevOps Engineer"]}}]}
-{"raw_value": "STAFF MACHINE LEARNING ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Machine Learning Engineer"]}}]}
-{"raw_value": "Staff Security Enginer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Security Engineer"]}}]}
-{"raw_value": "Staff Cloud nEgineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Cloud Engineer"]}}]}
-{"raw_value": "staff frontend engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Frontend Engineer"]}}]}
-{"raw_value": "Staff Backend Engineer***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Backend Engineer"]}}]}
-{"raw_value": "Staff Mobile Egineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Mobile Engineer"]}}]}
-{"raw_value": "Staff Platform Engineer##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Platform Engineer"]}}]}
-{"raw_value": "staff site reliability engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Staff Site Reliability Engineer"]}}]}
-{"raw_value": "Prinncipal Software Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Software Engineer"]}}]}
-{"raw_value": "PRINCIPAL DATA ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Data Engineer"]}}]}
-{"raw_value": "Pricnipal QA Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal QA Engineer"]}}]}
-{"raw_value": "PRINCIPAL DEVOPS ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal DevOps Engineer"]}}]}
-{"raw_value": "PRINCIPAL MACHINE LEARNING ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Machine Learning Engineer"]}}]}
-{"raw_value": "Principal Security Enginneer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Security Engineer"]}}]}
-{"raw_value": "Pricnipal Cloud Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Cloud Engineer"]}}]}
-{"raw_value": "principal frontend engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Frontend Engineer"]}}]}
-{"raw_value": "principal backend engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Backend Engineer"]}}]}
-{"raw_value": "Principal Mobile Enginer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Mobile Engineer"]}}]}
-{"raw_value": "Principal latform Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Platform Engineer"]}}]}
-{"raw_value": "PRINCIPAL SITE RELIABILITY ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Principal Site Reliability Engineer"]}}]}
-{"raw_value": "LEAD SOFTWARE ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Software Engineer"]}}]}
-{"raw_value": "Lead Data Engineer!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Data Engineer"]}}]}
-{"raw_value": "Lead QA Engineeer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead QA Engineer"]}}]}
-{"raw_value": "lead devops engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead DevOps Engineer"]}}]}
-{"raw_value": "Lead Machine Learning Egineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Machine Learning Engineer"]}}]}
-{"raw_value": "Lead Security Engiener", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Security Engineer"]}}]}
-{"raw_value": "LEAD CLOUD ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Cloud Engineer"]}}]}
-{"raw_value": "Leadd Frontend Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Frontend Engineer"]}}]}
-{"raw_value": "LEAD BACKEND ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Backend Engineer"]}}]}
-{"raw_value": "Lead Mobile Engineer##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Mobile Engineer"]}}]}
-{"raw_value": "LEAD PLATFORM ENGINEER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Platform Engineer"]}}]}
-{"raw_value": "Lead Site Reliabilty Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lead Site Reliability Engineer"]}}]}
-{"raw_value": "Chief Executive Officer!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Executive Officer"]}}]}
-{"raw_value": "CTO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Technology Officer"]}}]}
-{"raw_value": "chief financial officer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Financial Officer"]}}]}
-{"raw_value": "Chief Operating Officer!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Operating Officer"]}}]}
-{"raw_value": "Chhief Information Officer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Information Officer"]}}]}
-{"raw_value": "CMO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Marketing Officer"]}}]}
-{"raw_value": "Product Manager??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Product Manager"]}}]}
-{"raw_value": "Project Manaegr", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Project Manager"]}}]}
-{"raw_value": "Program Manager!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Program Manager"]}}]}
-{"raw_value": "Busineess Analyst", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Analyst"]}}]}
-{"raw_value": "data analyst", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Data Analyst"]}}]}
-{"raw_value": "Data Scentist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Data Scientist"]}}]}
-{"raw_value": "UX Designe", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["UX Designer"]}}]}
-{"raw_value": "UI Desigenr", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["UI Designer"]}}]}
-{"raw_value": "Graphic Dessigner", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Graphic Designer"]}}]}
-{"raw_value": "Scrum Matser", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Scrum Master"]}}]}
-{"raw_value": "Solutions Acrhitect", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Solutions Architect"]}}]}
-{"raw_value": "Enterprise Arcchitect", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Enterprise Architect"]}}]}
-{"raw_value": "software architect", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Software Architect"]}}]}
-{"raw_value": "Engineeering Manager", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Engineering Manager"]}}]}
-{"raw_value": "TECHNICAL WRITER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Technical Writer"]}}]}
-{"raw_value": "Databbase Administrator", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Database Administrator"]}}]}
-{"raw_value": "SysAdmin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["System Administrator"]}}]}
-{"raw_value": "Network Engiineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Network Engineer"]}}]}
-{"raw_value": "Suport Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Support Engineer"]}}]}
-{"raw_value": "Release Manager!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Release Manager"]}}]}
-{"raw_value": "Product Owner##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Product Owner"]}}]}
-{"raw_value": "VP of Engineerig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["VP of Engineering"]}}]}
-{"raw_value": "Director of Engineeirng", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Director of Engineering"]}}]}
-{"raw_value": "Haed of Product", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Head of Product"]}}]}
+{"raw_value": "accountants and auditors", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Accountants and Auditors"]}}]}
+{"raw_value": "Double", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Actors"]}}]}
+{"raw_value": "Actuaries!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Actuaries"]}}]}
+{"raw_value": "Acupuncture Physician", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Acupuncturists"]}}]}
+{"raw_value": "Acute Care Nu rses", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Acute Care Nurses"]}}]}
+{"raw_value": "Adapted Ph&siSal Education Specialists", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adapted Physical Education Specialists"]}}]}
+{"raw_value": "Board Liner Operator", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adhesive Bonding Machine Operators and Tenders"]}}]}
+{"raw_value": "Administrative Law Judges, Adjudicaors, and Hearing Officers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Administrative Law Judges, Adjudicators, and Hearing Officers"]}}]}
+{"raw_value": "Administrative Coordinator", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Administrative Services Managers"]}}]}
+{"raw_value": "Adult Basic Education, Adult Secondary Bducatiun, and English as a Second Language Instructors", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors"]}}]}
+{"raw_value": "ADVANCED PRACTICE PSYCHIATRIC NURSES", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Advanced Practice Psychiatric Nurses"]}}]}
+{"raw_value": "Advvertising and Promotions Managers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Advertising and Promotions Managers"]}}]}
+{"raw_value": "ADVERTISING SALES AGENTS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Advertising Sales Agents"]}}]}
+{"raw_value": "Aerospace Engineering and Opeartions Technologists and Technicians", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aerospace Engineering and Operations Technologists and Technicians"]}}]}
+{"raw_value": "Aerspace Engineers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aerospace Engineers"]}}]}
+{"raw_value": "Athlete Marketing Agent", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agents and Business Managers of Artists, Performers, and Athletes"]}}]}
+{"raw_value": "Agricultural Equipment Test Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agricultural Engineers"]}}]}
+{"raw_value": "Baler Operator", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agricultural Equipment Operators"]}}]}
+{"raw_value": "Compliance Analyst", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agricultural Inspectors"]}}]}
+{"raw_value": "AGRICULTURAL SCIENCES TEACHERS, POSTSECONDARY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agricultural Sciences Teachers, Postsecondary"]}}]}
+{"raw_value": "agricultural technicians", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agricultural Technicians"]}}]}
+{"raw_value": "Agriculture Worker", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agricultural Workers, All Other"]}}]}
+{"raw_value": "Aerial Gunner", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Air Crew Members"]}}]}
+{"raw_value": "AIR CREW OFFICERS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Air Crew Officers"]}}]}
+{"raw_value": "AIR TRAFFIC CONTROLLERS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Air Traffic Controllers"]}}]}
+{"raw_value": "Aircraft Cargo Handling Supervsiors", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aircraft Cargo Handling Supervisors"]}}]}
+{"raw_value": "V/STOL Landing Signal Officer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aircraft Launch and Recovery Officers"]}}]}
+{"raw_value": "Aircraft Launch and Recovery Specialistss", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aircraft Launch and Recovery Specialists"]}}]}
+{"raw_value": "Aircrat Mechanics and Service Technicians", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aircraft Mechanics and Service Technicians"]}}]}
+{"raw_value": "aircraft service attendants", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aircraft Service Attendants"]}}]}
+{"raw_value": "Aircraft De-Icer Installer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"]}}]}
+{"raw_value": "Airport Operations Specialist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Airfield Operations Specialists"]}}]}
+{"raw_value": "Army Helicopter Pilot", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Airline Pilots, Copilots, and Flight Engineers"]}}]}
+{"raw_value": "Adult and Pediatric Allergy Partner", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Allergists and Immunologists"]}}]}
+{"raw_value": "AMBULANCE DRIVERS AND ATTENDANTS, EXCEPT EMERGENCY MEDICAL TECHNICIANS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ambulance Drivers and Attendants, Except Emergency Medical Technicians"]}}]}
+{"raw_value": "Amusement Card Checker", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Amusement and Recreation Attendants"]}}]}
+{"raw_value": "Anesthesia Assistant", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anesthesiologist Assistants"]}}]}
+{"raw_value": "Anaesthesiologist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anesthesiologists"]}}]}
+{"raw_value": "Animal Technician", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Animal Breeders"]}}]}
+{"raw_value": "Animal Daycare Provider", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Animal Caretakers"]}}]}
+{"raw_value": "Animal Control Worker", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Animal Control Workers"]}}]}
+{"raw_value": "Bacteriologist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Animal Scientists"]}}]}
+{"raw_value": "An imal Trainers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Animal Trainers"]}}]}
+{"raw_value": "Cultural Resources Technician", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anthropologists and Archeologists"]}}]}
+{"raw_value": "Archeology Instructor", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Anthropology and Archeology Teachers, Postsecondary"]}}]}
+{"raw_value": "Appraisers and Assessors of Real Estate##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Appraisers and Assessors of Real Estate"]}}]}
+{"raw_value": "Appraisers of Peronal and Business Property", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Appraisers of Personal and Business Property"]}}]}
+{"raw_value": "arbitrators, mediators, and conciliators", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Arbitrators, Mediators, and Conciliators"]}}]}
+{"raw_value": "Building Architect", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Architects, Except Landscape and Naval"]}}]}
+{"raw_value": "Architect", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Architectural and Civil Drafters"]}}]}
+{"raw_value": "Civil Engineering Manager", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Architectural and Engineering Managers"]}}]}
+{"raw_value": "qrchLtecture Teachers, Postsecondary", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Architecture Teachers, Postsecondary"]}}]}
+{"raw_value": "Archives Specialist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Archivists"]}}]}
+{"raw_value": "Area, Ethnic, and Cultural SStudies Teachers, Postsecondary", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Area, Ethnic, and Cultural Studies Teachers, Postsecondary"]}}]}
+{"raw_value": "A rmored Assault Vehicle Crew Membe rs", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Armored Assault Vehicle Crew Members"]}}]}
+{"raw_value": "Light-Armored Reconnaissance Officer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Armored Assault Vehicle Officers"]}}]}
+{"raw_value": "Brand Creative Director", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Art Directors"]}}]}
+{"raw_value": "Art Psychotherapist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Art Therapists"]}}]}
+{"raw_value": "Adjunct Graphic Design Instructor", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Art, Drama, and Music Teachers, Postsecondary"]}}]}
+{"raw_value": "Cannon Fire Direction Specialist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Artillery and Missile Crew Members"]}}]}
+{"raw_value": "Artillery nad Missile Officers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Artillery and Missile Officers"]}}]}
+{"raw_value": "China Painter", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Artists and Related Workers, All Other"]}}]}
+{"raw_value": "Assemblers and Fabricators, All ther", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Assemblers and Fabricators, All Other"]}}]}
+{"raw_value": "Astronomers!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Astronomers"]}}]}
+{"raw_value": "Athletes and Sporst Competitors", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Athletes and Sports Competitors"]}}]}
+{"raw_value": "athletic trainers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Athletic Trainers"]}}]}
+{"raw_value": "Atmospehric and Space Scientists", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Atmospheric and Space Scientists"]}}]}
+{"raw_value": "Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary"]}}]}
+{"raw_value": "Audio Installer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Audio and Video Technicians"]}}]}
+{"raw_value": "Industrial Audiologist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Audiologists"]}}]}
+{"raw_value": "A/V Installation Tech (Audio Visual Installation Technician)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Audiovisual Equipment Installers and Repairers"]}}]}
+{"raw_value": "Automotive and Watercraft Service Attendants??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Automotive and Watercraft Service Attendants"]}}]}
+{"raw_value": "Auto Body Mechanic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Automotive Body and Related Repairers"]}}]}
+{"raw_value": "Automotive Engineering Technician8", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Automotive Engineering Technicians"]}}]}
+{"raw_value": "Automotive Project Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Automotive Engineers"]}}]}
+{"raw_value": "Auto Glass Mechanic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Automotive Glass Installers and Repairers"]}}]}
+{"raw_value": "Antenna Specialist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Automotive Service Technicians and Mechanics"]}}]}
+{"raw_value": "AVIATION INSPECTORS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aviation Inspectors"]}}]}
+{"raw_value": "Aircraft Electrician", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Avionics Technicians"]}}]}
+{"raw_value": "Baggage Smasher", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baggage Porters and Bellhops"]}}]}
+{"raw_value": "Bailiff Deputy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bailiffs"]}}]}
+{"raw_value": "Dough Maker", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bakers"]}}]}
+{"raw_value": "Barbers??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barbers"]}}]}
+{"raw_value": "Coffee Shop Attendant", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baristas"]}}]}
+{"raw_value": "Catering Bartender", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bartenders"]}}]}
+{"raw_value": "Bicycle Assembler", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bicycle Repairers"]}}]}
+{"raw_value": "Accounts Receivable Specialist (AR Specialist)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bill and Account Collectors"]}}]}
+{"raw_value": "Accounts Payable Coordinator", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Billing and Posting Clerks"]}}]}
+{"raw_value": "Forensic Toxicologist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biochemists and Biophysicists"]}}]}
+{"raw_value": "Analytical Biochemical Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bioengineers and Biomedical Engineers"]}}]}
+{"raw_value": "Biofuels Production Associate", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biofuels Processing Technicians"]}}]}
+{"raw_value": "Biofuels Productio Managers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biofuels Production Managers"]}}]}
+{"raw_value": "Biofuels Engineering Manager", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biofuels/Biodiesel Technology and Product Development Managers"]}}]}
+{"raw_value": "Bioinformatics Scientists***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bioinformatics Scientists"]}}]}
+{"raw_value": "Bioinformatics Research Technician", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bioinformatics Technicians"]}}]}
+{"raw_value": "Biloogical Science Teachers, Postsecondary", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biological Science Teachers, Postsecondary"]}}]}
+{"raw_value": "Biological Scientists, Alll Other", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biological Scientists, All Other"]}}]}
+{"raw_value": "Biological Aide", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biological Technicians"]}}]}
+{"raw_value": "Biological Ops Scientist", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biologists"]}}]}
+{"raw_value": "Bioass Plant Technicians", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biomass Plant Technicians"]}}]}
+{"raw_value": "Biomass Power Plant Superintendent", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biomass Power Plant Managers"]}}]}
+{"raw_value": "NGS Biostatistician (Next-Generation Sequencing)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Biostatisticians"]}}]}
+{"raw_value": "Blockchain Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blockchain Engineers"]}}]}
+{"raw_value": "Boiler Mechanic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Boilermakers"]}}]}
+{"raw_value": "Bookkeepinng, Accounting, and Auditing Clerks", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bookkeeping, Accounting, and Auditing Clerks"]}}]}
+{"raw_value": "Brick and Block Mason", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brickmasons and Blockmasons"]}}]}
+{"raw_value": "Dam Attendant", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bridge and Lock Tenders"]}}]}
+{"raw_value": "Host", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Broadcast Announcers and Radio Disc Jockeys"]}}]}
+{"raw_value": "Broadcast Operations Technician", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Broadcast Technicians"]}}]}
+{"raw_value": "Brokerage Analyst", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brokerage Clerks"]}}]}
+{"raw_value": "Brownfield Redevelopment Specialists and Site Managers!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brownfield Redevelopment Specialists and Site Managers"]}}]}
+{"raw_value": "BUDGET ANALYSTS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Budget Analysts"]}}]}
+{"raw_value": "Building Clea ning Workers, All Ot her", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Building Cleaning Workers, All Other"]}}]}
+{"raw_value": "Bus and ruck Mechanics and Diesel Engine Specialists", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bus and Truck Mechanics and Diesel Engine Specialists"]}}]}
+{"raw_value": "Campus Driver", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bus Drivers, School"]}}]}
+{"raw_value": "Bus Drivers, Transit and IJtSrcity", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bus Drivers, Transit and Intercity"]}}]}
+{"raw_value": "Business Continuity Administrator (Business Continuity Admin)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Continuity Planners"]}}]}
+{"raw_value": "BUSINESS INTELLIGENCE ANALYSTS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Intelligence Analysts"]}}]}
+{"raw_value": "Bar Examiner", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Operations Specialists, All Other"]}}]}
+{"raw_value": "Banking Teacher", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Business Teachers, Postsecondary"]}}]}
+{"raw_value": "Butchrs and Meat Cutters", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Butchers and Meat Cutters"]}}]}
+{"raw_value": "Buyers and Purchasing Agents, Farm Products??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Buyers and Purchasing Agents, Farm Products"]}}]}
+{"raw_value": "Cabinet Professional", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cabinetmakers and Bench Carpenters"]}}]}
+{"raw_value": "Calibration Tehnologists and Technicians", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Calibration Technologists and Technicians"]}}]}
+{"raw_value": "Camera and Photographic Equipment Repairers??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Camera and Photographic Equipment Repairers"]}}]}
+{"raw_value": "AAM Pilot", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Camera Operators, Television, Video, and Film"]}}]}
+{"raw_value": "CAPTAINS, MATES, AND PILOTS OF WATER VESSELS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Captains, Mates, and Pilots of Water Vessels"]}}]}
+{"raw_value": "DO Physician (Doctor of Osteopathic Medicine Physician)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cardiologists"]}}]}
+{"raw_value": "CARDIOVASCULAR TECHNOLOGISTS AND TECHNICIANS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cardiovascular Technologists and Technicians"]}}]}
+{"raw_value": "Career and Technology Education Teacher (CTE Teacher)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Career/Technical Education Teachers, Middle School"]}}]}
+{"raw_value": "Auto Mechanics Teacher", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Career/Technical Education Teachers, Postsecondary"]}}]}
+{"raw_value": "Auto Mechanics Teacher (Automotive Mechanics Teacher)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Career/Technical Education Teachers, Secondary School"]}}]}
+{"raw_value": "Export Coordinator", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cargo and Freight Agents"]}}]}
+{"raw_value": "Carpenetrs", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carpenters"]}}]}
+{"raw_value": "Floor Coverer Installer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carpet Installers"]}}]}
+{"raw_value": "Imagery Analyst", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cartographers and Photogrammetrists"]}}]}
+{"raw_value": "Cashier", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cashiers"]}}]}
+{"raw_value": "Gement Masons and Concrete Finishers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cement Masons and Concrete Finishers"]}}]}
+{"raw_value": "chefs and head cooks", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chefs and Head Cooks"]}}]}
+{"raw_value": "Chemical Research Engineer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chemical Engineers"]}}]}
+{"raw_value": "chemical equipment operators and tenders", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chemical Equipment Operators and Tenders"]}}]}
+{"raw_value": "Chemicl Plant and System Operators", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chemical Plant and System Operators"]}}]}
+{"raw_value": "Chemical Dependency Tech", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chemical Technicians"]}}]}
+{"raw_value": "Analytical Chemistry Teacher", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chemistry Teachers, Postsecondary"]}}]}
+{"raw_value": "Chemistts", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chemists"]}}]}
+{"raw_value": "Aeronautics Commission Director", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Executives"]}}]}
+{"raw_value": "CHIEF SUSTAINABILITY OFFICERS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chief Sustainability Officers"]}}]}
+{"raw_value": "Caseworker", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Child, Family, and School Social Workers"]}}]}
+{"raw_value": "Childcare Woorkers", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Childcare Workers"]}}]}
+{"raw_value": "DC", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chiropractors"]}}]}

@@ -31,7 +31,7 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 │   │                             noise, edge_decline, edge_suggest, long_inputs
 │   ├── adversarial/              prompt_injection, homoglyphs, empty_and_emoji
 │   └── scope_scaling/            countries_100, countries_150, countries_200, countries_250
-├── large_tests/                ~6k-row generated suite (expected.jsonl gold)
+├── large_tests/                Default large suite (representative pools → expected.jsonl)
 ├── data_sources/               12 representative external sources → processed pools
 │   ├── manifest.json
 │   ├── processed/              Compact domain JSON committed for reproducibility
@@ -125,9 +125,10 @@ and applies to every experiment.
 ### Suites: large vs small
 
 By default experiments run on the **large** suite
-(`large_tests/` — ~6188 inputs across 10 domains + a big mixed set) so
-headline numbers rest on a high sample count. Use `--suite small` for
-cheap curated/dev runs (`not_mixed_tests/`, `mixed_tests/`, `tests_data/`):
+(`large_tests/` — rebuilt from `data_sources/processed/` representative
+pools; see `LABEL_MAPPING.md`) so headline numbers rest on a high sample
+count. Use `--suite small` for cheap curated/dev runs
+(`not_mixed_tests/`, `mixed_tests/`, `tests_data/`):
 
 ```powershell
 python harness.py run --experiment exp01_core_matrix --suite small
@@ -141,21 +142,18 @@ On `large`/`all`, `exp01_core_matrix` (and `exp03`) default to **1 repetition**
 
 Gold labels in `large_tests/` use predicate `expected.jsonl` (referent-based
 `one_of` / `empty` / `same_referent_as_input`). The seeder maps the **primary**
-allowed entry into `expected_state` / `expected_value` for the harness. Rebuild
-the corpus with `python generate_data.py` (fixed seed).
+allowed entry into `expected_state` / `expected_value` for the harness.
 
-### Representative external pools (optional)
+### Rebuild large_tests/ (representative pools by default)
 
-Twelve curated sources under `data_sources/` can replace the hard-coded entity
-pools for 8 domains (animals + departments stay curated). Suggest rows are
-**held out from the source inventories themselves** — see
+Eight domains load from `data_sources/processed/` (animals + departments stay
+curated). Suggest rows are **held out from the source inventories** — see
 `data_sources/LABEL_MAPPING.md`.
 
 ```bash
-python -m tools.representative_data build          # fetch + normalize + labels
-python generate_data.py --from-processed           # rebuild large_tests/
-# or keep legacy large_tests/ and write a parallel suite:
-python generate_data.py --from-processed --out large_tests_processed
+python -m tools.representative_data build   # fetch + normalize + labels (if needed)
+python generate_data.py                     # default: representative → large_tests/
+python generate_data.py --legacy-curated    # old hard-coded pools only
 ```
 
 See also `data_sources/README.md` and `data_sources/ATTRIBUTION.md`.

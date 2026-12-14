@@ -1,50 +1,226 @@
-{"raw_value": "Argentine Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Armenian Dram", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Australian Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Azerbaijani Manat", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Bahraini Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Bangladeshi Taka", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Brazilian Real", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "British Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Bulgarian Lev", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Canadian Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Chilean Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Chinese Yuan", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Colombian Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Cypriot Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Czech Koruna", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Czechoslovak Hard Koruna", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Danish Krone", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Djiboutian Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Dominican Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Dutch Guilder", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "East Caribbean Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "East German Mark", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ecuadorian Sucre", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ecuadorian Unit of Constant Value", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Egyptian Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Equatorial Guinean Ekwele", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Eritrean Nakfa", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Estonian Kroon", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ethiopian Birr", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Euro", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "European Composite Unit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "European Currency Unit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "European Monetary Unit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "European Unit of Account (XBC)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "European Unit of Account (XBD)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Falkland Islands Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Fijian Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Finnish Markka", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "French Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "French Gold Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "French UIC-Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Gambian Dalasi", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Georgian Kupon Larit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Georgian Lari", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "German Mark", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ghanaian Cedi", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ghanaian Cedi (1979\u20132007)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Gibraltar Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Gold", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Greek Drachma", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Guatemalan Quetzal", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Guinea-Bissau Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Guinean Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Guinean Syli", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Guyanaese Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Haitian Gourde", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Honduran Lempira", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Hong Kong Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Icelandic Krona", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Hungarian Forint", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Icelandic Kr\u00f3na", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Icelandic Kr\u00f3na (1918\u20131981)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Indian Rupee", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Indonesian Rupiah", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "Israeli Shekel", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Iranian Rial", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Iraqi Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Irish Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Israeli New Shekel", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Israeli Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Israeli Shekel (1980\u20131985)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Italian Lira", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Jamaican Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Japanese Yen", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Jordanian Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Kazakhstani Tenge", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Kenyan Shilling", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Kuwaiti Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Kyrgyz Som", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Laotian Kip", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Latvian Lats", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Latvian Ruble", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Lebanese Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Lesotho Loti", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Liberian Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Libyan Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Lithuanian Litas", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Lithuanian Talonas", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Luxembourg Financial Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Luxembourgian Convertible Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Luxembourgian Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Macanese Pataca", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Macedonian Denar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Macedonian Denar (1992\u20131993)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Malagasy Ariary", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Malagasy Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Malawian Kwacha", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Malaysian Ringgit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Maldivian Rufiyaa", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Maldivian Rupee (1947\u20131981)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Malian Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Maltese Lira", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Maltese Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mauritanian Ouguiya", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mauritanian Ouguiya (1973\u20132017)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mauritian Rupee", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mexican Investment Unit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Mexican Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mexican Silver Peso (1861\u20131992)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Moldovan Cupon", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Moldovan Leu", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Monegasque Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mongolian Tugrik", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Moroccan Dirham", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Moroccan Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mozambican Escudo", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mozambican Metical", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Mozambican Metical (1980\u20132006)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Myanmar Kyat", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Namibian Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Nepalese Rupee", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Netherlands Antillean Guilder", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "New Taiwan Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "New Zealand Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Nicaraguan C\u00f3rdoba", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Nicaraguan C\u00f3rdoba (1988\u20131991)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Nigerian Naira", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "North Korean Won", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Norwegian Krone", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Omani Rial", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Pakistani Rupee", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Palladium", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Panamanian Balboa", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Papua New Guinean Kina", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Paraguayan Guarani", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Peruvian Inti", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Peruvian Sol", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Peruvian Sol (1863\u20131965)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Philippine Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Platinum", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Polish Zloty", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Polish Zloty (1950\u20131995)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Portuguese Escudo", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Portuguese Guinea Escudo", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Qatari Riyal", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "RINET Funds", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Rhodesian Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Romanian Leu", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Romanian Leu (1952\u20132006)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Russian Ruble", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Russian Ruble (1991\u20131998)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Rwandan Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Salvadoran Col\u00f3n", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Samoan Tala", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Saudi Riyal", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Serbian Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Serbian Dinar (2002\u20132006)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Seychellois Rupee", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sierra Leonean Leone", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sierra Leonean Leone (1964\u20142022)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Silver", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Singapore Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Slovak Koruna", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Slovenian Tolar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Solomon Islands Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Somali Shilling", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "South African Rand", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "South African Rand (financial)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "South Korean Hwan (1953\u20131962)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "South Korean Won", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "South Korean Won (1945\u20131953)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "South Sudanese Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Soviet Rouble", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Spanish Peseta", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Spanish Peseta (A account)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Spanish Peseta (convertible account)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Special Drawing Rights", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sri Lankan Rupee", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "St. Helena Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sucre", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sudanese Dinar (1992\u20132007)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sudanese Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Sudanese Pound (1957\u20131998)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Surinamese Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Surinamese Guilder", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Swazi Lilangeni", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Swedish Krona", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Swiss Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Syrian Pound", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "S\u00e3o Tom\u00e9 & Pr\u00edncipe Dobra", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "S\u00e3o Tom\u00e9 & Pr\u00edncipe Dobra (1977\u20132017)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Tajikistani Ruble", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Tajikistani Somoni", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Tanzanian Shilling", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Testing Currency Code", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Thai Baht", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Timorese Escudo", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Tongan Pa\u02bbanga", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Trinidad & Tobago Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Tunisian Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Turkish Lira", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
-{"raw_value": "UAE Dirham", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Turkish Lira (1922\u20132005)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Turkmenistani Manat", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Turkmenistani Manat (1993\u20132009)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "US Dollar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "US Dollar (Next day)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "US Dollar (Same day)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ugandan Shilling", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ugandan Shilling (1966\u20131987)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Ukrainian Hryvnia", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Ukrainian Karbovanets", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "United Arab Emirates Dirham", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Unknown Currency", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Uruguayan Nominal Wage Index Unit", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Uruguayan Peso", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Uruguayan Peso (1975\u20131993)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Uruguayan Peso (Indexed Units)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Uzbekistani Som", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Vanuatu Vatu", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Venezuelan Bol\u00edvar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Venezuelan Bol\u00edvar (1871\u20132008)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Venezuelan Bol\u00edvar (2008\u20132018)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
 {"raw_value": "Vietnamese Dong", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Vietnamese Dong (1978\u20131985)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "WIR Euro", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "WIR Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "West African CFA Franc", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Yemeni Dinar", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Yemeni Rial", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Yugoslavian Convertible Dinar (1990\u20131992)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Yugoslavian Hard Dinar (1966\u20131990)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Yugoslavian New Dinar (1994\u20132002)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Yugoslavian Reformed Dinar (1992\u20131993)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zairean New Zaire (1993\u20131998)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zairean Zaire (1971\u20131993)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zambian Kwacha", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zambian Kwacha (1968\u20132012)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zimbabwean Dollar (1980\u20132008)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zimbabwean Dollar (2008)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zimbabwean Dollar (2009\u20132024)", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
+{"raw_value": "Zimbabwean Gold", "allowed": [{"state": "suggest", "value": {"mode": "same_referent_as_input"}}]}
