@@ -1,80 +1,80 @@
-{"raw_value": "adb unit of account", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ADB Unit of Account"]}}]}
-{"raw_value": "Aghan Afghani", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Afghan Afghani"]}}]}
-{"raw_value": "Afgha Afghani (1927\u20132002)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Afghan Afghani (1927\u20132002)"]}}]}
-{"raw_value": "Albanian LLek", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Albanian Lek"]}}]}
-{"raw_value": "ALBANIAN LEK (1946\u20131965)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Albanian Lek (1946\u20131965)"]}}]}
-{"raw_value": "Algerian Din ar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Algerian Dinar"]}}]}
+{"raw_value": "ADB UNIT OF ACCOUNT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ADB Unit of Account"]}}]}
+{"raw_value": "AFGHAN AFGHANI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Afghan Afghani"]}}]}
+{"raw_value": "afghan afghani (1927\u20132002)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Afghan Afghani (1927\u20132002)"]}}]}
+{"raw_value": "Alanian Lek", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Albanian Lek"]}}]}
+{"raw_value": "Albainan Lek (1946\u20131965)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Albanian Lek (1946\u20131965)"]}}]}
+{"raw_value": "Algerian Diar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Algerian Dinar"]}}]}
 {"raw_value": "andorran peseta", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Andorran Peseta"]}}]}
-{"raw_value": "AOA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan Kwanza"]}}]}
+{"raw_value": "angolan kwanza", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan Kwanza"]}}]}
 {"raw_value": "Xngolaj Kwanza (1977 \u2013 1991 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan Kwanza (1977\u20131991)"]}}]}
-{"raw_value": "ANGOLAN NEW KWANZA (1990\u20132000)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan New Kwanza (1990\u20132000)"]}}]}
-{"raw_value": "Angol an Readjusted K wanza (19 95 \u2013 1999 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan Readjusted Kwanza (1995\u20131999)"]}}]}
-{"raw_value": "Ak9entine Austral", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Austral"]}}]}
-{"raw_value": "Argentine PeW)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso"]}}]}
-{"raw_value": "Argentine Peso (1881 \u2013 191o )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso (1881\u20131970)"]}}]}
-{"raw_value": "Argentine Pso (1983\u20131985)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso (1983\u20131985)"]}}]}
-{"raw_value": "Argentine Peo Ley (1970\u20131983)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso Ley (1970\u20131983)"]}}]}
-{"raw_value": "Armeenian Dram", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Armenian Dram"]}}]}
-{"raw_value": "Aruban Florin##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aruban Florin"]}}]}
-{"raw_value": "AUD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Australian Dollar"]}}]}
-{"raw_value": "Austrian chilling", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Austrian Schilling"]}}]}
-{"raw_value": "Azerbaijani aMnat", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Azerbaijani Manat"]}}]}
-{"raw_value": "AZM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Azerbaijani Manat (1993\u20132006)"]}}]}
+{"raw_value": "Angolan New Kwnza (1990\u20132000)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan New Kwanza (1990\u20132000)"]}}]}
+{"raw_value": "angolan readjusted kwanza (1995\u20131999)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Angolan Readjusted Kwanza (1995\u20131999)"]}}]}
+{"raw_value": "Argnetine Austral", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Austral"]}}]}
+{"raw_value": "ARS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso"]}}]}
+{"raw_value": "Argentien Peso (1881\u20131970)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso (1881\u20131970)"]}}]}
+{"raw_value": "Argentinne Peso (1983\u20131985)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso (1983\u20131985)"]}}]}
+{"raw_value": "Argenntine Peso Ley (1970\u20131983)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argentine Peso Ley (1970\u20131983)"]}}]}
+{"raw_value": "Armenian Dram??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Armenian Dram"]}}]}
+{"raw_value": "Arban Florin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aruban Florin"]}}]}
+{"raw_value": "Australian Dollar!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Australian Dollar"]}}]}
+{"raw_value": "AUSTRIAN SCHILLING", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Austrian Schilling"]}}]}
+{"raw_value": "azerbaijani manat", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Azerbaijani Manat"]}}]}
+{"raw_value": "azerbaijani manat (1993\u20132006)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Azerbaijani Manat (1993\u20132006)"]}}]}
 {"raw_value": "Eahamian Dollar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahamian Dollar"]}}]}
-{"raw_value": "Bahraini DibSr", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahraini Dinar"]}}]}
-{"raw_value": "Bang;Qdeshi Taka", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bangladeshi Taka"]}}]}
-{"raw_value": "Barbadian ollar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barbadian Dollar"]}}]}
-{"raw_value": "BELARUSIAN RUBLE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarusian Ruble"]}}]}
-{"raw_value": "Belarusian Ruble (1994\u20131999)!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarusian Ruble (1994\u20131999)"]}}]}
-{"raw_value": "BYR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarusian Ruble (2000\u20132016)"]}}]}
-{"raw_value": "Belggian Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgian Franc"]}}]}
-{"raw_value": "Belgian Franc (connvertible)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgian Franc (convertible)"]}}]}
-{"raw_value": "Belgian Franc (financial)??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgian Franc (financial)"]}}]}
-{"raw_value": "BZD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belize Dollar"]}}]}
-{"raw_value": "BMD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bermudan Dollar"]}}]}
-{"raw_value": "BHUTANESE NGULTRUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bhutanese Ngultrum"]}}]}
-{"raw_value": "Boliviaan Boliviano", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Boliviano"]}}]}
-{"raw_value": "Bolivian Bolviiano (1863\u20131963)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Boliviano (1863\u20131963)"]}}]}
-{"raw_value": "B01ivian Mvdol", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Mvdol"]}}]}
-{"raw_value": "Boli vian Peso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Peso"]}}]}
-{"raw_value": "BBol\u00edvar Soberano", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bol\u00edvar Soberano"]}}]}
-{"raw_value": "bosnia-herzegovina convertible mark", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia-Herzegovina Convertible Mark"]}}]}
-{"raw_value": "Bosnia - Herzegovina 0inak (1992 \u2013 1994 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia-Herzegovina Dinar (1992\u20131994)"]}}]}
+{"raw_value": "Bahraini iDnar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bahraini Dinar"]}}]}
+{"raw_value": "BANGLADESHI TAKA", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bangladeshi Taka"]}}]}
+{"raw_value": "Barbadian Dollar!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barbadian Dollar"]}}]}
+{"raw_value": "BYN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarusian Ruble"]}}]}
+{"raw_value": "BYB", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarusian Ruble (1994\u20131999)"]}}]}
+{"raw_value": "eBlarusian Ruble (2000\u20132016)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belarusian Ruble (2000\u20132016)"]}}]}
+{"raw_value": "Belgi an Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgian Franc"]}}]}
+{"raw_value": "Belgian Franc (cnovertible)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgian Franc (convertible)"]}}]}
+{"raw_value": "BEL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belgian Franc (financial)"]}}]}
+{"raw_value": "Belize Dollar***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Belize Dollar"]}}]}
+{"raw_value": "bermudan dollar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bermudan Dollar"]}}]}
+{"raw_value": "Bhutanese Ngultrum!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bhutanese Ngultrum"]}}]}
+{"raw_value": "BOLIVIAN BOLIVIANO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Boliviano"]}}]}
+{"raw_value": "oBlivian Boliviano (1863\u20131963)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Boliviano (1863\u20131963)"]}}]}
+{"raw_value": "Boli vian Mvdol", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Mvdol"]}}]}
+{"raw_value": "BOP", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bolivian Peso"]}}]}
+{"raw_value": "Bolv\u00edar Soberano", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bol\u00edvar Soberano"]}}]}
+{"raw_value": "Bosnia - Herzegovina Conv ertible Ma rk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia-Herzegovina Convertible Mark"]}}]}
+{"raw_value": "Bosnia - Herzegovina D inar (1 992 \u2013 19 94 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia-Herzegovina Dinar (1992\u20131994)"]}}]}
 {"raw_value": "B osnia - Herzegovina New Dinar (1 994 \u2013 19 97 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bosnia-Herzegovina New Dinar (1994\u20131997)"]}}]}
-{"raw_value": "botswanan pula", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Botswanan Pula"]}}]}
-{"raw_value": "brazilian cruzado (1986\u20131989)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzado (1986\u20131989)"]}}]}
-{"raw_value": "Braziilian Cruzeiro (1942\u20131967)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzeiro (1942\u20131967)"]}}]}
-{"raw_value": "Brazilian Cruzeiro (1990 \u2013 1993 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzeiro (1990\u20131993)"]}}]}
-{"raw_value": "BRR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzeiro (1993\u20131994)"]}}]}
-{"raw_value": "Brazilian New Cruzaddo (1989\u20131990)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian New Cruzado (1989\u20131990)"]}}]}
-{"raw_value": "Brazilian New Cruzeiro (1967 \u2013 !976 )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian New Cruzeiro (1967\u20131986)"]}}]}
-{"raw_value": "Brazilian Real##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Real"]}}]}
-{"raw_value": "GBP", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["British Pound"]}}]}
-{"raw_value": "BND", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brunei Dollar"]}}]}
-{"raw_value": "BGL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Hard Lev"]}}]}
-{"raw_value": "Bulga rian Lev", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Lev"]}}]}
-{"raw_value": "bulgarian lev (1879\u20131952)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Lev (1879\u20131952)"]}}]}
-{"raw_value": "Buglarian Socialist Lev", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Socialist Lev"]}}]}
-{"raw_value": "Burmese yKat", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burmese Kyat"]}}]}
-{"raw_value": "Burundiaan Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burundian Franc"]}}]}
-{"raw_value": "Cambodian Rel", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cambodian Riel"]}}]}
-{"raw_value": "Candian Dollar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Canadian Dollar"]}}]}
-{"raw_value": "Cape Verdean Escudoo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cape Verdean Escudo"]}}]}
-{"raw_value": "Caribbeaan guilder", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Caribbean guilder"]}}]}
-{"raw_value": "Cayman Islands Dollar***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cayman Islands Dollar"]}}]}
-{"raw_value": "central african cfa franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Central African CFA Franc"]}}]}
-{"raw_value": "CFP eramc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CFP Franc"]}}]}
-{"raw_value": "chilean escudo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chilean Escudo"]}}]}
-{"raw_value": "Chilena Peso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chilean Peso"]}}]}
-{"raw_value": "C hilean Un it of Acc ount (UF )", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chilean Unit of Account (UF)"]}}]}
+{"raw_value": "Botwsanan Pula", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Botswanan Pula"]}}]}
+{"raw_value": "Brazilian Cruzaado (1986\u20131989)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzado (1986\u20131989)"]}}]}
+{"raw_value": "brazilian cruzeiro (1942\u20131967)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzeiro (1942\u20131967)"]}}]}
+{"raw_value": "Brazilian Cruzeiro (1990\u20131993)??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzeiro (1990\u20131993)"]}}]}
+{"raw_value": "Brazilian Crueziro (1993\u20131994)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Cruzeiro (1993\u20131994)"]}}]}
+{"raw_value": "Brazilian New Cruazdo (1989\u20131990)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian New Cruzado (1989\u20131990)"]}}]}
+{"raw_value": "BRAZILIAN NEW CRUZEIRO (1967\u20131986)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian New Cruzeiro (1967\u20131986)"]}}]}
+{"raw_value": "brazilian real", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brazilian Real"]}}]}
+{"raw_value": "BRITISH POUND", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["British Pound"]}}]}
+{"raw_value": "rBunei Dollar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brunei Dollar"]}}]}
+{"raw_value": "Bulgraian Hard Lev", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Hard Lev"]}}]}
+{"raw_value": "Bullgarian Lev", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Lev"]}}]}
+{"raw_value": "BULGARIAN LEV (1879\u20131952)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Lev (1879\u20131952)"]}}]}
+{"raw_value": "Bularian Socialist Lev", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bulgarian Socialist Lev"]}}]}
+{"raw_value": "BURMESE KYAT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burmese Kyat"]}}]}
+{"raw_value": "BurHndiQn Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Burundian Franc"]}}]}
+{"raw_value": "CAMBODIAN RIEL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cambodian Riel"]}}]}
+{"raw_value": "CANADIAN DOLLAR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Canadian Dollar"]}}]}
+{"raw_value": "CAPE VERDEAN ESCUDO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cape Verdean Escudo"]}}]}
+{"raw_value": "caribbean guilder", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Caribbean guilder"]}}]}
+{"raw_value": "Cayman 1sland8 Dollar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cayman Islands Dollar"]}}]}
+{"raw_value": "Central Afrcan CFA Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Central African CFA Franc"]}}]}
+{"raw_value": "CFPF", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CFP Franc"]}}]}
+{"raw_value": "Chileaan Escudo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chilean Escudo"]}}]}
+{"raw_value": "hCilean Peso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chilean Peso"]}}]}
+{"raw_value": "Chilean Unit of Account (UF)!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chilean Unit of Account (UF)"]}}]}
 {"raw_value": "Chinse Yuan", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chinese Yuan"]}}]}
-{"raw_value": "Chinese Yan (offshore)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chinese Yuan (offshore)"]}}]}
-{"raw_value": "Coombian Peso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Colombian Peso"]}}]}
-{"raw_value": "COLOMBIAN REAL VALUE UNIT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Colombian Real Value Unit"]}}]}
-{"raw_value": "Comoriaan Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Comorian Franc"]}}]}
-{"raw_value": "Congolese Franc!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Congolese Franc"]}}]}
-{"raw_value": "Costa Rican Col\u00f3n!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Costa Rican Col\u00f3n"]}}]}
-{"raw_value": "croatian dinar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Croatian Dinar"]}}]}
-{"raw_value": "Croatain Kuna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Croatian Kuna"]}}]}
-{"raw_value": "CUC", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cuban Convertible Peso"]}}]}
-{"raw_value": "Cuban PPeso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cuban Peso"]}}]}
+{"raw_value": "CHINESE YUAN (OFFSHORE)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chinese Yuan (offshore)"]}}]}
+{"raw_value": "Colmobian Peso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Colombian Peso"]}}]}
+{"raw_value": "colombian real value unit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Colombian Real Value Unit"]}}]}
+{"raw_value": "Comorian Ftagc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Comorian Franc"]}}]}
+{"raw_value": "Conngolese Franc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Congolese Franc"]}}]}
+{"raw_value": "Costa Rican Col\u00f3", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Costa Rican Col\u00f3n"]}}]}
+{"raw_value": "Croatian Dinar!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Croatian Dinar"]}}]}
+{"raw_value": "Croatian Kuna##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Croatian Kuna"]}}]}
+{"raw_value": "CuFAn Convertible Peso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cuban Convertible Peso"]}}]}
+{"raw_value": "Cuban eso", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cuban Peso"]}}]}

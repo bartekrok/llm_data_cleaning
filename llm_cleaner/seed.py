@@ -19,7 +19,7 @@ If both expected files are missing we infer:
     - expected_value from a per-scenario heuristic
 
 Naming examples produced by this loader:
-    large_tests/accept_with_renaming/animals:0
+    large_tests/accept_with_renaming/colors:0
     large_tests/suggestion/colors:12
     large_tests/scope_scaling/cities_100:0
 """

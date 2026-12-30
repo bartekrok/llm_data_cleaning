@@ -131,9 +131,9 @@ Gold labels use predicate `expected.jsonl` (referent-based `one_of` / `empty` /
 
 ### Rebuild large_tests/
 
-Eight domains load from `data_sources/processed/` (animals + departments stay
-curated in `generate_data.py`). Suggest rows are **held out from the source
-inventories** — see `data_sources/LABEL_MAPPING.md`.
+All eight evaluation domains load from `data_sources/processed/`. Suggest
+rows are **held out from the source inventories** — see
+`data_sources/LABEL_MAPPING.md`.
 
 ```bash
 python -m tools.representative_data build   # fetch + normalize + labels (if needed)

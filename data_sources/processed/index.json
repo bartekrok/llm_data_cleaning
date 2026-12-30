@@ -143,9 +143,5 @@
     "noise/empirical_typos.json",
     "noise/nlpaug_typo_ladders.json"
   ],
-  "labels": "labels/",
-  "curated_fallback_domains": [
-    "animals",
-    "departments"
-  ]
+  "labels": "labels/"
 }

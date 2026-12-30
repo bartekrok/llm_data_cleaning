@@ -1,39 +1,39 @@
-{"raw_value": "Acctinium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Actinium"]}}]}
-{"raw_value": "Aluminium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aluminum"]}}]}
-{"raw_value": "Amercium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Americium"]}}]}
-{"raw_value": "Sb", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antimony"]}}]}
-{"raw_value": "ARGON", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argon"]}}]}
-{"raw_value": "ARSENIC", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Arsenic"]}}]}
-{"raw_value": "Astatinee", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Astatine"]}}]}
-{"raw_value": "barium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barium"]}}]}
-{"raw_value": "Berkelium##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Berkelium"]}}]}
-{"raw_value": "Berylliuum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beryllium"]}}]}
-{"raw_value": "bismuth", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bismuth"]}}]}
-{"raw_value": "Bh", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bohrium"]}}]}
-{"raw_value": "Bo#oH", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Boron"]}}]}
-{"raw_value": "Brominne", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bromine"]}}]}
-{"raw_value": "C admium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cadmium"]}}]}
-{"raw_value": "CaKciJm", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Calcium"]}}]}
-{"raw_value": "Caliofrnium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Californium"]}}]}
-{"raw_value": "Carbon##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carbon"]}}]}
-{"raw_value": "CerOkm", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cerium"]}}]}
-{"raw_value": "Ces ium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cesium"]}}]}
-{"raw_value": "Chlorine!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chlorine"]}}]}
-{"raw_value": "Chhromium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chromium"]}}]}
-{"raw_value": "Xibalt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cobalt"]}}]}
-{"raw_value": "Copernicum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Copernicium"]}}]}
-{"raw_value": "Coppper", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Copper"]}}]}
-{"raw_value": "Curium***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Curium"]}}]}
-{"raw_value": "DARMSTADTIUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Darmstadtium"]}}]}
-{"raw_value": "Dubnium??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dubnium"]}}]}
-{"raw_value": "Dysprosium***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dysprosium"]}}]}
-{"raw_value": "einsteinium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Einsteinium"]}}]}
-{"raw_value": "Eribum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Erbium"]}}]}
-{"raw_value": "Europium??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Europium"]}}]}
-{"raw_value": "Frmium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fermium"]}}]}
-{"raw_value": "flerovium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Flerovium"]}}]}
-{"raw_value": "fluorine", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fluorine"]}}]}
-{"raw_value": "Fracnium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Francium"]}}]}
+{"raw_value": "Actiniu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Actinium"]}}]}
+{"raw_value": "ALUMINUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aluminum"]}}]}
+{"raw_value": "Ameriium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Americium"]}}]}
+{"raw_value": "Antimuny", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Antimony"]}}]}
+{"raw_value": "Ar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Argon"]}}]}
+{"raw_value": "Ar senic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Arsenic"]}}]}
+{"raw_value": "A8tatine", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Astatine"]}}]}
+{"raw_value": "Ba", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Barium"]}}]}
+{"raw_value": "Bk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Berkelium"]}}]}
+{"raw_value": "beryllium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beryllium"]}}]}
+{"raw_value": "Bismuth!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bismuth"]}}]}
+{"raw_value": "Buhkium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bohrium"]}}]}
+{"raw_value": "Borron", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Boron"]}}]}
+{"raw_value": "B romine", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bromine"]}}]}
+{"raw_value": "Cadki Tm", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cadmium"]}}]}
+{"raw_value": "Ca", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Calcium"]}}]}
+{"raw_value": "CALIFORNIUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Californium"]}}]}
+{"raw_value": "Carb on", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carbon"]}}]}
+{"raw_value": "Ceium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cerium"]}}]}
+{"raw_value": "CRxium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cesium"]}}]}
+{"raw_value": "Cl", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chlorine"]}}]}
+{"raw_value": "Chromum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chromium"]}}]}
+{"raw_value": "Co balt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cobalt"]}}]}
+{"raw_value": "copernicium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Copernicium"]}}]}
+{"raw_value": "Cpper", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Copper"]}}]}
+{"raw_value": "CURIUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Curium"]}}]}
+{"raw_value": "DarmEtadgium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Darmstadtium"]}}]}
+{"raw_value": "DUBNIUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dubnium"]}}]}
+{"raw_value": "Dyspdosi6m", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dysprosium"]}}]}
+{"raw_value": "EINSTEINIUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Einsteinium"]}}]}
+{"raw_value": "ERBIUM", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Erbium"]}}]}
+{"raw_value": "Eu ropium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Europium"]}}]}
+{"raw_value": "Fermiu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fermium"]}}]}
+{"raw_value": "Flervium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Flerovium"]}}]}
+{"raw_value": "F.uo#ine", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fluorine"]}}]}
+{"raw_value": "Frncium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Francium"]}}]}
 {"raw_value": "GadollniuN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gadolinium"]}}]}
-{"raw_value": "Gallum", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gallium"]}}]}
-{"raw_value": "Gemranium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Germanium"]}}]}
+{"raw_value": "Gallium***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gallium"]}}]}
+{"raw_value": "germanium", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Germanium"]}}]}
