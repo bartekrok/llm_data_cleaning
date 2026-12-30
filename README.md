@@ -39,7 +39,8 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 ## Quick setup
 
 Needs Docker (Postgres), Python 3.12+, and an [OpenRouter](https://openrouter.ai/)
-API key (required even for `:free` models).
+API key (required even for `:free` models). The Docker database is published on
+host port **5433** so it can run next to a local Postgres on 5432.
 
 ### 1. Environment + database
 
@@ -47,6 +48,7 @@ API key (required even for `:free` models).
 ```powershell
 Copy-Item .env.example .env
 # Edit .env and set OPENROUTER_API_KEY=sk-or-...
+# POSTGRES_PORT defaults to 5433 (host). Change it if that port is taken.
 docker compose up -d postgres
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -58,6 +60,7 @@ python harness.py seed
 ```bash
 cp .env.example .env
 # Edit .env and set OPENROUTER_API_KEY=sk-or-...
+# POSTGRES_PORT defaults to 5433 (host). Change it if that port is taken.
 docker compose up -d postgres
 python3 -m venv .venv
 source .venv/bin/activate

@@ -46,7 +46,7 @@ def _env(name: str, default: Optional[str] = None) -> str:
 
 def get_dsn() -> str:
     host = os.getenv("POSTGRES_HOST", "localhost")
-    port = os.getenv("POSTGRES_PORT", "5432")
+    port = os.getenv("POSTGRES_PORT", "5433")
     db = os.getenv("POSTGRES_DB", "llm_cleaning")
     user = os.getenv("POSTGRES_USER", "llm")
     pwd = os.getenv("POSTGRES_PASSWORD", "llm")
