@@ -923,7 +923,6 @@ def normalize_all() -> None:
             "noise/nlpaug_typo_ladders.json",
         ],
         "labels": "labels/",
-        "curated_fallback_domains": ["animals", "departments"],
     }
     (PROCESSED_DIR / "index.json").write_text(
         json.dumps(index, indent=2) + "\n", encoding="utf-8"

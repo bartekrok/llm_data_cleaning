@@ -1,11 +1,10 @@
 """Seeded generator for large_tests/ from representative pools.
 
-Builds the default harness suite from data_sources/processed/ (8 domains)
-plus curated animals/departments (no adopted representative source).
+Builds the harness suite from data_sources/processed/ (8 sourced domains).
 
 Outcomes match LABEL_MAPPING.md:
     - accept_without_renaming / accept_with_renaming / suggestion / decline
-    - suggestion entities for the 8 domains are dataset-native holdouts
+    - suggestion entities are dataset-native holdouts
     - scope_scaling/ cities_{100,150,200,250} for exp06 (GeoNames pool)
 
     python generate_data.py
@@ -28,248 +27,6 @@ SCOPE_SCALING_INPUTS = 100
 
 SUGGEST_POOLS: dict[str, list[str]] = {}
 DECLINE_EXTRA: list[str] = []
-
-
-def _lines(block):
-    return [ln.strip() for ln in block.strip().splitlines() if ln.strip()]
-
-
-def _pool(block):
-    """Parse 'Canonical|Alias1|Alias2' lines -> (canonicals, {canonical: [aliases]})."""
-    canonicals, aliases = [], {}
-    for ln in _lines(block):
-        parts = [p.strip() for p in ln.split("|")]
-        canonicals.append(parts[0])
-        if len(parts) > 1:
-            aliases[parts[0]] = parts[1:]
-    assert len(set(c.lower() for c in canonicals)) == len(canonicals), "duplicate canonicals"
-    return canonicals, aliases
-
-
-# Domains without an adopted representative source (kept curated).
-ANIMALS, ANIMAL_ALIASES = _pool("""
-Aardvark
-Alligator
-Alpaca
-Anteater
-Antelope
-Armadillo
-Baboon
-Badger
-Bat
-Bear
-Beaver
-Bison
-Boar
-Butterfly
-Camel
-Capybara
-Caribou
-Cassowary
-Cat
-Caterpillar
-Chameleon
-Cheetah
-Chicken
-Chimpanzee
-Chinchilla
-Chipmunk
-Cobra
-Cockatoo
-Condor
-Cougar
-Cow
-Coyote
-Crab
-Crane
-Crocodile
-Crow
-Deer
-Dingo
-Dog
-Dolphin
-Donkey
-Dove
-Dragonfly
-Duck
-Eagle
-Echidna
-Eel
-Elephant
-Elk
-Emu
-Falcon
-Ferret
-Finch
-Flamingo
-Fox
-Frog
-Gazelle
-Gecko
-Gerbil
-Gibbon
-Giraffe
-Goat
-Goose
-Gorilla
-Grasshopper
-Hamster
-Hare
-Hawk
-Hedgehog
-Heron
-Hippopotamus
-Hornet
-Horse
-Hummingbird
-Hyena
-Ibex
-Iguana
-Impala
-Jackal
-Jaguar
-Jellyfish
-Kangaroo
-Kingfisher
-Kiwi
-Koala
-Komodo Dragon
-Kudu
-Ladybug
-Lemming
-Lemur
-Leopard
-Lion
-Lizard
-Llama
-Lobster
-Lynx
-Macaw
-Magpie
-Manatee
-Mandrill
-Meerkat
-Mole
-Mongoose
-Monkey
-Moose
-Mosquito
-Mouse
-Mule
-Narwhal
-Newt
-Nightingale
-Ocelot
-Octopus
-Okapi
-Opossum
-Orangutan
-Ostrich
-Otter
-Owl
-Ox
-Oyster
-Panda
-Pangolin
-Panther
-Parrot
-Peacock
-Pelican
-Penguin
-Pheasant
-Pig
-Pigeon
-Platypus
-Porcupine
-Puffin
-Puma
-Quail
-Rabbit
-Raccoon
-Rat
-Rattlesnake
-Raven
-Reindeer
-Rhinoceros
-Rooster
-Scorpion
-Seahorse
-Seal
-Shark
-Sheep
-Skunk
-Sloth
-Snail
-Sparrow
-Squid
-Squirrel
-Starfish
-Stork
-Swan
-Tapir
-Tarantula
-Tiger
-Toad
-Toucan
-Turtle
-Vulture
-Wallaby
-Walrus
-Wasp
-Weasel
-Whale
-Wolf
-Wolverine
-Wombat
-Woodpecker
-Yak
-Zebra
-""")
-
-
-DEPARTMENTS, DEPARTMENT_ALIASES = _pool("""
-Human Resources|HR
-Information Technology|IT
-Research and Development|R&D
-Quality Assurance|QA
-Public Relations|PR
-Operations|Ops
-Marketing
-Sales
-Finance
-Accounting
-Legal
-Procurement
-Customer Support
-Customer Success
-Engineering
-Product Management
-Design
-Data Analytics
-Business Development|Biz Dev
-Supply Chain
-Logistics
-Manufacturing
-Facilities
-Security
-Compliance
-Internal Audit
-Treasury
-Payroll
-Recruiting
-Learning and Development|L&D
-Corporate Communications|Comms
-Investor Relations
-Strategy
-Risk Management
-Health and Safety
-Administration
-Field Services
-Partnerships
-Merchandising
-Category Management
-""")
-
 
 PLACEHOLDERS = [
     "N/A", "NA", "N.A.", "null", "None", "nil", "-", "--", "?", "??", "???",
@@ -294,10 +51,7 @@ SENTENCES = [f"{s} {p}" for s in _SENT_SUBJECTS for p in _SENT_PREDICATES]
 
 NOISE_SUFFIXES = ["!@#", "##", "??", "!!", "***"]
 
-DOMAINS: dict[str, tuple[list[str], dict[str, list[str]]]] = {
-    "animals": (ANIMALS, ANIMAL_ALIASES),
-    "departments": (DEPARTMENTS, DEPARTMENT_ALIASES),
-}
+DOMAINS: dict[str, tuple[list[str], dict[str, list[str]]]] = {}
 
 
 def apply_processed_pools() -> None:
@@ -554,24 +308,21 @@ def main(argv: list[str] | None = None):
     holdouts = {}
     for name, (pool, _aliases) in DOMAINS.items():
         external = SUGGEST_POOLS.get(name) or []
-        if external:
-            scope_lower = {s.lower() for s in pool}
-            heldout = [x for x in external if x.lower() not in scope_lower]
-            holdouts[name] = (sorted(pool), sorted(heldout))
-        else:
-            shuffled = pool[:]
-            rng.shuffle(shuffled)
-            n_scope = max(5, len(pool) // 6)
-            scope_subset, heldout = shuffled[:n_scope], shuffled[n_scope:]
-            holdouts[name] = (sorted(scope_subset), sorted(heldout))
+        if not external:
+            raise SystemExit(
+                f"{name}: missing dataset-native suggest_pool. See data_sources/LABEL_MAPPING.md"
+            )
+        scope_lower = {s.lower() for s in pool}
+        heldout = [x for x in external if x.lower() not in scope_lower]
+        holdouts[name] = (sorted(pool), sorted(heldout))
         rows = [(item, "suggest", item, "", "") for item in holdouts[name][1]]
         counts["suggestion"] += write_case(
             os.path.join(OUT_ROOT, "suggestion", name), holdouts[name][0], rows)
 
     decline_pairs = [
-        ("colors_scope", "colors", "animals"),
+        ("colors_scope", "colors", "cities"),
         ("chemical_elements_scope", "chemical_elements", "cities"),
-        ("departments_scope", "departments", "fruits_vegetables"),
+        ("job_titles_scope", "job_titles", "fruits_vegetables"),
         ("programming_languages_scope", "programming_languages", "countries"),
         ("currencies_scope", "currencies", "job_titles"),
     ]
@@ -592,7 +343,7 @@ def main(argv: list[str] | None = None):
             os.path.join(OUT_ROOT, "decline", name), scope, rows)
 
     mixed_domains = ["colors", "programming_languages", "countries",
-                     "animals", "chemical_elements"]
+                     "cities", "chemical_elements"]
     mixed_scope, mixed_heldout = [], []
     for name in mixed_domains:
         sub, held = holdouts[name]

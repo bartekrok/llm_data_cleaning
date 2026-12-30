@@ -21,8 +21,7 @@ Twelve sources wired for the thesis harness. They build compact
 | 11 | `github-typo-corpus` (+ Norvig/Wikipedia if S3 404) | empirical acceptance typos | permissive-repo mix / public list / CC BY-SA |
 | 12 | `decline-baselines` | NA / missing-value decline tokens | pandas docs |
 
-`animals` and `departments` stay on the curated pools inside
-`generate_data.py` (no good open taxonomy among the 12).
+Evaluation uses only these eight sourced domains.
 
 ## Build
 

@@ -9,9 +9,7 @@
     "fruits_vegetables",
     "chemical_elements",
     "job_titles",
-    "programming_languages",
-    "animals",
-    "departments"
+    "programming_languages"
   ],
   "sources": [
     {
@@ -153,9 +151,5 @@
       "license": "pandas docs (open)",
       "role": "Null/missing-value token decline pool (no prompt-injection / safety probes)"
     }
-  ],
-  "not_covered_by_external_sources": {
-    "animals": "Keep curated pool in generate_data.py (COL/GBIF deferred: needs vernacular filtering).",
-    "departments": "Keep curated corporate-department pool (NAICS/ISIC are industries, not departments)."
-  }
+  ]
 }

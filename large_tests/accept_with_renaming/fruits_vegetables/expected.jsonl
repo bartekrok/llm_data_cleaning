@@ -1,60 +1,60 @@
-{"raw_value": "appre", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apple"]}}]}
-{"raw_value": "AprlcKt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apricot"]}}]}
-{"raw_value": "ARTICHOKE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Artichoke"]}}]}
+{"raw_value": "APPLE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apple"]}}]}
+{"raw_value": "apricot", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apricot"]}}]}
+{"raw_value": "artichoke", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Artichoke"]}}]}
 {"raw_value": "Akugu1a", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Arugula"]}}]}
-{"raw_value": "Asparagus***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Asparagus"]}}]}
-{"raw_value": "avocado", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Avocado"]}}]}
-{"raw_value": "aBked beans", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baked beans"]}}]}
-{"raw_value": "Bananna", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Banana"]}}]}
-{"raw_value": "Easi1", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Basil"]}}]}
-{"raw_value": "bean", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bean"]}}]}
+{"raw_value": "Asparagus!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Asparagus"]}}]}
+{"raw_value": "Avocaado", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Avocado"]}}]}
+{"raw_value": "Baked beans, Original, canned, with pork", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Baked beans"]}}]}
+{"raw_value": "Bananas, overripe, raw", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Banana"]}}]}
+{"raw_value": "BaDiK", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Basil"]}}]}
+{"raw_value": "Beans, black, canned, sodium added, drained and rinsed", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bean"]}}]}
 {"raw_value": "beet", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beet"]}}]}
-{"raw_value": "Beet grreens", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beet greens"]}}]}
-{"raw_value": "Blackberry***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blackberry"]}}]}
-{"raw_value": "blackeye pea", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blackeye pea"]}}]}
-{"raw_value": "Bloe6erry", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blueberry"]}}]}
-{"raw_value": "Bor choy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bok choy"]}}]}
-{"raw_value": "Broccoi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Broccoli"]}}]}
-{"raw_value": "BRUSSELS SPROUTS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brussels sprouts"]}}]}
-{"raw_value": "Cabbage, napa, leaf, destemmed, raw", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cabbage"]}}]}
+{"raw_value": "Beet greens!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beet greens"]}}]}
+{"raw_value": "Blackberries, raw", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blackberry"]}}]}
+{"raw_value": "B lackeye pea", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blackeye pea"]}}]}
+{"raw_value": "BiueberEy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Blueberry"]}}]}
+{"raw_value": "Bk choy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bok choy"]}}]}
+{"raw_value": "Brccoli", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Broccoli"]}}]}
+{"raw_value": "Brussels spkoots", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brussels sprouts"]}}]}
+{"raw_value": "Cabbbage", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cabbage"]}}]}
 {"raw_value": "CANTALOUPE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cantaloupe"]}}]}
-{"raw_value": "Carrrot", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carrot"]}}]}
-{"raw_value": "Gas8ava", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cassava"]}}]}
+{"raw_value": "Ca rrot", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carrot"]}}]}
+{"raw_value": "cassava", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cassava"]}}]}
 {"raw_value": "CAULIFLOWER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cauliflower"]}}]}
-{"raw_value": "Celey", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Celery"]}}]}
+{"raw_value": "Ceelery", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Celery"]}}]}
 {"raw_value": "chard", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chard"]}}]}
-{"raw_value": "CHERRY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cherry"]}}]}
-{"raw_value": "Ciha seeds", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chia seeds"]}}]}
-{"raw_value": "chickpea", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chickpea"]}}]}
-{"raw_value": "Chikpea flour", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chickpea flour"]}}]}
-{"raw_value": "Chickpeas (garbanzoo beans", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chickpeas (garbanzo beans"]}}]}
-{"raw_value": "Cilatnro", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cilantro"]}}]}
+{"raw_value": "Chery", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cherry"]}}]}
+{"raw_value": "Chia seeds, dry, raw", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chia seeds"]}}]}
+{"raw_value": "xhick0ea", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chickpea"]}}]}
+{"raw_value": "ChickpwA flour", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chickpea flour"]}}]}
+{"raw_value": "Chickpas (garbanzo beans", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chickpeas (garbanzo beans"]}}]}
+{"raw_value": "Cila ntro", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cilantro"]}}]}
 {"raw_value": "Clemetnine", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clementine"]}}]}
-{"raw_value": "Cooconut", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Coconut"]}}]}
-{"raw_value": "COLLARD", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Collard"]}}]}
-{"raw_value": "S8rn", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Corn"]}}]}
-{"raw_value": "Corn lfour", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Corn flour"]}}]}
-{"raw_value": "CRANBERRY", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cranberry"]}}]}
-{"raw_value": "Cerss", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cress"]}}]}
-{"raw_value": "CCucumber", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cucumber"]}}]}
-{"raw_value": "DLl?", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dill"]}}]}
-{"raw_value": "Dragon Furit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dragon Fruit"]}}]}
+{"raw_value": "COCONUT", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Coconut"]}}]}
+{"raw_value": "Collard##", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Collard"]}}]}
+{"raw_value": "Corn***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Corn"]}}]}
+{"raw_value": "Corn lour", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Corn flour"]}}]}
+{"raw_value": "Cranber ry", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cranberry"]}}]}
+{"raw_value": "Crress", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cress"]}}]}
+{"raw_value": "Cucumber??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cucumber"]}}]}
+{"raw_value": "DILL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dill"]}}]}
+{"raw_value": "Drag on Fruit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dragon Fruit"]}}]}
 {"raw_value": "Edamame, frozen, prepared", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Edamame"]}}]}
-{"raw_value": "Eggplant, raw", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eggplant"]}}]}
-{"raw_value": "Enndive", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Endive"]}}]}
-{"raw_value": "Faro", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Farro"]}}]}
-{"raw_value": "Fennel??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fennel"]}}]}
-{"raw_value": "fig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fig"]}}]}
-{"raw_value": "Flaxseed, ground", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Flaxseed"]}}]}
-{"raw_value": "garlic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Garlic"]}}]}
-{"raw_value": "ginger", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ginger"]}}]}
+{"raw_value": "Eggplannt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eggplant"]}}]}
+{"raw_value": "Endvie", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Endive"]}}]}
+{"raw_value": "Farr", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Farro"]}}]}
+{"raw_value": "FDnnSl", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fennel"]}}]}
+{"raw_value": "Fig***", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fig"]}}]}
+{"raw_value": "Flaxeed", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Flaxseed"]}}]}
+{"raw_value": "Garlic!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Garlic"]}}]}
+{"raw_value": "GINGER", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ginger"]}}]}
 {"raw_value": "Grapes, red, seedless, raw", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Grape"]}}]}
-{"raw_value": "rrapefru*t", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Grapefruit"]}}]}
-{"raw_value": "Guava!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guava"]}}]}
-{"raw_value": "Honeydew!!", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Honeydew"]}}]}
-{"raw_value": "Jicama??", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jicama"]}}]}
-{"raw_value": "Kalee", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kale"]}}]}
+{"raw_value": "Graperfuit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Grapefruit"]}}]}
+{"raw_value": "GuZvQ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Guava"]}}]}
+{"raw_value": "HONEYDEW", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Honeydew"]}}]}
+{"raw_value": "Jicama!@#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Jicama"]}}]}
+{"raw_value": "kale", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kale"]}}]}
 {"raw_value": "iKwi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kiwi"]}}]}
-{"raw_value": "Kiiwifruit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kiwifruit"]}}]}
-{"raw_value": "kiwifruit (kiwi)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kiwifruit (kiwi)"]}}]}
-{"raw_value": "KOHLRABI", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kohlrabi"]}}]}
+{"raw_value": "Kiwifkoit", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kiwifruit"]}}]}
+{"raw_value": "iKwifruit (kiwi)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kiwifruit (kiwi)"]}}]}
+{"raw_value": "oKhlrabi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kohlrabi"]}}]}

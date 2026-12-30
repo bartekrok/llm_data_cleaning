@@ -119,3 +119,12 @@ def test_label_mapping_doc_exists():
     text = doc.read_text(encoding="utf-8")
     assert "suggestion" in text.lower()
     assert "dataset-native" in text.lower() or "dataset itself" in text.lower()
+
+
+def test_large_tests_only_sourced_domains():
+    large = ROOT / "large_tests"
+    leftover = [p for p in large.rglob("*") if p.is_dir() and p.name in {"animals", "departments"}]
+    assert leftover == [], leftover
+    for scenario in ("accept_without_renaming", "accept_with_renaming", "suggestion"):
+        names = {p.name for p in (large / scenario).iterdir() if p.is_dir()}
+        assert names == set(DOMAINS), (scenario, names)
