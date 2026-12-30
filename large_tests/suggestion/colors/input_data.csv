@@ -1,116 +1,501 @@
 raw_value
-Alice Blue
-Aqua
-Aquamarine
-Azure
-Beige
-Bisque
-Black
-Blanched Almond
-Blue
-Blue Violet
-Burlywood
-Cadet Blue
-Chartreuse
-Chocolate
-Coral
-Cornflower Blue
-Cornsilk
-Cyan
-Dark Blue
-Dark Cyan
-Dark Goldenrod
-Dark Gray
-Dark Green
-Dark Khaki
-Dark Magenta
-Dark Olive Green
-Dark Orange
-Dark Orchid
-Dark Red
-Dark Salmon
-Dark Sea Green
-Dark Slate Gray
-Dark Turquoise
-Dark Violet
-Deep Pink
-Deep Sky Blue
-Dim Gray
-Dodger Blue
-Firebrick
-Floral White
-Forest Green
-Fuchsia
-Gainsboro
-Ghost White
-Gold
-Gray
-Green
-Green Yellow
-Honeydew
-Hot Pink
-Indian Red
-Indigo
-Ivory
-Khaki
-Lavender Blush
-Lawn Green
-Light Blue
-Light Coral
-Light Cyan
-Light Goldenrod
-Light Gray
-Light Green
-Light Pink
-Light Salmon
-Light Sea Green
-Light Sky Blue
-Light Slate Gray
-Light Steel Blue
-Light Yellow
-Lime Green
-Linen
-Medium Aquamarine
-Medium Blue
-Medium Purple
-Medium Sea Green
-Medium Slate Blue
-Medium Spring Green
-Medium Turquoise
-Medium Violet Red
-Mint Cream
-Misty Rose
-Moccasin
-Navajo White
-Olive
-Orange Red
-Orchid
-Pale Goldenrod
-Pale Turquoise
-Pale Violet Red
-Papaya Whip
-Peach Puff
-Pink
-Plum
-Powder Blue
-Purple
-Rebecca Purple
-Red
-Rosy Brown
-Royal Blue
-Saddle Brown
-Sandy Brown
-Sienna
-Silver
-Sky Blue
-Slate Blue
-Slate Gray
-Snow
-Steel Blue
-Tan
-Teal
-Thistle
-Turquoise
-Violet
-Wheat
-White Smoke
+algae
+algae green
+almost black
+amethyst
+apple
+asparagus
+auburn
+avocado green
+azul
+baby green
+baby poo
+baby poop
+baby poop green
+baby puke green
+baby purple
+baby shit brown
+baby shit green
+banana
+banana yellow
+barf green
+battleship grey
+berry
+bile
+bland
+blood
+blood orange
+blue blue
+blue with a hint of purple
+blue/green
+blue/grey
+blue/purple
+blueberry
+bluegrey
+bluey green
+bluey grey
+blush pink
+booger
+booger green
+boring green
+bottle green
+brick orange
+bright aqua
+bright cyan
+bright lavender
+bright light green
+bright lilac
+bright lime
+bright lime green
+bright olive
+bright sea green
+bright sky blue
+bright yellow green
+brown grey
+brown red
+brown yellow
+brownish pink
+brownish purple
+browny green
+browny orange
+bruise
+bubble gum pink
+bubblegum
+buff
+burnt siena
+burple
+butter
+butter yellow
+butterscotch
+camo
+camouflage green
+canary
+candy pink
+caramel
+carmine
+carnation
+carnation pink
+carolina blue
+celadon
+celery
+cement
+charcoal grey
+cherry
+chestnut
+cinnamon
+claret
+clay brown
+clear blue
+cloudy blue
+cocoa
+cool blue
+cool green
+cool grey
+copper
+coral pink
+creme
+custard
+dandelion
+dark
+dark aquamarine
+dark blue grey
+dark coral
+dark cream
+dark fuchsia
+dark grass green
+dark green blue
+dark grey blue
+dark hot pink
+dark indigo
+dark lime
+dark mint
+dark mint green
+dark navy
+dark navy blue
+dark pastel green
+dark plum
+dark royal blue
+dark sage
+dark sand
+dark seafoam
+dark seafoam green
+dark slate blue
+dark taupe
+dark yellow green
+darkish pink
+darkish purple
+darkish red
+deep aqua
+deep brown
+deep lavender
+deep lilac
+deep magenta
+deep orange
+deep rose
+deep sea blue
+deep sky blue
+deep teal
+deep turquoise
+deep violet
+desert
+diarrhea
+dirt brown
+dirty blue
+dirty orange
+dirty purple
+dodger blue
+drab
+dried blood
+duck egg blue
+dull brown
+dull teal
+dusk
+dusk blue
+dusky blue
+dusky purple
+dust
+dusty lavender
+dusty orange
+dusty red
+dusty teal
+earth
+easter purple
+egg shell
+eggplant purple
+eggshell blue
+electric lime
+electric pink
+faded orange
+faded yellow
+fawn
+fern
+fern green
+fire engine red
+flat blue
+flat green
+fluro green
+foam green
+french blue
+fresh green
+frog green
+golden
+golden rod
+grape purple
+grapefruit
+grassy green
+green apple
+green teal
+green/blue
+green/yellow
+greenblue
+greenish beige
+greenish cyan
+greenish tan
+greenish teal
+greenish turquoise
+greeny blue
+greeny brown
+greeny grey
+greeny yellow
+grey pink
+grey teal
+grey/blue
+grey/green
+greyblue
+greyish
+greyish teal
+gross green
+gunmetal
+hazel
+heather
+heliotrope
+highlighter green
+hot green
+hot magenta
+ice
+icky green
+indian red
+indigo blue
+iris
+irish green
+kelley green
+kermit green
+key lime
+kiwi
+kiwi green
+lavender blue
+lavender pink
+lawn green
+leaf
+leafy green
+leather
+lemon green
+lemon lime
+lichen
+light aquamarine
+light beige
+light blue grey
+light bluish green
+light bright green
+light burgundy
+light eggplant
+light gold
+light grass green
+light green blue
+light greenish blue
+light grey blue
+light grey green
+light khaki
+light lavendar
+light light blue
+light light green
+light lilac
+light mint
+light mint green
+light moss green
+light mustard
+light navy
+light neon green
+light pastel green
+light pea green
+light peach
+light periwinkle
+light plum
+light rose
+light royal blue
+light sage
+light salmon
+light seafoam
+light seafoam green
+light urple
+light yellow green
+light yellowish green
+lightish green
+lightish purple
+lightish red
+liliac
+lime yellow
+lipstick
+lipstick red
+macaroni and cheese
+mango
+manilla
+medium brown
+medium grey
+medium pink
+merlot
+metallic blue
+mid green
+midnight
+midnight purple
+milk chocolate
+mossy green
+mud green
+muddy brown
+muddy yellow
+mulberry
+murky green
+mushroom
+mustard brown
+muted blue
+muted green
+muted pink
+muted purple
+nasty green
+navy green
+neon red
+neon yellow
+nice blue
+night blue
+ocher
+off blue
+off green
+off yellow
+old pink
+old rose
+olive brown
+olive yellow
+orange pink
+orangeish
+orangey red
+orangey yellow
+orangish
+orangish brown
+orangish red
+pale
+pale aqua
+pale cyan
+pale gold
+pale grey
+pale light green
+pale lilac
+pale lime
+pale lime green
+pale magenta
+pale mauve
+pale olive
+pale olive green
+pale peach
+pale rose
+pale salmon
+pale sky blue
+parchment
+pastel orange
+pastel red
+pea
+peachy pink
+peacock blue
+pear
+perrywinkle
+petrol
+pig pink
+pink red
+pink/purple
+pinkish brown
+pinkish grey
+pinkish orange
+pinkish tan
+pinky
+piss yellow
+plum purple
+poison green
+poo
+poo brown
+poop green
+powder pink
+primary blue
+puke brown
+pumpkin orange
+pure blue
+purple brown
+purple red
+purple/blue
+purple/pink
+purpleish pink
+purpley
+purpley grey
+purpley pink
+purplish brown
+purplish red
+purply
+purply pink
+putty
+racing green
+radioactive green
+raw sienna
+raw umber
+really light blue
+red wine
+reddish grey
+reddy brown
+rich blue
+rich purple
+robin's egg
+rosa
+rose red
+rosy pink
+rouge
+royal
+ruby
+rust brown
+rust orange
+rust red
+rusty orange
+rusty red
+saffron
+sand brown
+sand yellow
+sandy
+sandy brown
+sandy yellow
+sap green
+sapphire
+sea
+seafoam blue
+seaweed
+seaweed green
+shamrock
+shamrock green
+shit green
+shocking pink
+sick green
+sickly yellow
+slime green
+snot
+soft purple
+spearmint
+spruce
+squash
+stone
+stormy blue
+straw
+strawberry
+strong blue
+strong pink
+sun yellow
+sunflower
+sunflower yellow
+sunny yellow
+sunshine yellow
+swamp
+tan brown
+tan green
+tea
+tea green
+tealish
+tealish green
+terracota
+tiffany blue
+tomato red
+topaz
+toupe
+toxic green
+tree green
+true green
+turquoise blue
+turquoise green
+turtle green
+twilight
+twilight blue
+ugly blue
+ugly brown
+ugly pink
+ugly purple
+ugly yellow
+ultramarine blue
+velvet
+very dark brown
+very dark purple
+very light brown
+very light pink
+very light purple
+very pale blue
+very pale green
+vibrant blue
+vibrant green
+vibrant purple
+violet pink
+violet red
+viridian
+vivid blue
+vivid green
+vivid purple
+vomit yellow
+warm blue
+warm brown
+warm grey
+warm pink
+warm purple
+washed out green
+water blue
+watermelon
+weird green
+windows blue
+wintergreen
+wisteria
+yellow ochre
+yellow tan
+yellow/green
+yellowish orange
+yellowish tan
+yellowy brown

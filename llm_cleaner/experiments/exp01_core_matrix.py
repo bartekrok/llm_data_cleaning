@@ -6,7 +6,7 @@ Uses the confidence-augmented prompt so every core-matrix decision also
 carries a [0, 1] confidence. ``exp08_calibration`` is analyze-only over
 these rows (reliability diagram / ECE) — no second LLM pass.
 
-Default suite is ``large`` (~6k rows). Repetitions: 1 on large/all
+Default suite is ``large`` (representative ``large_tests/``). Repetitions: 1 on large/all
 (budget); 3 on ``--suite small`` (variance for heatmaps).
 Override with ``harness.py run --repetitions N``.
 """

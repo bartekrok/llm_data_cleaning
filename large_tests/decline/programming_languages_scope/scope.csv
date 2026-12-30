@@ -1,84 +1,101 @@
 scope_value
-Python
-Java
-JavaScript
-TypeScript
-C
-C++
-C#
-Go
-Rust
-Ruby
-PHP
-Swift
-Kotlin
-Scala
-Perl
-Haskell
-Erlang
-Elixir
-Clojure
-F#
-OCaml
-R
-MATLAB
-Julia
-Fortran
-COBOL
-Ada
-Common Lisp
-Scheme
-Prolog
-Lua
-Dart
-Groovy
-Objective-C
-Visual Basic
-Delphi
-Pascal
-Assembly
-Bash
-PowerShell
-Zig
-Nim
-Crystal
-Elm
-PureScript
-Solidity
-Verilog
-VHDL
+1C Enterprise
+4D
 ABAP
-Apex
+ABAP CDS
 ActionScript
-CoffeeScript
-D
-Eiffel
-Forth
-Hack
-Racket
-Raku
-Smalltalk
-Tcl
-VBScript
+Ada
+Agda
+AGS Script
+AIDL
+Aiken
+AL
+Aleo
+ALGOL
+Alloy
+Alpine Abuild
+AMPL
+AngelScript
+Answer Set Programming
+ANTLR
+Apex
 APL
-AWK
+Apollo Guidance Computer
+AppleScript
+Arc
+ArkTS
+ARM Assembly
+ASL
+ASP.NET
+AspectJ
+Assembly
+Asymptote
+ATS
+Augeas
+AutoHotkey
+AutoIt
+AviSynth
+Awk
+B
+B (Formal Method)
+B4X
 Ballerina
-Chapel
-Haxe
-Idris
-Mojo
+BAML
+BASIC
+Batchfile
+BBC BASIC
+Beef
+Befunge
+Bend
+Berry
+BibTeX Style
+Bicep
+Bison
+BitBake
+BlitzBasic
+BlitzMax
+Bluespec
+Bluespec BH
+Boo
+Boogie
+BQN
+Brainfuck
+BrighterScript
+Brightscript
+C
+C#
+C++
+C2hs Haskell
+C3
+Cadence
+Cairo
+Cairo Zero
+CameLIGO
+Cangjie
+CAP CDS
+Cap'n Proto
 Carbon
-Gleam
-Odin
-V
-Janet
-Fantom
-Gosu
-J
-Modula-2
-Oberon
-RPG
-Scratch
-Standard ML
-X10
-Q#
+CartoCSS
+Cedar
+Ceylon
+Chapel
+Charity
+ChucK
+Circom
+Cirru
+Clarion
+Clarity
+Classic ASP
+Clean
+Click
+CLIPS
+CLLE
+Clojure
+Clue
+CMake
+COBOL
+CodeQL
+CoffeeScript
+ColdFusion
+ColdFusion CFC
+Common Lisp

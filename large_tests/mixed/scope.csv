@@ -1,117 +1,396 @@
 scope_value
-Antique White
+Aliceblue
+Antiquewhite
+Aqua
+Aquamarine
+Azure
+Beige
+Bisque
+Black
+Blanchedalmond
+Blue
+Blueviolet
 Brown
+Burlywood
+Cadetblue
+Chartreuse
+Chocolate
+Coral
+Cornflowerblue
+Cornsilk
 Crimson
-Dark Slate Blue
+Cyan
+Darkblue
+Darkcyan
+Darkgoldenrod
+Darkgray
+Darkgreen
+Darkgrey
+Darkkhaki
+Darkmagenta
+Darkolivegreen
+Darkorange
+Darkorchid
+Darkred
+Darksalmon
+Darkseagreen
+Darkslateblue
+Darkslategray
+Darkslategrey
+Darkturquoise
+Darkviolet
+Deeppink
+Deepskyblue
+Dimgray
+Dimgrey
+Dodgerblue
+Firebrick
+Floralwhite
+Forestgreen
+Fuchsia
+Gainsboro
+Ghostwhite
+Gold
 Goldenrod
+Gray
+Green
+Greenyellow
+Grey
+Honeydew
+Hotpink
+Indianred
+Indigo
+Ivory
+Khaki
 Lavender
-Lemon Chiffon
+Lavenderblush
+Lawngreen
+Lemonchiffon
+Lightblue
+Lightcoral
+Lightcyan
+Lightgoldenrodyellow
+Lightgray
+Lightgreen
+Lightgrey
+Lightpink
+Lightsalmon
+Lightseagreen
+Lightskyblue
+Lightslategray
+Lightslategrey
+Lightsteelblue
+Lightyellow
+Lime
+Limegreen
+Linen
 Magenta
 Maroon
-Medium Orchid
-Midnight Blue
+Mediumaquamarine
+Mediumblue
+Mediumorchid
+Mediumpurple
+Mediumseagreen
+Mediumslateblue
+Mediumspringgreen
+Mediumturquoise
+Mediumvioletred
+Midnightblue
+Mintcream
+Mistyrose
+Moccasin
+Navajowhite
 Navy
-Old Lace
-Olive Drab
+Oldlace
+Olive
+Olivedrab
 Orange
-Pale Green
+Orangered
+Orchid
+Palegoldenrod
+Palegreen
+Paleturquoise
+Palevioletred
+Papayawhip
+Peachpuff
+Peru
+Pink
+Plum
+Powderblue
+Purple
+Rebeccapurple
+Red
+Rosybrown
+Royalblue
+Saddlebrown
 Salmon
-Sea Green
+Sandybrown
+Seagreen
 Seashell
-Spring Green
+Sienna
+Silver
+Skyblue
+Slateblue
+Slategray
+Slategrey
+Snow
+Springgreen
+Steelblue
+Tan
+Teal
+Thistle
+Tomato
+Turquoise
+Violet
+Wheat
 White
+Whitesmoke
 Yellow
-Yellow Green
+Yellowgreen
+1C Enterprise
+4D
+ABAP
+ABAP CDS
+AGS Script
+AIDL
+AL
+ALGOL
+AMPL
+ANTLR
 APL
+ARM Assembly
+ASL
+ASP.NET
+ATS
+ActionScript
+Ada
+Agda
+Aiken
+Aleo
+Alloy
+Alpine Abuild
+AngelScript
+Answer Set Programming
+Apex
+Apollo Guidance Computer
+AppleScript
+Arc
+ArkTS
+AspectJ
+Assembly
+Asymptote
+Augeas
+AutoHotkey
+AutoIt
+AviSynth
+Awk
+B
+B (Formal Method)
+B4X
+BAML
+BASIC
+BBC BASIC
+BQN
+Ballerina
+Batchfile
+Beef
+Befunge
+Bend
+Berry
+BibTeX Style
+Bicep
+Bison
+BitBake
+BlitzBasic
+BlitzMax
+Bluespec
+Bluespec BH
+Boo
+Boogie
+Brainfuck
+BrighterScript
+Brightscript
+C
 C#
+C++
+C2hs Haskell
+C3
+CAP CDS
+CLIPS
+CLLE
+CMake
+COBOL
+Cadence
+Cairo
+Cairo Zero
+CameLIGO
+Cangjie
+Cap'n Proto
 Carbon
+CartoCSS
+Cedar
+Ceylon
+Chapel
+Charity
+ChucK
+Circom
+Cirru
+Clarion
+Clarity
+Classic ASP
+Clean
+Click
+Clojure
+Clue
+CodeQL
 CoffeeScript
-Go
-Haxe
-Janet
-JavaScript
-MATLAB
-PureScript
-RPG
-Swift
-Tcl
+ColdFusion
+ColdFusion CFC
+Common Lisp
+Afghanistan
+Albania
+Algeria
+American Samoa
+Andorra
+Angola
+Anguilla
+Antarctica
+Antigua and Barbuda
+Argentina
 Armenia
+Aruba
+Australia
 Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
 Belarus
+Belgium
+Belize
+Benin
+Bermuda
 Bhutan
+"Bolivia, Plurinational State of"
+"Bonaire, Sint Eustatius and Saba"
 Bosnia and Herzegovina
 Botswana
+Bouvet Island
+Brazil
+British Indian Ocean Territory
+Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+Cabo Verde
+Cambodia
+Cameroon
+Canada
+Cayman Islands
+Central African Republic
+Chad
 Chile
+China
+Christmas Island
+Cocos (Keeling) Islands
+Colombia
+Comoros
+Congo
+"Congo, The Democratic Republic of the"
+Cook Islands
+Costa Rica
+Croatia
+Cuba
+Curaçao
+Cyprus
+Czechia
+Côte d'Ivoire
+Denmark
+Djibouti
 Dominica
+Dominican Republic
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Eswatini
+Ethiopia
+Falkland Islands (Malvinas)
+Faroe Islands
+Fiji
+Finland
 France
-Guatemala
-Honduras
-India
-Indonesia
-Jordan
-Kazakhstan
-Kyrgyzstan
-Madagascar
-Mauritania
-Morocco
-Niger
-Oman
-Poland
-Russia
-Serbia
-Slovakia
-South Sudan
-Spain
-Thailand
-Trinidad and Tobago
-Turkmenistan
-Uganda
-Zambia
-Aardvark
+French Guiana
+French Polynesia
+French Southern Territories
+Gabon
+Alligator
+Antelope
+Baboon
+Badger
 Boar
-Cassowary
-Cat
-Chimpanzee
-Cow
-Crane
-Dog
-Elephant
+Caribou
+Crab
+Duck
+Elk
+Finch
+Frog
 Gerbil
-Jellyfish
-Koala
-Ladybug
+Gibbon
+Giraffe
+Horse
+Hummingbird
+Kingfisher
+Lemming
+Llama
 Lynx
-Magpie
-Mandrill
-Mosquito
-Newt
-Otter
-Penguin
-Pheasant
-Pig
-Platypus
-Quail
-Rhinoceros
-Rooster
-Shark
-Sloth
-Stork
+Mole
+Moose
+Ocelot
+Panther
+Pigeon
+Rattlesnake
+Seal
+Sheep
+Vulture
+Actinium
+Aluminum
+Americium
+Antimony
+Argon
+Arsenic
 Astatine
+Barium
 Berkelium
+Beryllium
 Bismuth
+Bohrium
 Boron
+Bromine
+Cadmium
+Calcium
+Californium
+Cerium
+Cesium
+Chlorine
+Chromium
 Cobalt
-Hassium
-Lawrencium
-Lithium
-Manganese
-Neodymium
-Neon
-Phosphorus
-Protactinium
-Rutherfordium
-Scandium
-Silver
-Technetium
-Tennessine
-Vanadium
+Copernicium
+Copper
+Curium
+Darmstadtium
+Dubnium
+Dysprosium
+Einsteinium
+Erbium
+Europium
+Fermium
+Flerovium
+Fluorine
+Francium
+Gadolinium
+Gallium
+Germanium

@@ -19,10 +19,9 @@ If both expected files are missing we infer:
     - expected_value from a per-scenario heuristic
 
 Naming examples produced by this loader:
-    not_mixed_tests/accept_with_renaming/2A:1
-    mixed_tests/decline_mixed:3
     large_tests/accept_with_renaming/animals:0
-    adversarial/prompt_injection:0
+    large_tests/suggestion/colors:12
+    large_tests/scope_scaling/cities_100:0
 """
 
 from __future__ import annotations
@@ -231,13 +230,8 @@ class SeedReport:
 
 
 def iter_test_cases(repo_root: Path) -> Iterator[TestCaseRow]:
-    """Walk the workspace for test-case folders and yield TestCaseRow objects."""
+    """Walk large_tests/ (representative corpus) and yield TestCaseRow objects."""
     candidates = [
-        repo_root / "not_mixed_tests",
-        repo_root / "mixed_tests",
-        repo_root / "tests_data" / "adversarial",
-        repo_root / "tests_data" / "scope_scaling",
-        repo_root / "tests_data" / "extra",
         repo_root / "large_tests",
     ]
 

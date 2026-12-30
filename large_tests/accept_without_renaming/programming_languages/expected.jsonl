@@ -1,83 +1,100 @@
-{"raw_value": "Python", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Python"]}}]}
-{"raw_value": "Java", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Java"]}}]}
-{"raw_value": "JavaScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["JavaScript"]}}]}
-{"raw_value": "TypeScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["TypeScript"]}}]}
-{"raw_value": "C", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C"]}}]}
-{"raw_value": "C++", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C++"]}}]}
-{"raw_value": "C#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C#"]}}]}
-{"raw_value": "Go", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Go"]}}]}
-{"raw_value": "Rust", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Rust"]}}]}
-{"raw_value": "Ruby", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ruby"]}}]}
-{"raw_value": "PHP", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["PHP"]}}]}
-{"raw_value": "Swift", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Swift"]}}]}
-{"raw_value": "Kotlin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Kotlin"]}}]}
-{"raw_value": "Scala", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Scala"]}}]}
-{"raw_value": "Perl", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Perl"]}}]}
-{"raw_value": "Haskell", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Haskell"]}}]}
-{"raw_value": "Erlang", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Erlang"]}}]}
-{"raw_value": "Elixir", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Elixir"]}}]}
-{"raw_value": "Clojure", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clojure"]}}]}
-{"raw_value": "F#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["F#"]}}]}
-{"raw_value": "OCaml", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["OCaml"]}}]}
-{"raw_value": "R", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["R"]}}]}
-{"raw_value": "MATLAB", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["MATLAB"]}}]}
-{"raw_value": "Julia", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Julia"]}}]}
-{"raw_value": "Fortran", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fortran"]}}]}
-{"raw_value": "COBOL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["COBOL"]}}]}
-{"raw_value": "Ada", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ada"]}}]}
-{"raw_value": "Common Lisp", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Common Lisp"]}}]}
-{"raw_value": "Scheme", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Scheme"]}}]}
-{"raw_value": "Prolog", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Prolog"]}}]}
-{"raw_value": "Lua", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Lua"]}}]}
-{"raw_value": "Dart", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Dart"]}}]}
-{"raw_value": "Groovy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Groovy"]}}]}
-{"raw_value": "Objective-C", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Objective-C"]}}]}
-{"raw_value": "Visual Basic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Visual Basic"]}}]}
-{"raw_value": "Delphi", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Delphi"]}}]}
-{"raw_value": "Pascal", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Pascal"]}}]}
-{"raw_value": "Assembly", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Assembly"]}}]}
-{"raw_value": "Bash", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bash"]}}]}
-{"raw_value": "PowerShell", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["PowerShell"]}}]}
-{"raw_value": "Zig", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Zig"]}}]}
-{"raw_value": "Nim", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Nim"]}}]}
-{"raw_value": "Crystal", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Crystal"]}}]}
-{"raw_value": "Elm", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Elm"]}}]}
-{"raw_value": "PureScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["PureScript"]}}]}
-{"raw_value": "Solidity", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Solidity"]}}]}
-{"raw_value": "Verilog", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Verilog"]}}]}
-{"raw_value": "VHDL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["VHDL"]}}]}
+{"raw_value": "1C Enterprise", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["1C Enterprise"]}}]}
+{"raw_value": "4D", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["4D"]}}]}
 {"raw_value": "ABAP", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ABAP"]}}]}
-{"raw_value": "Apex", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apex"]}}]}
+{"raw_value": "ABAP CDS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ABAP CDS"]}}]}
 {"raw_value": "ActionScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ActionScript"]}}]}
-{"raw_value": "CoffeeScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CoffeeScript"]}}]}
-{"raw_value": "D", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["D"]}}]}
-{"raw_value": "Eiffel", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Eiffel"]}}]}
-{"raw_value": "Forth", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Forth"]}}]}
-{"raw_value": "Hack", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Hack"]}}]}
-{"raw_value": "Racket", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Racket"]}}]}
-{"raw_value": "Raku", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Raku"]}}]}
-{"raw_value": "Smalltalk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Smalltalk"]}}]}
-{"raw_value": "Tcl", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Tcl"]}}]}
-{"raw_value": "VBScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["VBScript"]}}]}
+{"raw_value": "Ada", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ada"]}}]}
+{"raw_value": "Agda", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Agda"]}}]}
+{"raw_value": "AGS Script", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AGS Script"]}}]}
+{"raw_value": "AIDL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AIDL"]}}]}
+{"raw_value": "Aiken", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aiken"]}}]}
+{"raw_value": "AL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AL"]}}]}
+{"raw_value": "Aleo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Aleo"]}}]}
+{"raw_value": "ALGOL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ALGOL"]}}]}
+{"raw_value": "Alloy", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Alloy"]}}]}
+{"raw_value": "Alpine Abuild", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Alpine Abuild"]}}]}
+{"raw_value": "AMPL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AMPL"]}}]}
+{"raw_value": "AngelScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AngelScript"]}}]}
+{"raw_value": "Answer Set Programming", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Answer Set Programming"]}}]}
+{"raw_value": "ANTLR", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ANTLR"]}}]}
+{"raw_value": "Apex", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apex"]}}]}
 {"raw_value": "APL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["APL"]}}]}
-{"raw_value": "AWK", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AWK"]}}]}
+{"raw_value": "Apollo Guidance Computer", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Apollo Guidance Computer"]}}]}
+{"raw_value": "AppleScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AppleScript"]}}]}
+{"raw_value": "Arc", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Arc"]}}]}
+{"raw_value": "ArkTS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ArkTS"]}}]}
+{"raw_value": "ARM Assembly", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ARM Assembly"]}}]}
+{"raw_value": "ASL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ASL"]}}]}
+{"raw_value": "ASP.NET", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ASP.NET"]}}]}
+{"raw_value": "AspectJ", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AspectJ"]}}]}
+{"raw_value": "Assembly", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Assembly"]}}]}
+{"raw_value": "Asymptote", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Asymptote"]}}]}
+{"raw_value": "ATS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ATS"]}}]}
+{"raw_value": "Augeas", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Augeas"]}}]}
+{"raw_value": "AutoHotkey", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AutoHotkey"]}}]}
+{"raw_value": "AutoIt", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AutoIt"]}}]}
+{"raw_value": "AviSynth", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["AviSynth"]}}]}
+{"raw_value": "Awk", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Awk"]}}]}
+{"raw_value": "B", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["B"]}}]}
+{"raw_value": "B (Formal Method)", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["B (Formal Method)"]}}]}
+{"raw_value": "B4X", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["B4X"]}}]}
 {"raw_value": "Ballerina", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ballerina"]}}]}
-{"raw_value": "Chapel", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chapel"]}}]}
-{"raw_value": "Haxe", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Haxe"]}}]}
-{"raw_value": "Idris", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Idris"]}}]}
-{"raw_value": "Mojo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Mojo"]}}]}
+{"raw_value": "BAML", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BAML"]}}]}
+{"raw_value": "BASIC", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BASIC"]}}]}
+{"raw_value": "Batchfile", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Batchfile"]}}]}
+{"raw_value": "BBC BASIC", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BBC BASIC"]}}]}
+{"raw_value": "Beef", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Beef"]}}]}
+{"raw_value": "Befunge", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Befunge"]}}]}
+{"raw_value": "Bend", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bend"]}}]}
+{"raw_value": "Berry", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Berry"]}}]}
+{"raw_value": "BibTeX Style", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BibTeX Style"]}}]}
+{"raw_value": "Bicep", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bicep"]}}]}
+{"raw_value": "Bison", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bison"]}}]}
+{"raw_value": "BitBake", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BitBake"]}}]}
+{"raw_value": "BlitzBasic", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BlitzBasic"]}}]}
+{"raw_value": "BlitzMax", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BlitzMax"]}}]}
+{"raw_value": "Bluespec", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bluespec"]}}]}
+{"raw_value": "Bluespec BH", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Bluespec BH"]}}]}
+{"raw_value": "Boo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Boo"]}}]}
+{"raw_value": "Boogie", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Boogie"]}}]}
+{"raw_value": "BQN", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BQN"]}}]}
+{"raw_value": "Brainfuck", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brainfuck"]}}]}
+{"raw_value": "BrighterScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["BrighterScript"]}}]}
+{"raw_value": "Brightscript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Brightscript"]}}]}
+{"raw_value": "C", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C"]}}]}
+{"raw_value": "C#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C#"]}}]}
+{"raw_value": "C++", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C++"]}}]}
+{"raw_value": "C2hs Haskell", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C2hs Haskell"]}}]}
+{"raw_value": "C3", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["C3"]}}]}
+{"raw_value": "Cadence", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cadence"]}}]}
+{"raw_value": "Cairo", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cairo"]}}]}
+{"raw_value": "Cairo Zero", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cairo Zero"]}}]}
+{"raw_value": "CameLIGO", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CameLIGO"]}}]}
+{"raw_value": "Cangjie", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cangjie"]}}]}
+{"raw_value": "CAP CDS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CAP CDS"]}}]}
+{"raw_value": "Cap'n Proto", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cap'n Proto"]}}]}
 {"raw_value": "Carbon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Carbon"]}}]}
-{"raw_value": "Gleam", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gleam"]}}]}
-{"raw_value": "Odin", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Odin"]}}]}
-{"raw_value": "V", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["V"]}}]}
-{"raw_value": "Janet", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Janet"]}}]}
-{"raw_value": "Fantom", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Fantom"]}}]}
-{"raw_value": "Gosu", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Gosu"]}}]}
-{"raw_value": "J", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["J"]}}]}
-{"raw_value": "Modula-2", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Modula-2"]}}]}
-{"raw_value": "Oberon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Oberon"]}}]}
-{"raw_value": "RPG", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["RPG"]}}]}
-{"raw_value": "Scratch", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Scratch"]}}]}
-{"raw_value": "Standard ML", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Standard ML"]}}]}
-{"raw_value": "X10", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["X10"]}}]}
-{"raw_value": "Q#", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Q#"]}}]}
+{"raw_value": "CartoCSS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CartoCSS"]}}]}
+{"raw_value": "Cedar", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cedar"]}}]}
+{"raw_value": "Ceylon", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Ceylon"]}}]}
+{"raw_value": "Chapel", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Chapel"]}}]}
+{"raw_value": "Charity", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Charity"]}}]}
+{"raw_value": "ChucK", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ChucK"]}}]}
+{"raw_value": "Circom", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Circom"]}}]}
+{"raw_value": "Cirru", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Cirru"]}}]}
+{"raw_value": "Clarion", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clarion"]}}]}
+{"raw_value": "Clarity", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clarity"]}}]}
+{"raw_value": "Classic ASP", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Classic ASP"]}}]}
+{"raw_value": "Clean", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clean"]}}]}
+{"raw_value": "Click", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Click"]}}]}
+{"raw_value": "CLIPS", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CLIPS"]}}]}
+{"raw_value": "CLLE", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CLLE"]}}]}
+{"raw_value": "Clojure", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clojure"]}}]}
+{"raw_value": "Clue", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Clue"]}}]}
+{"raw_value": "CMake", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CMake"]}}]}
+{"raw_value": "COBOL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["COBOL"]}}]}
+{"raw_value": "CodeQL", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CodeQL"]}}]}
+{"raw_value": "CoffeeScript", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["CoffeeScript"]}}]}
+{"raw_value": "ColdFusion", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ColdFusion"]}}]}
+{"raw_value": "ColdFusion CFC", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["ColdFusion CFC"]}}]}
+{"raw_value": "Common Lisp", "allowed": [{"state": "acceptance", "value": {"mode": "one_of", "items": ["Common Lisp"]}}]}
