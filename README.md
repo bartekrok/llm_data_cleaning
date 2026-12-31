@@ -92,6 +92,10 @@ Both write only to ``qa_runs`` (never thesis ``runs``).
 `--limit 1` keeps the free-model pass tiny. CI’s default PR check is the mock
 path (`tests/e2e/test_experiment_qa.py`); free-model QA is opt-in.
 
+Free models (`*:free`) are paced under OpenRouter’s 20 requests/minute cap,
+retry `429` using `Retry-After` / `X-RateLimit-Reset`, and use a longer timeout.
+Daily free quota is still 50 requests/day until the account has bought ~10 credits.
+
 ### 3. Thesis experiments (after the free try)
 
 ```powershell

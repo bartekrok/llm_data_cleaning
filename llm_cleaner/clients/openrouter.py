@@ -36,8 +36,13 @@ from llm_cleaner.clients.base import (
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 DEFAULT_TIMEOUT = 90
+FREE_TIMEOUT = 180
 MAX_RETRIES = 3
+FREE_MAX_RETRIES = 8
 RATE_LIMIT_BACKOFF = 5  # seconds, doubled on each retry
+FREE_RATE_LIMIT_BACKOFF = 10
+FREE_MIN_INTERVAL_S = 3.2  # stay under OpenRouter's 20 req/min free-model cap
+MAX_RETRY_WAIT_S = 90  # do not sleep for a daily-quota reset
 
 
 class OpenRouterCleaner(Cleaner):
@@ -59,9 +64,23 @@ class OpenRouterCleaner(Cleaner):
             raise RuntimeError(
                 "OPENROUTER_API_KEY is not set. Add it to .env or the environment."
             )
-        self.timeout = timeout
+        self.is_free = model_id.endswith(":free")
+        env_timeout = os.getenv("OPENROUTER_TIMEOUT")
+        if env_timeout is not None and env_timeout.strip() != "":
+            parsed = float(env_timeout)
+            self.timeout = None if parsed <= 0 else parsed
+        elif self.is_free:
+            self.timeout = FREE_TIMEOUT
+        else:
+            self.timeout = timeout
+        env_retries = os.getenv("OPENROUTER_MAX_RETRIES")
+        if env_retries:
+            self.max_retries = max(1, int(env_retries))
+        else:
+            self.max_retries = FREE_MAX_RETRIES if self.is_free else MAX_RETRIES
         self.extra_headers = extra_headers or {}
         self.session = session or requests.Session()
+        self._last_request_at = 0.0
 
     def _headers(self) -> dict[str, str]:
         headers = {
@@ -73,10 +92,39 @@ class OpenRouterCleaner(Cleaner):
         headers.update(self.extra_headers)
         return headers
 
+    def _pace_free_model(self) -> None:
+        if not self.is_free:
+            return
+        elapsed = time.perf_counter() - self._last_request_at
+        wait = FREE_MIN_INTERVAL_S - elapsed
+        if self._last_request_at and wait > 0:
+            time.sleep(wait)
+
+    @staticmethod
+    def _retry_wait_seconds(resp: requests.Response, backoff: float) -> float:
+        retry_after = resp.headers.get("Retry-After")
+        if retry_after:
+            try:
+                return max(0.0, float(retry_after))
+            except ValueError:
+                pass
+        reset = resp.headers.get("X-RateLimit-Reset")
+        if reset:
+            try:
+                reset_at = float(reset)
+                # OpenRouter sends milliseconds since epoch for this header.
+                if reset_at > 10_000_000_000:
+                    reset_at /= 1000.0
+                return max(0.0, reset_at - time.time())
+            except ValueError:
+                pass
+        return backoff
+
     def _post(self, payload: dict[str, Any]) -> tuple[dict[str, Any], int]:
-        backoff = RATE_LIMIT_BACKOFF
+        backoff = FREE_RATE_LIMIT_BACKOFF if self.is_free else RATE_LIMIT_BACKOFF
         last_err: Optional[Exception] = None
-        for attempt in range(MAX_RETRIES):
+        for attempt in range(self.max_retries):
+            self._pace_free_model()
             t0 = time.perf_counter()
             try:
                 resp = self.session.post(
@@ -90,18 +138,27 @@ class OpenRouterCleaner(Cleaner):
                 time.sleep(backoff)
                 backoff *= 2
                 continue
+            finally:
+                self._last_request_at = time.perf_counter()
 
             latency_ms = int((time.perf_counter() - t0) * 1000)
 
-            if resp.status_code == 429:
-                time.sleep(backoff)
-                backoff *= 2
-                continue
-            if 500 <= resp.status_code < 600:
-                last_err = requests.HTTPError(f"{resp.status_code}: {resp.text[:300]}")
-                time.sleep(backoff)
-                backoff *= 2
-                continue
+            if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                last_err = requests.HTTPError(
+                    f"OpenRouter HTTP {resp.status_code}: {resp.text[:500]}"
+                )
+                wait = self._retry_wait_seconds(resp, backoff)
+                if wait > MAX_RETRY_WAIT_S:
+                    raise RuntimeError(
+                        f"OpenRouter HTTP {resp.status_code} requires waiting "
+                        f"{int(wait)}s (likely daily free-model quota). "
+                        f"{resp.text[:300]}"
+                    )
+                if attempt + 1 < self.max_retries:
+                    time.sleep(wait)
+                    backoff *= 2
+                    continue
+                break
 
             try:
                 resp.raise_for_status()
@@ -118,7 +175,7 @@ class OpenRouterCleaner(Cleaner):
                 ) from e
 
         raise RuntimeError(
-            f"OpenRouter call failed after {MAX_RETRIES} attempts: {last_err}"
+            f"OpenRouter call failed after {self.max_retries} attempts: {last_err}"
         )
 
     def _build_payload(
