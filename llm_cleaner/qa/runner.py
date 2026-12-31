@@ -206,7 +206,7 @@ def run_qa_session(
 
     ``model_mode``:
       - ``mock``: requires ``LLM_MOCK=1`` (CI default, $0)
-      - ``free_model``: sets ``LLM_MODELS`` to ``QA_FREE_MODEL`` when unset
+      - ``free_model``: sets ``LLM_MODELS`` to ``QA_FREE_MODEL``
     """
     names = list(experiments) if experiments is not None else list(EXPERIMENT_NAMES)
     unknown = [n for n in names if n not in EXPERIMENT_NAMES]
@@ -218,8 +218,7 @@ def run_qa_session(
         os.environ.setdefault("OPENROUTER_API_KEY", "mock-qa-no-spend")
     elif model_mode == "free_model":
         os.environ.pop("LLM_MOCK", None)
-        if not os.getenv("LLM_MODELS"):
-            os.environ["LLM_MODELS"] = QA_FREE_MODEL
+        os.environ["LLM_MODELS"] = QA_FREE_MODEL
         if not os.getenv("OPENROUTER_API_KEY"):
             raise RuntimeError(
                 "OPENROUTER_API_KEY required for free_model QA "

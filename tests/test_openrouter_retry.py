@@ -146,3 +146,38 @@ def test_upstream_429_wait_is_not_labeled_daily_quota(
     with pytest.raises(RuntimeError, match="rate limit") as exc:
         cleaner._post({"model": cleaner.model_id, "messages": []})
     assert "daily free-model quota" not in str(exc.value)
+
+
+def test_retry_after_seconds_from_error_body(monkeypatch: pytest.MonkeyPatch) -> None:
+    sleeps: list[float] = []
+    monkeypatch.setattr(
+        "llm_cleaner.clients.openrouter.time.sleep", lambda s: sleeps.append(s)
+    )
+    body = {
+        "error": {
+            "message": "Provider returned error",
+            "code": 429,
+            "metadata": {
+                "raw": "temporarily rate-limited upstream. Please retry shortly",
+                "limit_source": "upstream_provider_shared_pool",
+                "retry_after_seconds": 60,
+            },
+        }
+    }
+    session = _FakeSession(
+        [
+            _FakeResponse(429, payload=body, text=str(body)),
+            _FakeResponse(200, payload={"choices": [{"message": {"content": "{}"}}]}),
+        ]
+    )
+    cleaner = OpenRouterCleaner(
+        "openrouter/free",
+        api_key="test-key",
+        session=session,  # type: ignore[arg-type]
+    )
+    data, _latency = cleaner._post({"model": cleaner.model_id, "messages": []})
+    assert data["choices"][0]["message"]["content"] == "{}"
+    assert cleaner.is_free is True
+    assert cleaner.timeout == 180
+    assert cleaner.max_retries == 8
+    assert 60 in sleeps
