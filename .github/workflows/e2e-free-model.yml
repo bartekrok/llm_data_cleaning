@@ -1,6 +1,6 @@
 name: Free-model e2e QA
 
-# Optional live smoke against OpenRouter's free model. Does not write to `runs`.
+# Optional live smoke against a cheap paid OpenRouter model. Does not write to `runs`.
 on:
   workflow_dispatch:
   pull_request:
@@ -8,7 +8,7 @@ on:
 
 jobs:
   free-model-qa:
-    name: Free-model QA (gemma :free → qa_runs)
+    name: Cheap-model QA (paid gemma → qa_runs)
     if: >
       github.event_name == 'workflow_dispatch' ||
       contains(github.event.pull_request.labels.*.name, 'free-model-qa')
@@ -33,6 +33,7 @@ jobs:
       POSTGRES_DB: llm_cleaning
       POSTGRES_USER: llm
       POSTGRES_PASSWORD: llm
+      RUN_CHEAP_MODEL_QA: "1"
       RUN_FREE_MODEL_QA: "1"
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
     steps:
@@ -49,5 +50,5 @@ jobs:
           fi
       - name: Install deps
         run: pip install -r requirements.txt
-      - name: Free-model QA
+      - name: Cheap-model QA
         run: pytest tests/e2e/test_free_model_qa.py -q

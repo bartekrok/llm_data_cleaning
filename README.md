@@ -39,8 +39,9 @@ cheap chat, open instruct, cheap closed generalist) plus 2 non-LLM baselines
 ## Quick setup
 
 Needs Docker (Postgres), Python 3.12+, and an [OpenRouter](https://openrouter.ai/)
-API key (required even for `:free` models). The Docker database is published on
-host port **5433** so it can run next to a local Postgres on 5432.
+API key with a small credit balance for the cheap paid models. The Docker
+database is published on host port **5433** so it can run next to a local
+Postgres on 5432.
 
 ### 1. Environment + database
 
@@ -71,34 +72,31 @@ python harness.py seed
 Postgres applies `db/init/01_schema.sql` automatically on first boot
 (`qa_sessions` / `qa_runs` / `runs` / `test_cases`).
 
-### 2. Free try (recommended first run)
+### 2. Cheap live try (recommended first run)
 
 Confirm the harness + DB work with a mock LLM (**$0**, no OpenRouter calls),
-then optionally hit OpenRouter’s free model (**$0** tokens, key still required):
+then optionally hit a cheap paid model (`google/gemma-4-31b-it`, well under
+$0.01 for `--limit 1`). The account needs a small OpenRouter credit balance;
+`:free` endpoints are often rate-limited upstream.
 
 **Windows (PowerShell)**
 ```powershell
 python harness.py qa --model-mode mock --limit 1
-python harness.py qa --model-mode free_model --limit 1
+python harness.py qa --model-mode cheap_model --limit 1
 ```
 
 **Linux / macOS**
 ```bash
 python harness.py qa --model-mode mock --limit 1
-python harness.py qa --model-mode free_model --limit 1
+python harness.py qa --model-mode cheap_model --limit 1
 ```
 
 Both write only to ``qa_runs`` (never thesis ``runs``).
-`--limit 1` keeps the free-model pass tiny. CI’s default PR check is the mock
-path (`tests/e2e/test_experiment_qa.py`); free-model QA is opt-in.
+`--limit 1` keeps the live pass tiny. CI’s default PR check is the mock
+path (`tests/e2e/test_experiment_qa.py`); live cheap-model QA is opt-in.
+`--model-mode free_model` is kept as an alias for `cheap_model`.
 
-Free models (`*:free`) are paced under OpenRouter’s 20 requests/minute cap,
-retry `429` using `Retry-After` / `X-RateLimit-Reset`, and use a longer timeout.
-Provider “temporarily rate-limited upstream” responses are retried even when the
-wait is a few minutes. Daily free quota is still 50 requests/day until the
-account has bought ~10 credits; those longer resets fail fast.
-
-### 3. Thesis experiments (after the free try)
+### 3. Thesis experiments (after the cheap live try)
 
 ```powershell
 python harness.py list
@@ -191,7 +189,7 @@ code, set `LLM_MODELS="openai/gpt-oss-120b,openai/gpt-4.1-mini"`.
 | `google/gemini-2.5-flash-lite` | Flash + reasoning + MM-capable |
 | `openai/gpt-4.1-mini` | Classic cheap chat (no reasoning API; Jun 2024 cutoff) |
 | `meta-llama/llama-4-scout` | Open instruct + MM-capable |
-| `google/gemma-4-31b-it:free` | Free reasoner + MM-capable (rate limits) |
+| `google/gemma-4-31b-it` | Cheap paid reasoner + MM-capable |
 
 ### Scoring (analyze)
 
@@ -260,7 +258,7 @@ Each call records which `response_format_used` it ended up with in the
 
 Prices from live OpenRouter `/api/v1/models` (prompt/completion $/1M),
 assuming ~900 input tokens and ~150 output (chat) / ~700 (reasoners) per call.
-`deepseek-r1-0528` dominates cost (~$0.002/call); gemma free is $0.
+`deepseek-r1-0528` dominates cost (~$0.002/call); paid gemma is about $0.00007/call.
 
 | Plan | Calls (approx) | Blended est. | Worst (all as R1) |
 |------|----------------|--------------|-------------------|

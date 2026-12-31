@@ -196,7 +196,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_qa = sub.add_parser(
         "qa",
-        help="Per-experiment QA into qa_sessions/qa_runs (mock or free model)",
+        help="Per-experiment QA into qa_sessions/qa_runs (mock or cheap paid model)",
     )
     p_qa.add_argument("--limit", type=int, default=2, help="Cases per experiment (default 2)")
     p_qa.add_argument("--suite", choices=("small", "large", "all"), default="small")
@@ -204,9 +204,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_qa.add_argument("--experiments", default=None, help="Comma-separated subset")
     p_qa.add_argument(
         "--model-mode",
-        choices=("mock", "free_model"),
+        choices=("mock", "cheap_model", "free_model"),
         default="mock",
-        help="mock=$0 CI path; free_model=OpenRouter :free model",
+        help="mock=$0 CI path; cheap_model=paid Gemma (~$0.0001/call); free_model aliases cheap_model",
     )
     p_qa.add_argument(
         "--trigger",

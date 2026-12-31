@@ -8,7 +8,7 @@ Text-in → text-out only in experiments; some models are multimodal-capable.
   - cheap flash + reasoning + multimodal family
   - classic chat without reasoning API
   - open instruct + multimodal family
-  - free reasoner + multimodal (rate-limited)
+  - cheap open instruct + multimodal
 
 Override at runtime: ``LLM_MODELS=a,b,c``.
 """
@@ -24,7 +24,7 @@ MANDATORY = [
 
 RECOMMENDED = [
     "meta-llama/llama-4-scout",  # open instruct + MM-capable, non-reasoning
-    "google/gemma-4-31b-it:free",  # free reasoner + MM-capable
+    "google/gemma-4-31b-it",  # cheap paid reasoner + MM-capable
 ]
 
 ALL_MODELS = MANDATORY + RECOMMENDED
