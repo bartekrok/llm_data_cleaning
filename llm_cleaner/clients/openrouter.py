@@ -42,7 +42,27 @@ FREE_MAX_RETRIES = 8
 RATE_LIMIT_BACKOFF = 5  # seconds, doubled on each retry
 FREE_RATE_LIMIT_BACKOFF = 10
 FREE_MIN_INTERVAL_S = 3.2  # stay under OpenRouter's 20 req/min free-model cap
-MAX_RETRY_WAIT_S = 90  # do not sleep for a daily-quota reset
+MAX_RETRY_WAIT_S = 90  # fail fast when a confirmed daily quota needs a longer wait
+MAX_TEMPORARY_WAIT_S = 360  # honor Retry-After for upstream / short-term 429s
+MAX_BACKOFF_WAIT_S = 60  # local exponential backoff cap when the API sends no wait
+
+_DAILY_QUOTA_MARKERS = (
+    "daily limit",
+    "daily quota",
+    "per day",
+    "per-day",
+    "free-model daily",
+    "free model daily",
+    "requests per day",
+    "quota exceeded",
+)
+_TEMPORARY_RATE_LIMIT_MARKERS = (
+    "temporarily rate-limited",
+    "temporarily rate limited",
+    "retry shortly",
+    "rate-limited upstream",
+    "rate limited upstream",
+)
 
 
 class OpenRouterCleaner(Cleaner):
@@ -118,7 +138,33 @@ class OpenRouterCleaner(Cleaner):
                 return max(0.0, reset_at - time.time())
             except ValueError:
                 pass
-        return backoff
+        return min(backoff, MAX_BACKOFF_WAIT_S)
+
+    @staticmethod
+    def _error_text(resp: requests.Response) -> str:
+        return (resp.text or "").lower()
+
+    @classmethod
+    def _is_temporary_rate_limit(cls, resp: requests.Response) -> bool:
+        text = cls._error_text(resp)
+        return any(marker in text for marker in _TEMPORARY_RATE_LIMIT_MARKERS)
+
+    @classmethod
+    def _is_daily_quota(cls, resp: requests.Response) -> bool:
+        if cls._is_temporary_rate_limit(resp):
+            return False
+        text = cls._error_text(resp)
+        return any(marker in text for marker in _DAILY_QUOTA_MARKERS)
+
+    def _should_fail_fast(self, resp: requests.Response, wait: float) -> bool:
+        if wait <= MAX_RETRY_WAIT_S:
+            return False
+        if self._is_daily_quota(resp):
+            return True
+        # Upstream Google/provider 429s often ask for 160–320s. Wait those out.
+        if self._is_temporary_rate_limit(resp) or self.is_free:
+            return wait > MAX_TEMPORARY_WAIT_S
+        return True
 
     def _post(self, payload: dict[str, Any]) -> tuple[dict[str, Any], int]:
         backoff = FREE_RATE_LIMIT_BACKOFF if self.is_free else RATE_LIMIT_BACKOFF
@@ -135,8 +181,8 @@ class OpenRouterCleaner(Cleaner):
                 )
             except requests.RequestException as e:
                 last_err = e
-                time.sleep(backoff)
-                backoff *= 2
+                time.sleep(min(backoff, MAX_BACKOFF_WAIT_S))
+                backoff = min(backoff * 2, MAX_BACKOFF_WAIT_S)
                 continue
             finally:
                 self._last_request_at = time.perf_counter()
@@ -148,15 +194,27 @@ class OpenRouterCleaner(Cleaner):
                     f"OpenRouter HTTP {resp.status_code}: {resp.text[:500]}"
                 )
                 wait = self._retry_wait_seconds(resp, backoff)
-                if wait > MAX_RETRY_WAIT_S:
+                if self._should_fail_fast(resp, wait):
+                    reason = (
+                        "daily free-model quota"
+                        if self._is_daily_quota(resp)
+                        else "rate limit"
+                    )
                     raise RuntimeError(
                         f"OpenRouter HTTP {resp.status_code} requires waiting "
-                        f"{int(wait)}s (likely daily free-model quota). "
+                        f"{int(wait)}s ({reason}). "
                         f"{resp.text[:300]}"
                     )
                 if attempt + 1 < self.max_retries:
+                    if wait >= 30:
+                        print(
+                            f"OpenRouter HTTP {resp.status_code}; "
+                            f"waiting {int(wait)}s before retry "
+                            f"({attempt + 1}/{self.max_retries})",
+                            flush=True,
+                        )
                     time.sleep(wait)
-                    backoff *= 2
+                    backoff = min(backoff * 2, MAX_BACKOFF_WAIT_S)
                     continue
                 break
 
