@@ -98,3 +98,51 @@ def test_daily_quota_wait_fails_fast(monkeypatch: pytest.MonkeyPatch) -> None:
     )
     with pytest.raises(RuntimeError, match="daily free-model quota"):
         cleaner._post({"model": cleaner.model_id, "messages": []})
+
+
+UPSTREAM_429 = (
+    '{"error":{"message":"Provider returned error","code":429,'
+    '"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily '
+    'rate-limited upstream. Please retry shortly"}}}'
+)
+
+
+def test_upstream_429_waits_past_90s(monkeypatch: pytest.MonkeyPatch) -> None:
+    sleeps: list[float] = []
+    monkeypatch.setattr(
+        "llm_cleaner.clients.openrouter.time.sleep", lambda s: sleeps.append(s)
+    )
+    session = _FakeSession(
+        [
+            _FakeResponse(429, text=UPSTREAM_429, headers={"Retry-After": "160"}),
+            _FakeResponse(200, payload={"choices": [{"message": {"content": "{}"}}]}),
+        ]
+    )
+    cleaner = OpenRouterCleaner(
+        "google/gemma-4-31b-it:free",
+        api_key="test-key",
+        session=session,  # type: ignore[arg-type]
+    )
+    data, _latency = cleaner._post({"model": cleaner.model_id, "messages": []})
+    assert data["choices"][0]["message"]["content"] == "{}"
+    assert session.calls == 2
+    assert 160 in sleeps
+
+
+def test_upstream_429_wait_is_not_labeled_daily_quota(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr("llm_cleaner.clients.openrouter.time.sleep", lambda _s: None)
+    session = _FakeSession(
+        [
+            _FakeResponse(429, text=UPSTREAM_429, headers={"Retry-After": "400"}),
+        ]
+    )
+    cleaner = OpenRouterCleaner(
+        "google/gemma-4-31b-it:free",
+        api_key="test-key",
+        session=session,  # type: ignore[arg-type]
+    )
+    with pytest.raises(RuntimeError, match="rate limit") as exc:
+        cleaner._post({"model": cleaner.model_id, "messages": []})
+    assert "daily free-model quota" not in str(exc.value)
