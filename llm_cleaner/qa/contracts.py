@@ -12,8 +12,11 @@ from dataclasses import dataclass, field
 from typing import Any, Optional, Sequence
 
 
-# Free OpenRouter model used for optional live QA (rate-limited).
-QA_FREE_MODEL = "google/gemma-4-31b-it:free"
+# Extremely cheap paid model used for optional live QA.
+# The matching :free endpoint is frequently rate-limited upstream.
+QA_CHEAP_MODEL = "google/gemma-4-31b-it"
+# Kept so older imports and --model-mode free_model still resolve.
+QA_FREE_MODEL = QA_CHEAP_MODEL
 
 
 @dataclass(frozen=True)

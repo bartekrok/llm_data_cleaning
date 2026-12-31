@@ -19,3 +19,13 @@ def test_no_orphan_contracts():
 def test_source_checks_match_code():
     warnings = contract_drift_warnings()
     assert not warnings, "\n\n".join(warnings)
+
+
+def test_live_qa_uses_cheap_paid_model():
+    from llm_cleaner.experiments._models import ALL_MODELS
+    from llm_cleaner.qa import QA_CHEAP_MODEL
+
+    assert QA_CHEAP_MODEL == "google/gemma-4-31b-it"
+    assert not QA_CHEAP_MODEL.endswith(":free")
+    assert QA_CHEAP_MODEL in ALL_MODELS
+    assert not any(model.endswith(":free") for model in ALL_MODELS)

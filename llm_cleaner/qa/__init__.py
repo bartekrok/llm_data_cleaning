@@ -2,6 +2,7 @@
 
 from llm_cleaner.qa.contracts import (
     EXPERIMENT_CONTRACTS,
+    QA_CHEAP_MODEL,
     QA_FREE_MODEL,
     ExperimentContract,
     assert_contract,
@@ -11,6 +12,7 @@ from llm_cleaner.qa.runner import run_qa_session
 
 __all__ = [
     "EXPERIMENT_CONTRACTS",
+    "QA_CHEAP_MODEL",
     "QA_FREE_MODEL",
     "ExperimentContract",
     "assert_contract",

@@ -21,7 +21,7 @@ from llm_cleaner.etl import (
 from llm_cleaner.experiments import EXPERIMENT_NAMES, get_experiment
 from llm_cleaner.qa.contracts import (
     EXPERIMENT_CONTRACTS,
-    QA_FREE_MODEL,
+    QA_CHEAP_MODEL,
     assert_contract,
     contract_drift_warnings,
 )
@@ -206,7 +206,8 @@ def run_qa_session(
 
     ``model_mode``:
       - ``mock``: requires ``LLM_MOCK=1`` (CI default, $0)
-      - ``free_model``: sets ``LLM_MODELS`` to ``QA_FREE_MODEL`` when unset
+      - ``cheap_model``: sets ``LLM_MODELS`` to ``QA_CHEAP_MODEL``
+      - ``free_model``: alias for ``cheap_model`` (free endpoints are rate-limited)
     """
     names = list(experiments) if experiments is not None else list(EXPERIMENT_NAMES)
     unknown = [n for n in names if n not in EXPERIMENT_NAMES]
@@ -216,16 +217,15 @@ def run_qa_session(
     if model_mode == "mock":
         os.environ["LLM_MOCK"] = "1"
         os.environ.setdefault("OPENROUTER_API_KEY", "mock-qa-no-spend")
-    elif model_mode == "free_model":
+    elif model_mode in {"cheap_model", "free_model"}:
         os.environ.pop("LLM_MOCK", None)
-        if not os.getenv("LLM_MODELS"):
-            os.environ["LLM_MODELS"] = QA_FREE_MODEL
+        os.environ["LLM_MODELS"] = QA_CHEAP_MODEL
         if not os.getenv("OPENROUTER_API_KEY"):
             raise RuntimeError(
-                "OPENROUTER_API_KEY required for free_model QA "
-                f"(model={QA_FREE_MODEL})"
+                "OPENROUTER_API_KEY required for cheap_model QA "
+                f"(model={QA_CHEAP_MODEL})"
             )
-        # Avoid accidental paid calls from experiments that ignore LLM_MODELS.
+        # Avoid accidental extra paid calls from experiments that ignore LLM_MODELS.
         names = [n for n in names if n not in FREE_MODEL_SKIP]
     else:
         raise ValueError(f"Unknown model_mode {model_mode!r}")
