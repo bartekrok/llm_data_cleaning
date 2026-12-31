@@ -8,7 +8,7 @@ on:
 
 jobs:
   free-model-qa:
-    name: Free-model QA (gemma :free → qa_runs)
+    name: Free-model QA (openrouter/free → qa_runs)
     if: >
       github.event_name == 'workflow_dispatch' ||
       contains(github.event.pull_request.labels.*.name, 'free-model-qa')

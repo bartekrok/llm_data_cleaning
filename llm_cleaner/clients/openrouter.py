@@ -35,6 +35,7 @@ from llm_cleaner.clients.base import (
 
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+FREE_ROUTER_MODEL = "openrouter/free"
 DEFAULT_TIMEOUT = 90
 FREE_TIMEOUT = 180
 MAX_RETRIES = 3
@@ -84,7 +85,7 @@ class OpenRouterCleaner(Cleaner):
             raise RuntimeError(
                 "OPENROUTER_API_KEY is not set. Add it to .env or the environment."
             )
-        self.is_free = model_id.endswith(":free")
+        self.is_free = model_id.endswith(":free") or model_id == FREE_ROUTER_MODEL
         env_timeout = os.getenv("OPENROUTER_TIMEOUT")
         if env_timeout is not None and env_timeout.strip() != "":
             parsed = float(env_timeout)
@@ -121,23 +122,68 @@ class OpenRouterCleaner(Cleaner):
             time.sleep(wait)
 
     @staticmethod
-    def _retry_wait_seconds(resp: requests.Response, backoff: float) -> float:
-        retry_after = resp.headers.get("Retry-After")
+    def _error_json(resp: requests.Response) -> dict[str, Any]:
+        try:
+            data = resp.json()
+        except (ValueError, json.JSONDecodeError, AttributeError):
+            return {}
+        return data if isinstance(data, dict) else {}
+
+    @classmethod
+    def _error_metadata(cls, resp: requests.Response) -> dict[str, Any]:
+        error = cls._error_json(resp).get("error")
+        if not isinstance(error, dict):
+            return {}
+        metadata = error.get("metadata")
+        return metadata if isinstance(metadata, dict) else {}
+
+    @staticmethod
+    def _header_map(resp: requests.Response) -> dict[str, str]:
+        headers = {str(k): str(v) for k, v in (resp.headers or {}).items()}
+        return headers
+
+    @classmethod
+    def _limit_source(cls, resp: requests.Response) -> Optional[str]:
+        source = cls._error_metadata(resp).get("limit_source")
+        return str(source) if source else None
+
+    @staticmethod
+    def _wait_from_reset(reset: Any) -> Optional[float]:
+        try:
+            reset_at = float(reset)
+        except (TypeError, ValueError):
+            return None
+        # OpenRouter sends milliseconds since epoch for this header.
+        if reset_at > 10_000_000_000:
+            reset_at /= 1000.0
+        return max(0.0, reset_at - time.time())
+
+    @classmethod
+    def _retry_wait_seconds(cls, resp: requests.Response, backoff: float) -> float:
+        headers = cls._header_map(resp)
+        metadata = cls._error_metadata(resp)
+        nested = metadata.get("headers")
+        if isinstance(nested, dict):
+            for key, value in nested.items():
+                headers.setdefault(str(key), str(value))
+
+        retry_after = headers.get("Retry-After") or headers.get("retry-after")
         if retry_after:
             try:
                 return max(0.0, float(retry_after))
             except ValueError:
                 pass
-        reset = resp.headers.get("X-RateLimit-Reset")
-        if reset:
+        retry_after_seconds = metadata.get("retry_after_seconds")
+        if retry_after_seconds is not None:
             try:
-                reset_at = float(reset)
-                # OpenRouter sends milliseconds since epoch for this header.
-                if reset_at > 10_000_000_000:
-                    reset_at /= 1000.0
-                return max(0.0, reset_at - time.time())
-            except ValueError:
+                return max(0.0, float(retry_after_seconds))
+            except (TypeError, ValueError):
                 pass
+        reset = headers.get("X-RateLimit-Reset") or headers.get("x-ratelimit-reset")
+        if reset:
+            wait = cls._wait_from_reset(reset)
+            if wait is not None:
+                return wait
         return min(backoff, MAX_BACKOFF_WAIT_S)
 
     @staticmethod
@@ -206,9 +252,11 @@ class OpenRouterCleaner(Cleaner):
                         f"{resp.text[:300]}"
                     )
                 if attempt + 1 < self.max_retries:
-                    if wait >= 30:
+                    if wait >= 30 or attempt == 0:
+                        source = self._limit_source(resp)
+                        source_bit = f" ({source})" if source else ""
                         print(
-                            f"OpenRouter HTTP {resp.status_code}; "
+                            f"OpenRouter HTTP {resp.status_code}{source_bit}; "
                             f"waiting {int(wait)}s before retry "
                             f"({attempt + 1}/{self.max_retries})",
                             flush=True,
