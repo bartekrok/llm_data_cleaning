@@ -288,6 +288,7 @@ def run_batch_matrix(
     )
 
     rows_inserted = 0
+    calls_done = 0
     t_start = time.perf_counter()
     rng = random.Random(seed if seed is not None else 0xC0FFEE)
 
@@ -320,9 +321,18 @@ def run_batch_matrix(
                         values = [c.raw_value for c in ordered_cases]
 
                         for rep in range(repetitions):
+                            calls_done += 1
                             messages, response_format = build_batch(
                                 prompt_variant, values, scope
                             )
+                            ctx.log(
+                                f"  [{calls_done}/{total_calls}] starting "
+                                f"model={model_id} mode={mode} batch={batch_name} "
+                                f"rows={len(ordered_cases)} prompt={prompt_variant} "
+                                f"T={temperature} rep={rep} "
+                                f"({time.perf_counter() - t_start:.1f}s elapsed)"
+                            )
+                            t_call = time.perf_counter()
                             try:
                                 results = cleaner.clean_batch(
                                     values=values,
@@ -361,6 +371,8 @@ def run_batch_matrix(
                                 else:
                                     results = list(results[: len(ordered_cases)])
 
+                            batch_ok = 0
+                            batch_failures: dict[str, int] = {}
                             for case, result in zip(ordered_cases, results):
                                 is_correct, failure_mode = classify_failure(
                                     actual_state=result.state,
@@ -370,6 +382,12 @@ def run_batch_matrix(
                                     scope=case.scope,
                                     pre_existing_failure=result.failure_mode,
                                 )
+                                if is_correct:
+                                    batch_ok += 1
+                                elif failure_mode:
+                                    batch_failures[failure_mode] = (
+                                        batch_failures.get(failure_mode, 0) + 1
+                                    )
 
                                 if not ctx.dry_run:
                                     insert_run(
@@ -393,6 +411,19 @@ def run_batch_matrix(
                                     rows_inserted += 1
                             if rows_inserted % 25 == 0:
                                 _commit_safely(ctx)
+
+                            failure_bits = ",".join(
+                                f"{name}:{count}"
+                                for name, count in sorted(batch_failures.items())
+                            ) or "none"
+                            ctx.log(
+                                f"  [{calls_done}/{total_calls}] done "
+                                f"mode={mode} batch={batch_name} "
+                                f"ok={batch_ok}/{len(ordered_cases)} "
+                                f"failures={failure_bits} "
+                                f"({time.perf_counter() - t_call:.1f}s this call, "
+                                f"{time.perf_counter() - t_start:.1f}s elapsed)"
+                            )
 
                             if sleep_between_calls > 0:
                                 time.sleep(sleep_between_calls)
